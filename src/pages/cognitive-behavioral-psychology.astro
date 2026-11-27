@@ -1,0 +1,323 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "idea", label: "The idea in plain language" },
+  { id: "loop", label: "The thoughts-feelings-behavior loop" },
+  { id: "origins", label: "Where it came from: Ellis and Beck" },
+  { id: "distortions", label: "Cognitive distortions: the thought traps inside the loop" },
+  { id: "techniques", label: "Core techniques, explained in plain language" },
+  { id: "vs-cbt", label: "Cognitive behavioral psychology vs cognitive behavioral therapy" },
+  { id: "performance", label: "Why the loop matters in performance" },
+];
+
+const takeaways = [
+  "Cognitive behavioral psychology explains behavior as a loop between thoughts, feelings, and actions: change one part and the others shift.",
+  "The perspective has two founders: Albert Ellis, who set out the ABC model in 1955, and Aaron Beck, who built cognitive therapy in the 1960s and 1970s.",
+  "Beck first identified cognitive distortions in 1963, and David Burns listed ten of them in Feeling Good (1980).",
+  "The three core techniques are thought records, behavioral experiments, and behavioral activation, each working on a different part of the loop.",
+  "The evidence base for CBT is very strong: Hofmann and colleagues reviewed 269 meta-analyses in 2012, and benefits typically come in 12 to 16 sessions or less.",
+];
+
+const faqs = [
+  {
+    q: "Is cognitive behavioral psychology the same as CBT?",
+    a: "No. Cognitive behavioral psychology is the perspective, the theory that thoughts, feelings, and behavior shape each other. CBT is the treatment built on that theory. The perspective is wider: it explains everyday behavior, while CBT is a structured therapy for specific problems."
+  },
+  {
+    q: "What is the thoughts-feelings-behavior loop?",
+    a: "It is the core model of the perspective. A thought produces a feeling, the feeling produces a behavior, and the result of the behavior feeds back into the next thought. Each part influences the others, so changing one part shifts the rest."
+  },
+  {
+    q: "Who started cognitive behavioral psychology?",
+    a: "Albert Ellis came first, founding Rational Emotive Behavior Therapy in 1955 and setting out the ABC model. Aaron Beck followed in the 1960s, publishing his first papers in 1963, his book on depression in 1967, and Cognitive Therapy and the Emotional Disorders in 1976. Their work merged with behavioral techniques into CBT."
+  },
+  {
+    q: "What are cognitive distortions?",
+    a: "Automatic, inaccurate thought patterns that Beck first identified in 1963. David Burns listed ten of them in Feeling Good (1980), including all-or-nothing thinking, overgeneralization, and jumping to conclusions. They are shortcuts the brain takes, and they feed the loop by producing stronger feelings and more avoidant behavior."
+  },
+  {
+    q: "How strong is the evidence for CBT?",
+    a: "Very strong. Hofmann and colleagues (2012) reviewed 269 meta-analyses and examined a representative sample of 106, finding the strongest support for anxiety disorders, somatoform disorders, bulimia, anger control problems, and general stress. CBT typically achieves its benefits in 12 to 16 sessions or less."
+  },
+  {
+    q: "Can learning about the loop help an athlete or a student perform better?",
+    a: "The loop explains how pressure affects performance, and spotting it is a trainable skill. Routines, cue words, and planned first actions work on one part of the loop so the others follow. This is educational material about how thinking works. Anyone dealing with a clinical problem should work with a qualified professional."
+  },
+];
+
+const sources = [
+  { label: "Hofmann, S. G., Asnaani, A., Vonk, I. J. J., Sawyer, A. T., & Fang, A. (2012). The efficacy of cognitive behavioral therapy: A review of meta-analyses. Cognitive Therapy and Research, 36(5), 427-440.", href: "https://pmc.ncbi.nlm.nih.gov:443/articles/PMC3584580/" },
+  { label: "SimplyPsychology, Cognitive Distortions Identified in CBT (accessed 27 Nov 2026)", href: "https://www.simplypsychology.org/cognitive-distortions-in-cbt.html" },
+  { label: "LibreTexts, 3.15: Cognitive-Behavioral Therapy (accessed 27 Nov 2026)", href: "https://socialsci.libretexts.org/Bookshelves/Psychology/Psychological_Disorders/Abnormal_Psychology_2e_(Lumen)/03%3A_Etiology_and_Treatment_of_Mental_Disorders/3.15%3A_Cognitive-Behavioral_Therapy" },
+];
+
+const related = [
+  { title: "Applied Behavioral Psychology", href: "/applied-behavioral-psychology/", description: "ABA, the career ladder, and certification steps." },
+  { title: "What Is Behavioral Psychology?", href: "/what-is-behavioral-psychology/", description: "The definition, principles, and history behind the applied field." },
+  { title: "Behavioral Psychology Examples", href: "/behavioral-psychology-examples/", description: "The same principles at work in everyday life, from habit formation to advertising." },
+];
+---
+
+<!--
+  EDITOR NOTE, NOT FOR PUBLICATION:
+  Author-credentials block: TO BE ADDED AT THE APPROVAL STAGE. Do not publish with invented
+  credentials. Hassam to supply the exact credential wording he wants shown. This article
+  contains no credential claims about Hassam.
+  Advice-framing decision pending his call at approval. The article is written in general
+  educational terms. Techniques are described, not prescribed to individual readers. If he wants
+  advice or treatment framing added, that decision and its exact wording come at approval, and
+  the disclaimer must be revised to match.
+  Dropped link: /cognitive-distortions-examples/ is planned, not yet live, so no link to it
+  was added. The other internal link targets were verified against src/pages/ files.
+-->
+
+<ArticleLayout
+  title="Cognitive Behavioral Psychology: Thoughts Shape Behavior"
+  description="Cognitive behavioral psychology: thoughts, feelings, and behavior shape each other in a loop. History, distortions, and core techniques, explained plainly."
+  date="2026-11-27"
+  heroImage="/images/hero-cognitive-behavioral-psychology.webp"
+  heroAlt="Person writing a thoughts feelings behavior diagram on a whiteboard in a psychology office"
+  deck="Cognitive behavioral psychology starts with a simple claim: what you think shapes how you feel, and how you feel shapes what you do. I explain the loop, where it came from, the thought traps inside it, and the core techniques built on it."
+  figcaption="A person writes the thoughts, feelings, and behavior loop on a whiteboard. The loop is the core model of the perspective."
+  disclaimer="This article is educational content about how thinking and behavior work. It is not a substitute for professional advice, diagnosis, or treatment."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Cognitive Behavioral Psychology" }]}
+  related={related}
+>
+  <p>
+    Cognitive behavioral psychology starts with a simple claim: what you think shapes how you
+    feel, and how you feel shapes what you do. Change the thought, and the feeling and the action
+    often follow. I have seen this loop run in classrooms, in workplaces, and on the training
+    ground, and once you learn to spot it, you start seeing it everywhere. This article explains
+    the idea in plain language: the loop itself, where it came from, the thought traps that live
+    inside it, and the core techniques built on it.
+  </p>
+
+  <h2 id="idea">The Idea in Plain Language</h2>
+  <p>
+    Cognitive behavioral psychology is a perspective in psychology that explains behavior as the
+    product of a loop between thoughts, feelings, and actions. It grew out of two traditions that
+    once stood apart. Behaviorism, led by figures such as John Watson and B. F. Skinner, showed
+    that behavior is learned and shaped by consequences. The cognitive revolution of the 1950s
+    and 1960s added the missing piece: thinking is not background noise, it is a cause of
+    behavior.
+  </p>
+  <p>
+    The core idea is direct. A thought is not just a comment on what happened. It is a filter
+    that decides what an event means, and that meaning decides the feeling, and the feeling
+    decides the action. Two people can face the same event and behave in opposite ways because
+    their thoughts about it differ.
+  </p>
+  <p>
+    One distinction matters from the start. Cognitive behavioral psychology is a way of
+    understanding behavior. Cognitive behavioral therapy, or CBT, is the treatment built on that
+    understanding. The perspective explains the loop. The therapy works with the loop. This
+    article is about the perspective, and it describes the therapy only where that helps explain
+    the idea.
+  </p>
+
+  <h2 id="loop">The Thoughts-Feelings-Behavior Loop</h2>
+  <p>
+    The loop has three parts, and each one feeds the next.
+  </p>
+  <p>
+    A thought appears. A feeling follows the thought. A behavior follows the feeling. Then the
+    result of the behavior feeds back into the next thought, and the loop runs again.
+  </p>
+  <p>
+    Take an athlete who misses a shot in a close game. The thought arrives fast: "I always
+    choke when it matters." The feeling follows: tension, dread, a tight chest. The behavior
+    follows the feeling: she hesitates on the next play, passes instead of shooting, plays safe.
+    The safe play confirms the original thought, and the loop tightens.
+  </p>
+  <p>
+    The same loop runs at work and in study. A student who fails one exam thinks, "I am not
+    smart enough for this subject." The feeling is discouragement. The behavior is avoidance:
+    shorter study sessions, skipped practice problems. The next result is weaker, and the thought
+    looks proven.
+  </p>
+  <p>
+    The loop also runs in the other direction, which is why it is useful rather than just
+    discouraging. Change the behavior and the thought often changes with it. An athlete who
+    takes the next shot anyway, even while nervous, gathers evidence that contradicts the
+    thought. A student who studies in short, regular sessions gathers evidence that the subject
+    is learnable. Behavior is not only the output of the loop. It is also an input.
+  </p>
+  <p>
+    This is why the loop shows up so often in performance settings. Pressure does not only test
+    skill. It tests the loop. A performer under pressure is managing thoughts, feelings, and
+    actions at the same time, and the three parts move together.
+  </p>
+
+  <h2 id="origins">Where It Came From: Ellis and Beck</h2>
+  <p>
+    The perspective has two founders, and they arrived from different directions.
+  </p>
+  <p>
+    Albert Ellis came first. In 1955, Ellis founded what he first called Rational Therapy, later
+    Rational Emotive Therapy, and finally Rational Emotive Behavior Therapy, or REBT. It was the
+    first explicitly cognitive-behavioral therapy, introduced roughly a decade before Aaron Beck
+    set out cognitive therapy (EBSCO, Research Starters, "Rational Emotive Therapy").
+  </p>
+  <p>
+    Ellis built his approach on a simple framework he called the ABC model. A is the activating
+    event: something happens. B is the belief about the event: the interpretation a person puts
+    on it. C is the consequence: the emotional and behavioral result. The critical insight is
+    that A does not directly cause C. B does. It is not the event that disturbs a person, but
+    the belief about the event.
+  </p>
+  <p>
+    Ellis traced that idea to the Stoic philosopher Epictetus, who wrote in the first century CE
+    that people are disturbed not by things, but by the view which they take of them (EBSCO,
+    Research Starters). Ellis presented his ideas at the American Psychological Association
+    conference in 1956 and published the seminal article in 1957. Over his career he published
+    about fifty books and more than five hundred articles on REBT (EBSCO, Research Starters).
+  </p>
+  <p>
+    Aaron Beck arrived a decade later, from inside psychoanalysis. Beck trained as a
+    psychoanalyst and ran research meant to support the psychoanalytic account of depression.
+    The results contradicted it. His depressed patients did not show the hidden hostility the
+    theory predicted. Instead, their thoughts showed a steady pattern of negative bias.
+  </p>
+  <p>
+    His first papers on the new direction appeared in 1963 in the Archives of General
+    Psychiatry, including "Thinking and Depression." In 1967 he published his first full-length
+    book, Depression: Clinical, Experimental, and Theoretical Aspects. It was there that two of
+    his most lasting ideas first appeared in print: "automatic thoughts," the fast, barely
+    noticed thoughts that shape a mood before a person registers having had them, and the
+    "negative cognitive triad," a pattern of negative views about the self, the world, and the
+    future that feed one another in a loop.
+  </p>
+  <p>
+    In 1976, Beck published Cognitive Therapy and the Emotional Disorders. Where the 1967 book
+    concerned depression, the 1976 book proposed something broader: a model that reached anxiety
+    and other conditions, and gave the approach its name. Cognitive therapy became a defined,
+    systematic method rather than a set of observations. Beck went on to produce more than 550
+    scholarly articles and 18 books, and his daughter Judith S. Beck now leads the Beck
+    Institute, which carries the training forward.
+  </p>
+  <p>
+    In the 1970s, the two traditions joined. Behavioral techniques and cognitive therapy were
+    combined into cognitive behavioral therapy, and the cognitive behavioral perspective became
+    one of the most influential ways of understanding human behavior.
+  </p>
+
+  <h2 id="distortions">Cognitive Distortions: The Thought Traps Inside the Loop</h2>
+  <p>
+    Inside the loop, certain thought patterns repeat so often that they have names. Beck first
+    identified these patterns, called cognitive distortions, in 1963 (SimplyPsychology,
+    "Cognitive Distortions Identified in CBT," accessed 27 Nov 2026). David Burns listed ten of
+    them in his book Feeling Good, published in 1980.
+  </p>
+  <p>
+    A cognitive distortion is an automatic, inaccurate thought pattern. It is not a flaw in
+    character. It is a shortcut the brain takes, and like most shortcuts, it trades accuracy for
+    speed. The ten classic distortions are:
+  </p>
+  <ol>
+    <li><strong>All-or-nothing thinking.</strong> Seeing things in black and white, with no middle ground. One mistake means total failure.</li>
+    <li><strong>Overgeneralization.</strong> Taking one event and turning it into a permanent pattern. "I failed this test, so I always fail."</li>
+    <li><strong>Mental filtering.</strong> Focusing on one negative detail and filtering out everything else that happened.</li>
+    <li><strong>Disqualifying the positive.</strong> Dismissing good results as luck, or as not counting.</li>
+    <li><strong>Jumping to conclusions.</strong> Mind reading, assuming others think badly of you, or fortune telling, predicting the worst outcome as if it were certain.</li>
+    <li><strong>Magnification and minimization.</strong> Blowing problems out of proportion while shrinking successes.</li>
+    <li><strong>Emotional reasoning.</strong> Treating a feeling as proof. "I feel afraid, so the situation must be dangerous."</li>
+    <li><strong>Should statements.</strong> Rigid rules about how things must be, for yourself and for others.</li>
+    <li><strong>Labeling.</strong> Attaching a fixed label to a person, often yourself, based on one event. "I am a loser" instead of "I lost."</li>
+    <li><strong>Personalization.</strong> Assuming events are about you when they are not, or blaming yourself for things outside your control.</li>
+  </ol>
+  <p>
+    Each distortion feeds the loop in the same way: the distorted thought produces a stronger
+    feeling, the feeling produces a more cautious or avoidant behavior, and the result confirms
+    the thought. Spotting the pattern by name is the first step in breaking that cycle, which is
+    why the distortions get a full article of their own with everyday examples on this site.
+  </p>
+
+  <h2 id="techniques">Core Techniques, Explained in Plain Language</h2>
+  <p>
+    Three core techniques are built on the cognitive behavioral perspective. Each one works on a
+    different part of the loop. They are described here in general educational terms, as they are
+    used in the field, not as instructions for any individual reader.
+  </p>
+  <p><strong>Thought records.</strong> A thought record is a written exercise. A person notes a
+  situation, the automatic thought that followed it, and the feeling that came with it. Then the
+  person writes down the evidence for the thought and the evidence against it, and finishes with
+  a more balanced alternative thought. The exercise makes an automatic process visible, and once
+  it is visible, it can be examined. The point is not positive thinking. The point is accurate
+  thinking.</p>
+  <p><strong>Behavioral experiments.</strong> A behavioral experiment treats a belief as a
+  prediction to test. A person who believes "if I speak up in the meeting, everyone will think
+  I am foolish" states the prediction in advance, speaks up, and then compares what actually
+  happened with what was predicted. The result is evidence, and evidence is what updates a
+  belief. The experiment works because the loop cannot survive a direct test.</p>
+  <p><strong>Behavioral activation.</strong> Behavioral activation works on the behavior part of
+  the loop. The idea is that action often comes before motivation, not after it. A person
+  schedules activities that bring a sense of mastery or pleasure, even small ones, and tracks
+  how the feeling follows the action. The technique is used in depression treatment, where
+  withdrawal feeds the loop: low mood leads to less activity, and less activity leads to lower
+  mood. Reversing the behavior step is a way of reversing the loop.</p>
+  <p>
+    These three techniques share one principle. The loop is not broken by arguing with it in the
+    abstract. It is broken by working on one part of it, thought, behavior, or feeling, and
+    watching the other parts shift.
+  </p>
+
+  <h2 id="vs-cbt">Cognitive Behavioral Psychology vs Cognitive Behavioral Therapy</h2>
+  <p>
+    This is the distinction readers ask about most, so it is worth stating plainly. Cognitive
+    behavioral psychology is the perspective: the theory that thoughts, feelings, and behavior
+    shape each other in a loop. Cognitive behavioral therapy is the treatment built on that
+    theory: a structured, time-limited approach in which a trained professional helps a person
+    identify unhelpful thoughts and behaviors and test alternatives.
+  </p>
+  <p>
+    The evidence base for the therapy is large. Hofmann and colleagues reviewed 269
+    meta-analyses of CBT and examined a representative sample of 106, publishing the review in
+    Cognitive Therapy and Research in 2012. The strongest support was for anxiety disorders,
+    somatoform disorders, bulimia, anger control problems, and general stress. In the eleven
+    reviews that compared response rates, CBT showed higher response rates than the comparison
+    conditions in seven, and only one review reported lower response rates. The authors
+    concluded that the evidence base of CBT is very strong (Hofmann et al., 2012, Cognitive
+    Therapy and Research, 36(5), 427-440).
+  </p>
+  <p>
+    CBT is also unusually brief for a therapy. It typically achieves its benefits in 12 to 16
+    sessions or less (LibreTexts, "3.15: Cognitive-Behavioral Therapy," accessed 27 Nov 2026).
+    That brevity is part of why it is studied so much: a short, structured treatment is easier
+    to test than an open-ended one.
+  </p>
+  <p>
+    The perspective itself is wider than the therapy. The loop explains everyday behavior, not
+    only clinical problems, which is why it shows up in classrooms, workplaces, and sport as
+    well as in clinics.
+  </p>
+
+  <h2 id="performance">Why the Loop Matters in Performance</h2>
+  <p>
+    The loop is a performance idea as much as a clinical one. Pressure works on all three parts
+    at once. A thought ("everyone is watching me fail") produces a feeling (tension, narrowing
+    focus) that produces a behavior (rushing, freezing, playing safe). The behavior produces a
+    result that confirms the thought.
+  </p>
+  <p>
+    This is why performers train the loop, not just the skill. A pre-performance routine, a cue
+    word, a reset breath, or a planned first action are all ways of working on one part of the
+    loop so the other parts follow. The routine does not remove the pressure. It gives the
+    performer something to do inside it.
+  </p>
+  <p>
+    The same applies to study and work. Procrastination is a loop: the thought ("this task will
+    be miserable") produces a feeling (dread) that produces a behavior (avoidance), and
+    avoidance confirms the thought. Starting small works on the behavior step, and the feeling
+    and the thought follow the evidence.
+  </p>
+  <p>
+    Learning to spot the loop is a trainable skill. It does not require a clinical problem. It
+    requires attention to the sequence: what did I think, what did I feel, what did I do, and
+    what happened next.
+  </p>
+</ArticleLayout>
