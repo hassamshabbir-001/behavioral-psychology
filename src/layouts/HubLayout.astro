@@ -5,6 +5,7 @@ interface Props {
   title: string;
   description: string;
   date?: string; // ISO date for dateModified
+  published?: string; // ISO date for datePublished
   heroImage: string;
   heroAlt: string;
   heroWidth?: number;
@@ -16,7 +17,7 @@ interface Props {
 }
 
 const {
-  title, description, date = "2026-11-03",
+  title, description, date = "2026-11-03", published = "2026-11-03",
   heroImage, heroAlt, heroWidth = 1168, heroHeight = 784,
   deck = "", crumbs = [], faqs = [], explore = [],
 } = Astro.props;
@@ -43,6 +44,7 @@ const jsonLd = {
       "url": pageUrl,
       "name": title,
       "description": description,
+      "datePublished": published,
       "dateModified": date,
       "author": { "@type": "Person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/" },
       "publisher": { "@type": "Organization", "name": "Behavioral Psychology", "url": site + "/" },

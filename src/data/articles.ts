@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "operant-conditioning",
+    title: "Operant Conditioning: How Reinforcement and Punishment Shape Behavior",
+    description: "Operant conditioning explains how consequences shape behavior. Learn the four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples.",
+    date: "2026-12-03",
+    image: "/images/hero-operant-conditioning.webp",
+    imageAlt: "A trainer's hand offering a treat to a dog sitting on command in a bright training room",
+    href: "/operant-conditioning/",
+    kicker: "Foundations",
+  },
+  {
     slug: "applied-behavioral-psychology",
     title: "Applied Behavioral Psychology: ABA, Careers & Certification",
     description: "Applied behavioral psychology explained: what ABA is, the three branches, where it is used, and the RBT to BCBA career ladder with certification steps.",
