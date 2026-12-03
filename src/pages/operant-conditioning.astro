@@ -1,0 +1,242 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "idea", label: "The idea in plain language" },
+  { id: "origins", label: "Thorndike, Skinner, and the box" },
+  { id: "quadrants", label: "The four quadrants: reinforcement and punishment" },
+  { id: "schedules", label: "Reinforcement schedules: why timing matters" },
+  { id: "shaping", label: "Shaping, extinction, and the extinction burst" },
+  { id: "vs-classical", label: "Operant conditioning vs classical conditioning" },
+  { id: "real-life", label: "Where it shows up in real life" },
+  { id: "mistakes", label: "The mistakes people make with it" },
+];
+
+const takeaways = [
+  "Operant conditioning is learning through consequences: reinforcement increases a behavior and punishment decreases it, and the two pairs combine into four quadrants.",
+  "Thorndike stated the law of effect in 1898, and Skinner built operant conditioning on it in The Behavior of Organisms (1938), measuring learning by the rate of lever presses in the Skinner box.",
+  "Positive means adding and negative means removing; negative reinforcement is not punishment, it is reinforcement by removal.",
+  "Variable ratio schedules produce the highest, steadiest responding and the hardest behavior to extinguish, which is why slot machines and phone checking are so sticky.",
+  "Shaping builds a behavior step by step, extinction fades it when reinforcement stops, and the extinction burst makes it spike first.",
+];
+
+const faqs = [
+  {
+    q: "What is operant conditioning in simple terms?",
+    a: "Learning through consequences. A behavior followed by a reward becomes more likely, a behavior followed by a penalty becomes less likely, and a behavior followed by nothing slowly fades. It deals with voluntary behavior, the things you choose to do."
+  },
+  {
+    q: "What is the difference between negative reinforcement and punishment?",
+    a: "Negative reinforcement increases a behavior by removing something unpleasant, such as the seatbelt beep stopping when you buckle up. Punishment always decreases a behavior, either by adding something unpleasant or by removing something pleasant. They move behavior in opposite directions."
+  },
+  {
+    q: "What are the four types of operant conditioning?",
+    a: "Positive reinforcement (add something pleasant, behavior increases), negative reinforcement (remove something unpleasant, behavior increases), positive punishment (add something unpleasant, behavior decreases), and negative punishment (remove something pleasant, behavior decreases)."
+  },
+  {
+    q: "What is a reinforcement schedule?",
+    a: "The rule for when a reward arrives. Continuous reinforcement rewards every response and teaches fastest. Partial schedules reward only some responses; a variable ratio schedule, where the reward comes after an unpredictable number of responses, produces the highest, steadiest responding."
+  },
+  {
+    q: "What is the difference between operant conditioning and classical conditioning?",
+    a: "Classical conditioning pairs two stimuli and produces an automatic, reflexive response, such as a bell triggering salivation. Operant conditioning pairs a behavior with a consequence and deals with voluntary behavior. One is about association, the other about consequences."
+  },
+  {
+    q: "Can operant conditioning help build a habit?",
+    a: "Yes, in general educational terms. Design the loop: a clear cue, a small behavior, and a consequence that follows fast, usually a reward. Reward every time at first, then switch to an unpredictable schedule once the behavior is established. This is general information about how learning works, not advice for any individual situation."
+  },
+];
+
+const sources = [
+  { label: "OpenStax, Psychology, 6.3 Operant Conditioning (accessed 3 Dec 2026)", href: "https://openstax.org/books/psychology/pages/6-3-operant-conditioning" },
+  { label: "ThoughtCo, What Is Operant Conditioning? Definition and Examples", href: "https://www.thoughtco.com/operant-conditioning-definition-examples-4491210" },
+  { label: "Fiveable, Operant Conditioning AP Psychology Definition", href: "https://fiveable.me/ap-psych-revised/unit-3/8-operant-conditioning/study-guide/Xm5MTJSoAPDoVPrr" },
+];
+
+const related = [
+  { title: "Cognitive Behavioral Psychology", href: "/cognitive-behavioral-psychology/", description: "The thoughts-feelings-behavior loop and the techniques built on it." },
+  { title: "What Is Behavioral Psychology?", href: "/what-is-behavioral-psychology/", description: "The definition, principles, and history behind the applied field." },
+  { title: "Applied Behavioral Psychology", href: "/applied-behavioral-psychology/", description: "ABA in practice, and the career ladder." },
+];
+---
+
+<!--
+  EDITOR NOTE, NOT FOR PUBLICATION:
+  Author-credentials block: TO BE ADDED AT THE APPROVAL STAGE. Do not publish with invented
+  credentials. Hassam to supply the exact credential wording he wants shown. This article
+  contains no credential claims about Hassam.
+  Advice-framing decision pending his call at approval. The article is written in general
+  educational terms. Techniques are described, not prescribed to individual readers. If he wants
+  advice or treatment framing added, that decision and its exact wording come at approval, and
+  the disclaimer must be revised to match.
+  The internal link targets were verified against src/pages/ files.
+-->
+
+<ArticleLayout
+  title="Operant Conditioning: How Reinforcement and Punishment Shape Behavior"
+  description="Operant conditioning explains how consequences shape behavior. Learn the four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples."
+  date="2026-12-03"
+  heroImage="/images/hero-operant-conditioning.webp"
+  heroAlt="A trainer's hand offering a treat to a dog sitting on command in a bright training room"
+  deck="Operant conditioning is the simplest explanation I know for why we repeat some behaviors and drop others: consequences teach us. I explain the four quadrants, the schedules that deliver rewards, shaping, extinction, and where the whole system shows up in real life."
+  figcaption="A dog sits on command for a treat. Positive reinforcement: a pleasant consequence that makes a behavior more likely."
+  disclaimer="This article is educational content about how behavior works. It is not a substitute for professional advice, diagnosis, or treatment."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Operant Conditioning" }]}
+  related={related}
+>
+  <p>
+    Operant conditioning is the simplest explanation I know for why we repeat some behaviors and
+    drop others. A behavior followed by a good consequence gets repeated. A behavior followed by
+    a bad consequence gets dropped. That is the whole idea, and it explains more of everyday life
+    than most people expect. I have watched this pattern run in classrooms, in training, and in
+    my own routines.
+  </p>
+
+  <h2 id="idea">The Idea in Plain Language</h2>
+  <p>
+    Operant conditioning is learning through consequences. The word "operant" means the behavior
+    operates on the environment: you do something, something follows, and what follows decides
+    whether you do it again. It deals with voluntary behavior, the things you choose to do.
+  </p>
+  <p>
+    Psychologists describe it as a three-part sequence: a cue, a behavior, and a consequence.
+    The cue sets the occasion. A behavior that earns a reward becomes more likely. A behavior
+    that earns a penalty becomes less likely. A behavior that earns nothing at all slowly fades.
+  </p>
+
+  <h2 id="origins">Thorndike, Skinner, and the Box</h2>
+  <p>
+    The idea started with Edward Thorndike. In 1898, Thorndike put cats in "puzzle boxes" and
+    watched them escape. At first the cats scratched and bit at random, until one pressed the
+    lever that opened the door and escaped to a scrap of fish. Soon the cat pressed the lever
+    almost at once. Thorndike called this the law of effect: behaviors followed by satisfying
+    consequences are repeated, and behaviors followed by unpleasant consequences are not.
+  </p>
+  <p>
+    B. F. Skinner built the full theory on Thorndike's law. In The Behavior of Organisms (1938),
+    Skinner ran experiments in which rats pressed a lever in a small chamber for food pellets,
+    and pigeons pecked a key for the same reward. The chamber became known as the Skinner box.
+    Skinner measured learning by the rate of responding: when food followed the press, the rate
+    went up, and when food stopped, the rate went down.
+  </p>
+  <p>
+    Skinner went further: he argued psychology should study observable behavior and its
+    consequences, and set out the terms the field still uses today.
+  </p>
+
+  <h2 id="quadrants">The Four Quadrants: Reinforcement and Punishment</h2>
+  <p>
+    Two words cause most of the confusion. Positive and negative do not mean good and bad:
+    positive means something is added, negative means something is removed. Reinforcement means a
+    behavior increases, punishment means it decreases. Together they make four quadrants.
+  </p>
+  <p><strong>Positive reinforcement</strong> adds something pleasant to increase a behavior. A dog
+  gets a treat for sitting on command, so it sits again.</p>
+  <p><strong>Negative reinforcement</strong> removes something unpleasant to increase a behavior.
+  You put on your seatbelt and the annoying beeping stops, so you keep buckling up.</p>
+  <p><strong>Positive punishment</strong> adds something unpleasant to decrease a behavior. A
+  driver gets a speeding ticket, so she slows down.</p>
+  <p><strong>Negative punishment</strong> removes something pleasant to decrease a behavior. A
+  teenager loses phone privileges for breaking curfew, so the curfew gets respected.</p>
+  <p>
+    A primary reinforcer satisfies a biological need: food, water, rest. A secondary reinforcer
+    has learned value: money, grades, praise, tokens.
+  </p>
+
+  <h2 id="schedules">Reinforcement Schedules: Why Timing Matters</h2>
+  <p>
+    A schedule is the rule for when a reward arrives, and the rule changes everything. Skinner
+    and Charles Ferster mapped the main schedules in Schedules of Reinforcement (1957), and their
+    findings still hold.
+  </p>
+  <p><strong>Continuous reinforcement</strong> rewards every single response. It is the fastest
+  way to teach a new behavior, and the weakest way to keep one: when the reward stops, the
+  behavior fades fast.</p>
+  <p><strong>A fixed ratio</strong> rewards after a set number of responses, such as a bonus after
+  every ten sales. It produces a high, steady rate of responding, with a short pause after each
+  reward.</p>
+  <p><strong>A variable ratio</strong> rewards after an unpredictable number of responses. It
+  produces the highest and steadiest rates of all, and the behavior is the hardest to
+  extinguish. Slot machines run on a variable ratio schedule. Checking your phone works the same
+  way.</p>
+  <p><strong>A fixed interval</strong> rewards the first response after a set time, such as a
+  paycheck every two weeks. <strong>A variable interval</strong> rewards after an unpredictable
+  time, such as a manager praising good work at random, and produces a slow, steady rate.</p>
+  <p>
+    The practical point is simple. If you want a new behavior to start, reward it every time. If
+    you want it to last, switch to an unpredictable schedule once it is established.
+  </p>
+
+  <h2 id="shaping">Shaping, Extinction, and the Extinction Burst</h2>
+  <p>
+    Most useful behaviors do not appear all at once. Shaping reinforces small steps toward the
+    final behavior: a dog is rewarded first for lying down, then for turning its head, then for
+    rolling partway. The same logic teaches a child to read or an athlete to change a technique.
+  </p>
+  <p>
+    Extinction is the other side. When reinforcement stops, the behavior fades. A child who stops
+    getting attention for tantrums gradually stops throwing them.
+  </p>
+  <p>
+    There is one catch. Before a behavior fades, it often gets worse first. Psychologists call
+    this the extinction burst: the behavior spikes, as if trying harder to make the old
+    consequence return. A vending machine that takes your money gets kicked. Knowing the burst is
+    coming keeps people from giving up just before the behavior fades.
+  </p>
+
+  <h2 id="vs-classical">Operant Conditioning vs Classical Conditioning</h2>
+  <p>
+    Operant conditioning is often confused with classical conditioning, and the difference is
+    worth stating plainly. Classical conditioning, Pavlov's work, pairs two stimuli: a bell with
+    food, until the bell alone triggers salivation. The response is automatic, and the learner is
+    passive.
+  </p>
+  <p>
+    Operant conditioning pairs a behavior with a consequence. The response is voluntary. The
+    learner is active: it does something, and what follows decides whether it does it again.
+  </p>
+  <p>
+    The two often run together. A student may dread a test paper (classical) and avoid studying
+    because avoidance removes the dread (operant).
+  </p>
+
+  <h2 id="real-life">Where It Shows Up in Real Life</h2>
+  <p>
+    Operant conditioning is the backbone of applied behavioral work. In education, token economies
+    let students earn tokens for desired behavior and exchange them for privileges; Ayllon and
+    Azrin set out the first one in a psychiatric hospital in 1968.
+  </p>
+  <p>
+    In parenting, sticker charts are positive reinforcement and time-out is negative punishment:
+    removing a pleasant activity to reduce a behavior. In animal training, clicker training marks
+    the exact behavior with a sound and follows it with a reward, which is shaping with precise
+    timing.
+  </p>
+  <p>
+    I use this framework when I work on performance. A routine that is rewarded gets repeated,
+    and an action that removes tension gets repeated too, because removing something unpleasant is
+    also reinforcement.
+  </p>
+
+  <h2 id="mistakes">The Mistakes People Make With It</h2>
+  <p>
+    The most common mistake is calling negative reinforcement a punishment. It is the opposite:
+    negative reinforcement increases a behavior by removing something unpleasant. Punishment
+    always decreases a behavior. The words positive and negative describe adding and removing,
+    not good and bad.
+  </p>
+  <p>
+    The second mistake is relying on punishment alone. Punishment tells a person what not to do,
+    but it does not teach what to do instead, and it breeds fear and avoidance. The fix is to
+    pair a consequence that reduces the unwanted behavior with reinforcement for its replacement.
+  </p>
+  <p>
+    The third mistake is bad timing. A consequence that arrives long after the behavior has
+    little effect, because the learner cannot connect the two. The rule is simple: the faster the
+    consequence follows the behavior, the stronger the learning.
+  </p>
+</ArticleLayout>
