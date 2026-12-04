@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "classical-conditioning",
+    title: "Classical Conditioning: How Associations Shape Behavior",
+    description: "Classical conditioning explains how associations shape behavior. Learn Pavlov's dogs, UCS, UCR, CS and CR, acquisition, extinction, generalization, and Little Albert.",
+    date: "2026-12-04",
+    image: "/images/hero-classical-conditioning.webp",
+    imageAlt: "A dog sitting attentively beside a brass bell on a wooden table in a bright room",
+    href: "/classical-conditioning/",
+    kicker: "Foundations",
+  },
+  {
     slug: "operant-conditioning",
     title: "Operant Conditioning: How Reinforcement and Punishment Shape Behavior",
     description: "Operant conditioning explains how consequences shape behavior. Learn the four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples.",

@@ -1,0 +1,263 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "pavlov", label: "Pavlov and the dogs" },
+  { id: "four-terms", label: "The four terms, in plain language" },
+  { id: "three-stages", label: "The three stages" },
+  { id: "acquisition", label: "Acquisition, extinction, and spontaneous recovery" },
+  { id: "generalization", label: "Generalization and discrimination" },
+  { id: "little-albert", label: "Little Albert" },
+  { id: "real-life", label: "Where it shows up in real life" },
+  { id: "performance", label: "Classical conditioning and performance" },
+  { id: "vs-operant", label: "Classical conditioning vs operant conditioning" },
+  { id: "mistakes", label: "The mistakes people make with it" },
+];
+
+const takeaways = [
+  "Classical conditioning is learning by association: a neutral stimulus paired repeatedly with an unconditioned stimulus becomes a conditioned stimulus that triggers the response on its own.",
+  "Pavlov discovered it by accident in the 1890s while studying digestion in dogs, and published the work in English as Conditioned Reflexes in 1927.",
+  "UCS is food, UCR is salivation to food, CS is the bell after training, CR is salivation to the bell. The UCR and CR are the same response, triggered by different events.",
+  "Extinction fades a conditioned response when the CS appears without the UCS, but spontaneous recovery can bring it back after a rest, so extinction is not erasure.",
+  "Little Albert showed fear can be conditioned in a human infant and can generalize to similar stimuli, and systematic desensitization uses the same mechanism to treat phobias.",
+  "In performance, a steady pre-performance routine becomes a conditioned stimulus for readiness, which is why the routine must stay consistent to work.",
+];
+
+const faqs = [
+  {
+    q: "What is classical conditioning in simple terms?",
+    a: "Learning by association. A neutral signal is paired repeatedly with something that already triggers a response, until the signal alone triggers the response. Pavlov's dogs salivating to a bell is the classic example."
+  },
+  {
+    q: "What is the difference between a conditioned stimulus and an unconditioned stimulus?",
+    a: "An unconditioned stimulus triggers a response naturally, without learning, such as food triggering salivation. A conditioned stimulus is a formerly neutral stimulus that triggers the response only after it has been paired with the unconditioned stimulus, such as a bell after training."
+  },
+  {
+    q: "What is the difference between classical conditioning and operant conditioning?",
+    a: "Classical conditioning pairs two stimuli and produces an automatic, reflexive response, such as a bell triggering salivation. Operant conditioning pairs a behavior with a consequence and deals with voluntary behavior. One is about association, the other about consequences."
+  },
+  {
+    q: "What is extinction in classical conditioning?",
+    a: "The weakening of a conditioned response when the conditioned stimulus is presented repeatedly without the unconditioned stimulus. The bell rings, no food follows, and salivation fades. Extinction is not erasure, because spontaneous recovery can bring the response back after a rest."
+  },
+  {
+    q: "What was the Little Albert experiment?",
+    a: "In 1920, Watson and Rayner paired a white rat with a loud, frightening noise for a nine-month-old infant, until the rat alone caused fear. The fear generalized to other furry objects. The study is famous and also criticized today, because the researchers did not remove the fear they had created."
+  },
+  {
+    q: "Can classical conditioning help with phobias?",
+    a: "Yes, in general educational terms. Systematic desensitization pairs the feared stimulus with relaxation in small, graded steps, so a new, calm association replaces the fear response. This is general information about how learning works, not advice for any individual situation."
+  },
+];
+
+const sources = [
+  { label: "OpenStax, Psychology, 6.2 Classical Conditioning (accessed 4 Dec 2026)", href: "https://openstax.org/books/psychology/pages/6-2-classical-conditioning" },
+  { label: "LibreTexts, Psychology, 5.3 Classical Conditioning (accessed 4 Dec 2026)", href: "https://socialsci.libretexts.org/@api/deki/pages/319467/pdf/4.3%253A%2bClassical%2bConditioning.pdf" },
+  { label: "Psychology Roots, Classical Conditioning Explained: Pavlov's Dogs (accessed 4 Dec 2026)", href: "https://psychologyroots.com/classical-conditioning/" },
+];
+
+const related = [
+  { title: "Operant Conditioning: How Reinforcement and Punishment Shape Behavior", href: "/operant-conditioning/", description: "Operant conditioning explains how consequences shape behavior. Learn the four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples." },
+  { title: "Cognitive Behavioral Psychology: Thoughts Shape Behavior", href: "/cognitive-behavioral-psychology/", description: "Cognitive behavioral psychology: thoughts, feelings, and behavior shape each other in a loop. History, distortions, and core techniques, explained plainly." },
+  { title: "What Is Behavioral Psychology? Definition and Basics", href: "/what-is-behavioral-psychology/", description: "Behavioral psychology studies how environment shapes behavior. Learn its definition, key principles, history, and real-world applications." },
+];
+---
+
+<!--
+  EDITOR NOTE, NOT FOR PUBLICATION:
+  Author-credentials block: TO BE ADDED AT THE APPROVAL STAGE. Do not publish with invented
+  credentials. Hassam to supply the exact credential wording he wants shown. This article
+  contains no credential claims about Hassam.
+  Advice-framing decision pending his call at approval. The article is written in general
+  educational terms. Techniques are described, not prescribed to individual readers. If he wants
+  advice or treatment framing added, that decision and its exact wording come at approval, and
+  the disclaimer must be revised to match.
+  The internal link targets were verified against src/pages/ files.
+-->
+
+<ArticleLayout
+  title="Classical Conditioning: How Associations Shape Behavior"
+  description="Classical conditioning explains how associations shape behavior. Learn Pavlov's dogs, UCS, UCR, CS and CR, acquisition, extinction, generalization, and Little Albert."
+  date="2026-12-04"
+  heroImage="/images/hero-classical-conditioning.webp"
+  heroAlt="A dog sitting attentively beside a brass bell on a wooden table in a bright room"
+  deck="Classical conditioning is learning by association: a signal that once meant nothing starts to trigger a response because it has been paired, again and again, with something that already triggers that response. I explain Pavlov's dogs, the four terms, acquisition and extinction, Little Albert, and where the same mechanism shows up in real life and in performance."
+  figcaption="A dog sits attentively beside a brass bell on a wooden table in a bright room."
+  disclaimer="This article is educational content about how behavior works. It is not a substitute for professional advice, diagnosis, or treatment."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Classical Conditioning" }]}
+  related={related}
+>
+  <p>
+    Classical conditioning is learning by association. A signal that once meant nothing starts to
+    trigger a response because it has been paired, again and again, with something that already
+    triggers that response. The bell does not make the dog salivate. The pairing does. I use this
+    idea whenever I want to understand why a place, a sound, or a moment before a performance can
+    change how a person feels before anything has even happened.
+  </p>
+
+  <h2 id="pavlov">Pavlov and the Dogs</h2>
+  <p>
+    Ivan Pavlov was a Russian physiologist, not a psychologist, and he was not trying to study
+    learning at all. He was studying digestion in dogs in the 1890s, measuring how much saliva
+    they produced in response to food. Then he noticed something odd. The dogs began to salivate
+    not only at the taste of food, but at the sight of food, at the sight of an empty food bowl,
+    and even at the sound of the laboratory assistant's footsteps.
+  </p>
+  <p>
+    Pavlov followed the observation instead of dismissing it. He designed controlled experiments
+    in which he paired a neutral signal, such as a tone or a bell, with food, and measured
+    salivation. His findings were published in English as Conditioned Reflexes in 1927, and the
+    work won him the Nobel Prize in 1904. The bell is a later simplification. In the laboratory
+    he used a range of signals, including metronomes, buzzers, lights, and tones.
+  </p>
+
+  <h2 id="four-terms">The Four Terms, in Plain Language</h2>
+  <p>
+    Four terms carry the whole theory, and they are easier than they look.
+  </p>
+  <p><strong>Unconditioned stimulus (UCS):</strong> something that naturally and automatically
+  triggers a response without any learning. For Pavlov's dogs, this was food.</p>
+  <p><strong>Unconditioned response (UCR):</strong> the natural, unlearned reaction to the UCS.
+  Here, salivation at the sight and taste of food.</p>
+  <p><strong>Neutral stimulus (NS):</strong> something that produces no particular response at
+  first. The bell, before any training.</p>
+  <p><strong>Conditioned stimulus (CS):</strong> the formerly neutral stimulus after training.
+  The bell, after it has been paired with food again and again.</p>
+  <p><strong>Conditioned response (CR):</strong> the learned response to the CS. Salivation at
+  the sound of the bell, even when no food follows.</p>
+  <p>
+    The UCR and the CR are the same physical response, salivation, triggered by different events.
+    The NS and the CS are the same stimulus, before and after learning.
+  </p>
+
+  <h2 id="three-stages">The Three Stages</h2>
+  <p>
+    Before conditioning, food (UCS) produces salivation (UCR), while the tone (NS) produces no
+    relevant response. During conditioning, the tone is presented just before the food, over and
+    over. Tone, then food. Tone, then food. After conditioning, the tone alone produces salivation
+    (CR).
+  </p>
+  <p>
+    Timing matters. The signal works best when it comes shortly before the food, not after it. The
+    CS must reliably predict the UCS. A signal that sometimes predicts food and sometimes predicts
+    nothing is learned slowly, if at all.
+  </p>
+
+  <h2 id="acquisition">Acquisition, Extinction, and Spontaneous Recovery</h2>
+  <p><strong>Acquisition</strong> is the initial phase, when the association between the neutral
+  stimulus and the UCS is established. The strength of the conditioned response grows with
+  repeated pairings.</p>
+  <p><strong>Extinction</strong> is what happens when the CS is presented repeatedly without the
+  UCS. The bell rings, no food follows, and salivation fades. Extinction is not forgetting, and
+  it is not unlearning in the simple sense. The association weakens, but it is not erased.</p>
+  <p><strong>Spontaneous recovery</strong> proves that point. After extinction, and after a rest
+  period with no presentations at all, the bell can trigger salivation again, weaker than before.
+  The learned response returns on its own, which is why a fear or a habit that seemed gone can
+  come back in the same place where it was learned.</p>
+
+  <h2 id="generalization">Generalization and Discrimination</h2>
+  <p><strong>Generalization</strong> is when the conditioned response spreads to stimuli similar
+  to the CS. A dog conditioned to salivate to one tone may salivate to a slightly different tone
+  too. A person who was frightened by one dog may feel uneasy around dogs that look similar.</p>
+  <p><strong>Discrimination</strong> is the opposite skill. The learner responds to one specific
+  stimulus and not to similar ones, because only the specific stimulus was paired with the UCS. A
+  dog can learn to salivate to one tone and not to another, if only the first tone is ever
+  followed by food.</p>
+  <p>
+    Together, generalization and discrimination explain why learned reactions can feel both too
+    broad and surprisingly precise at the same time.
+  </p>
+
+  <h2 id="little-albert">Little Albert</h2>
+  <p>
+    The most famous human demonstration came from John B. Watson and Rosalie Rayner in 1920. They
+    worked with a nine-month-old infant known as Little Albert. At first Albert showed no fear of
+    a white rat. Watson and Rayner then paired the rat with a loud, frightening noise, made by
+    striking a steel bar behind the child. After several pairings, Albert cried and tried to crawl
+    away at the sight of the rat alone.
+  </p>
+  <p>
+    The rat had become a conditioned stimulus, and the fear was the conditioned response. The fear
+    also generalized. Albert showed distress at other furry objects, including a rabbit, a fur
+    coat, and a Santa Claus mask. The study is cited in almost every textbook, and it is also
+    criticized today, because the researchers did not decondition the fear they had created, and
+    because later scholars have questioned details of the case. Both parts belong in the story:
+    the demonstration was powerful, and the ethics would not pass today.
+  </p>
+
+  <h2 id="real-life">Where It Shows Up in Real Life</h2>
+  <p>
+    Classical conditioning runs through everyday life. A song from a particular summer can bring
+    back the feeling of that summer. The smell of a hospital corridor can raise anxiety before any
+    treatment begins. A phone notification sound can trigger a small lift of attention, because it
+    has been paired with messages that matter.
+  </p>
+  <p>
+    The same mechanism explains some phobias. A person who was frightened in an elevator may feel
+    fear at the sight of any elevator, because the place became a conditioned stimulus. It also
+    explains the treatment. Systematic desensitization, developed by Joseph Wolpe, pairs the
+    feared stimulus with relaxation in small, graded steps, so a new association replaces the old
+    one. The feared thing is presented while the person is calm, again and again, until calm
+    becomes the response.
+  </p>
+  <p>
+    Drug tolerance is another example. The environment where a drug is usually taken becomes a
+    conditioned stimulus, and the body prepares a compensatory response. That is one reason the
+    same dose can have a stronger effect in an unfamiliar place.
+  </p>
+
+  <h2 id="performance">Classical Conditioning and Performance</h2>
+  <p>
+    I see the same mechanism in performance work, and it is the useful side of the theory. A
+    pre-performance routine becomes a conditioned stimulus. When an athlete repeats the same
+    sequence before every good performance, the sequence itself starts to trigger readiness. The
+    walk to the line, the breath, the cue word, the first movement: each of these was once
+    neutral, and each now predicts the performance state.
+  </p>
+  <p>
+    That is why a consistent routine matters more than a clever one. The routine does not need to
+    be complicated. It needs to be repeated, in the same order, paired with focused execution, so
+    the association has time to form. Change the routine every week and no association forms. Keep
+    it steady and the routine starts to do part of the work for you.
+  </p>
+
+  <h2 id="vs-operant">Classical Conditioning vs Operant Conditioning</h2>
+  <p>
+    The two are often confused, and the difference is worth stating plainly. Classical
+    conditioning pairs two stimuli, and the response is automatic. The learner is passive: a bell
+    predicts food, and salivation follows.
+  </p>
+  <p>
+    Operant conditioning pairs a behavior with a consequence, and the response is voluntary. The
+    learner is active: it does something, and what follows decides whether it does it again.
+  </p>
+  <p>
+    The two often run together. A student may dread a test paper, which is classical, and avoid
+    studying because avoidance removes the dread, which is operant.
+  </p>
+
+  <h2 id="mistakes">The Mistakes People Make With It</h2>
+  <p>
+    The most common mistake is treating a conditioned response as proof that the stimulus caused
+    the feeling directly. It did not. The pairing did. Change the pairing and the response
+    changes.
+  </p>
+  <p>
+    The second mistake is expecting extinction to be permanent. Spontaneous recovery means a faded
+    response can return, especially in the place where it was learned. The fix is not to be
+    surprised by the return, but to keep presenting the CS without the UCS until the response
+    fades again.
+  </p>
+  <p>
+    The third mistake is confusing generalization with the original learning. A fear that spreads
+    to similar things is not a new fear. It is the same association, applied too broadly.
+    Discrimination training, presenting the similar stimulus without the UCS, narrows it back
+    down.
+  </p>
+
+  <p>In-text citations: Pavlov, I. P. (1927). Conditioned Reflexes; Watson, J. B., &amp; Rayner, R. (1920). Conditioned emotional reactions. Journal of Experimental Psychology, 3(1), 1-14; Wolpe, J. (1958). Psychotherapy by Reciprocal Inhibition.</p>
+</ArticleLayout>
