@@ -1,0 +1,326 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "what-it-means", label: "What reinforcement in psychology actually means" },
+  { id: "positive", label: "Positive reinforcement" },
+  { id: "negative", label: "Negative reinforcement" },
+  { id: "not-punishment", label: "Reinforcement is not punishment" },
+  { id: "primary-secondary", label: "Primary and secondary reinforcers" },
+  { id: "schedules", label: "Schedules of reinforcement" },
+  { id: "shaping", label: "Shaping" },
+  { id: "extinction", label: "Extinction and the extinction burst" },
+  { id: "real-life", label: "Where it shows up in real life" },
+  { id: "mistakes", label: "The mistakes people make with it" },
+];
+
+const takeaways = [
+  "Reinforcement in psychology is any consequence that makes a behavior more likely to happen again, and it is defined by its effect, not by the giver's intention.",
+  "Positive reinforcement adds something pleasant; negative reinforcement removes something unpleasant. Both increase behavior, and neither word means good or bad.",
+  "Negative reinforcement is not punishment. Escape ends an unpleasant state, avoidance prevents one, and avoidance is reinforced every time it succeeds.",
+  "Primary reinforcers meet biological needs directly; secondary reinforcers like money, tokens, and praise gain power through association.",
+  "Variable-ratio schedules, where rewards arrive after an unpredictable number of responses, produce the highest and most durable rates of behavior.",
+  "When reinforcement stops, behavior often spikes before it fades. That extinction burst is a sign extinction is working, and giving in during it makes the behavior stronger.",
+];
+
+const faqs = [
+  {
+    q: "What is reinforcement in psychology in simple terms?",
+    a: "Reinforcement is a consequence that makes a behavior more likely to happen again. If a behavior increases after a consequence follows it, that consequence was a reinforcer. The definition depends on the effect on behavior, not on whether the consequence was meant as a reward."
+  },
+  {
+    q: "What is the difference between positive and negative reinforcement?",
+    a: "Positive reinforcement strengthens behavior by adding something pleasant, such as praise after finished homework. Negative reinforcement strengthens behavior by removing something unpleasant, such as a headache going away after a painkiller. Positive means adding and negative means removing; both increase behavior."
+  },
+  {
+    q: "Is negative reinforcement the same as punishment?",
+    a: "No. Negative reinforcement increases behavior by removing something unpleasant. Punishment decreases behavior. If the behavior became more likely, reinforcement happened, even if something unpleasant was involved in the process."
+  },
+  {
+    q: "What are the four schedules of partial reinforcement?",
+    a: "Fixed-ratio rewards after a set number of responses, variable-ratio after an unpredictable number, fixed-interval for the first response after a set time, and variable-interval for the first response after an unpredictable time. Variable-ratio schedules, like slot machines, produce the most persistent behavior."
+  },
+  {
+    q: "What is shaping in reinforcement?",
+    a: "Shaping is reinforcing small steps that move closer to a target behavior, then gradually raising the standard. It is how complex behaviors are taught when the full behavior would never appear on its own, from a pigeon turning in a circle to a child learning to write."
+  },
+  {
+    q: "Why does behavior get worse before it gets better when rewards stop?",
+    a: "That spike is called an extinction burst. When a behavior that used to be reinforced stops producing the reward, the learner tries harder before giving up. The burst is temporary, but giving in during it reinforces the stronger version of the behavior and makes it harder to change later."
+  },
+];
+
+const sources = [
+  { label: "OpenStax, Psychology, 6.3 Operant Conditioning (accessed 5 Dec 2026)", href: "https://openstax.org/books/psychology/pages/6-3-operant-conditioning" },
+  { label: "LibreTexts, Introduction to Psychology, 3.4 Changing Behavior Through Reinforcement and Punishment (accessed 5 Dec 2026)", href: "https://socialsci.libretexts.org/Courses/Rio_Hondo/Introduction_to_Psychology_2020_(Pilati)/03%3A_Learning/3.04%3A_Changing_Behavior_Through_Reinforcement_and_Punishment-_Operant_Conditioning" },
+  { label: "CUNY Pressbooks, Introduction to Psychology, 7.2 Changing Behavior Through Reinforcement and Punishment (accessed 5 Dec 2026)", href: "https://pressbooks.cuny.edu/intropsychhurson/chapter/7-2-changing-behavior-through-reinforcement-and-punishment-operant-conditioning/" },
+];
+
+const related = [
+  { title: "Operant Conditioning: How Reinforcement and Punishment Shape Behavior", href: "/operant-conditioning/", description: "Operant conditioning explains how consequences shape behavior. Learn the four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples." },
+  { title: "Classical Conditioning: How Associations Shape Behavior", href: "/classical-conditioning/", description: "Classical conditioning explains how associations shape behavior. Learn Pavlov's dogs, UCS, UCR, CS and CR, acquisition, extinction, generalization, and Little Albert." },
+  { title: "What Is Behavioral Psychology? Definition and Basics", href: "/what-is-behavioral-psychology/", description: "Behavioral psychology studies how environment shapes behavior. Learn its definition, key principles, history, and real-world applications." },
+];
+---
+
+<!--
+  EDITOR NOTE, NOT FOR PUBLICATION:
+  Author-credentials block: TO BE ADDED AT THE APPROVAL STAGE. Do not publish with invented
+  credentials. Hassam to supply the exact credential wording he wants shown. This article
+  contains no credential claims about Hassam.
+  Advice-framing decision pending his call at approval. The article is written in general
+  educational terms. Techniques are described, not prescribed to individual readers. If he wants
+  advice or treatment framing added, that decision and its exact wording come at approval, and
+  the disclaimer must be revised to match.
+  The internal link targets were verified against src/pages/ files.
+-->
+
+<ArticleLayout
+  title="Reinforcement in Psychology: How Rewards Shape Behavior"
+  description="Reinforcement in psychology is how rewards shape behavior. Learn positive and negative reinforcement, primary and secondary reinforcers, schedules, shaping, and extinction."
+  date="2026-12-05"
+  heroImage="/images/hero-reinforcement.webp"
+  heroAlt="A hand placing a gold star sticker on a reward chart filled with gold stars"
+  deck="Reinforcement in psychology is the process by which a consequence makes a behavior more likely to happen again. I explain Thorndike's law of effect, Skinner's definition of a reinforcer, positive and negative reinforcement, primary and secondary reinforcers, the four schedules, shaping, and the extinction burst, and where the same pattern runs through classrooms, work, and the phone in your pocket."
+  figcaption="A hand places a gold star sticker on a reward chart filled with gold stars."
+  disclaimer="This article is educational content about how behavior works. It is not a substitute for professional advice, diagnosis, or treatment."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Reinforcement" }]}
+  related={related}
+>
+  <p>
+    Reinforcement in psychology is the process by which a consequence makes a behavior more likely
+    to happen again. That one sentence carries the whole idea, and it is where I start whenever
+    someone asks me why a habit sticks, why praise works on one child and not another, or why a
+    phone is so hard to put down. The behavior is not being pushed from the inside. It is being
+    pulled by what follows it.
+  </p>
+
+  <h2 id="what-it-means">What Reinforcement in Psychology Actually Means</h2>
+  <p>
+    The idea goes back to Edward Thorndike, who studied cats escaping from puzzle boxes at the end
+    of the nineteenth century. The cats that escaped and reached food got faster at escaping.
+    Thorndike called this the law of effect: responses that produce a satisfying outcome in a
+    situation are more likely to occur again in that situation (Thorndike, 1911).
+  </p>
+  <p>
+    B. F. Skinner took that principle and built a science around it. In his laboratory work with
+    rats and pigeons, Skinner defined a reinforcer as any event that strengthens or increases the
+    likelihood of a behavior. Notice what that definition does not say. It does not say a
+    reinforcer is something pleasant, or something the giver intended as a reward. A consequence
+    is a reinforcer only if the behavior actually increases. If you praise a student and the
+    student studies less, the praise was not functioning as reinforcement for that student,
+    whatever you meant by it. Reinforcement is defined by its effect, not by anyone's intention.
+    That single point clears up most of the confusion I hear about this topic.
+  </p>
+  <p>
+    Reinforcement is one half of operant conditioning, the learning process in which voluntary
+    behavior is shaped by its consequences. I covered the full framework, including punishment, in
+    my article on <a href="/operant-conditioning/">operant conditioning</a>. Here I stay on the
+    reinforcement side, because it is the half that builds behavior up rather than pushing it down.
+  </p>
+
+  <h2 id="positive">Positive Reinforcement: Adding Something Good</h2>
+  <p>
+    Positive reinforcement strengthens a behavior by presenting something pleasant after the
+    behavior occurs. The word positive here means adding, the way you add a number. It does not
+    mean good, kind, or cheerful, although the thing added is usually something the learner wants.
+  </p>
+  <p>
+    A teacher gives a student a gold star after finished homework, and homework gets finished more
+    often. A manager recognizes good work in front of the team, and that standard of work shows up
+    again. You finish a hard workout and feel the quiet satisfaction of having done it, and the
+    next workout is a little easier to start. In each case something was added after the behavior,
+    and the behavior became more likely.
+  </p>
+  <p>
+    Two details decide whether positive reinforcement works. The first is timing. The consequence
+    has to follow the behavior closely enough for the learner to connect the two. Praise delivered
+    a week later reinforces whatever happened just before the praise, which may have nothing to do
+    with the behavior you wanted. The second is that the reward has to matter to the learner. A
+    sticker chart works for a six-year-old because the stickers matter to the six-year-old. The
+    same chart would do nothing for most adults, which is why adult versions use money, status,
+    and progress bars instead.
+  </p>
+
+  <h2 id="negative">Negative Reinforcement: Removing Something Unpleasant</h2>
+  <p>
+    Negative reinforcement also strengthens behavior, but it works by removing or reducing
+    something unpleasant. Negative means subtracting, not bad. This is the most misunderstood term
+    in the whole subject, and I correct it more often than any other.
+  </p>
+  <p>
+    When you take a painkiller and the headache goes away, the behavior of taking a painkiller has
+    been negatively reinforced. You will reach for one sooner next time. When a car's seatbelt
+    buzzer stops the moment you buckle up, buckling up has been negatively reinforced. The
+    unpleasant sound was removed, so the behavior that removed it becomes more likely.
+  </p>
+  <p>
+    Psychologists split negative reinforcement into two forms. Escape learning ends an unpleasant
+    state that is already happening, like leaving a noisy room. Avoidance learning prevents the
+    unpleasant state from starting, like studying early to avoid the panic of the night before an
+    exam. Avoidance is powerful because the learner never finds out whether the feared outcome
+    would have happened anyway. The behavior keeps working, so it keeps happening. That is one
+    reason anxious avoidance is so stubborn: it is reinforced every single time it succeeds.
+  </p>
+
+  <h2 id="not-punishment">Reinforcement Is Not Punishment</h2>
+  <p>
+    Reinforcement and punishment are opposites in effect. Reinforcement, positive or negative,
+    increases behavior. Punishment, positive or negative, decreases it. The two words that cause
+    the trouble are positive and negative, because in everyday speech they sound like good and bad.
+    In this framework they only describe whether something is added or removed.
+  </p>
+  <p>
+    So the four combinations are: add something pleasant and behavior rises (positive
+    reinforcement), remove something unpleasant and behavior rises (negative reinforcement), add
+    something unpleasant and behavior falls (positive punishment), remove something pleasant and
+    behavior falls (negative punishment). If you remember only one line, make it this one: if the
+    behavior increased, reinforcement happened, whatever it felt like. I go through all four
+    quadrants with examples in the <a href="/operant-conditioning/">operant conditioning</a>
+    article.
+  </p>
+
+  <h2 id="primary-secondary">Primary and Secondary Reinforcers</h2>
+  <p>
+    Not all reinforcers are equal, and they fall into two groups. Primary reinforcers satisfy a
+    biological need directly. Food, water, warmth, and sleep reinforce behavior without any
+    learning. A hungry animal does not need to be taught that food is worth working for.
+  </p>
+  <p>
+    Secondary reinforcers, also called conditioned reinforcers, gain their power through
+    association with primary reinforcers or with other established rewards. Money is the clearest
+    example. Paper and numbers on a screen have no biological value, yet they reinforce an
+    enormous amount of human behavior because they can be exchanged for things that do. Tokens,
+    points, grades, praise, and gold stars work the same way.
+  </p>
+  <p>
+    This is where reinforcement meets its sibling. A secondary reinforcer becomes powerful through
+    pairing, which is the mechanism of
+    <a href="/classical-conditioning/">classical conditioning</a>: a neutral signal paired
+    repeatedly with something that matters starts to matter on its own. Token economies in
+    classrooms and some care settings are built on exactly this. Learners earn tokens for target
+    behaviors and exchange the tokens later for chosen rewards, which lets a small, immediate
+    consequence stand in for a larger, delayed one.
+  </p>
+
+  <h2 id="schedules">Schedules of Reinforcement</h2>
+  <p>
+    In real life, behavior is rarely rewarded every time. The pattern in which reinforcement is
+    delivered is called a schedule of reinforcement, and Skinner and Ferster mapped these patterns
+    in detail (Ferster and Skinner, 1957). The schedule matters as much as the reward, because
+    different schedules produce very different patterns of behavior.
+  </p>
+  <p>
+    With continuous reinforcement, every correct response is reinforced. Learning is fast, which
+    makes this the right schedule for teaching something new. It is also fragile. When the rewards
+    stop, the behavior stops quickly, because the change is obvious.
+  </p>
+  <p>
+    Partial, or intermittent, reinforcement rewards only some responses. Learning is slower, but
+    the behavior lasts far longer when rewards end. There are four basic partial schedules. In a
+    fixed-ratio schedule, reinforcement comes after a set number of responses, like a factory
+    worker paid for every ten items produced. In a variable-ratio schedule, reinforcement comes
+    after an unpredictable number of responses, like a slot machine paying out after an average
+    number of pulls. Variable-ratio schedules produce high, steady rates of behavior, which is why
+    gambling and checking a phone for likes are so hard to stop. In a fixed-interval schedule, the
+    first response after a set time is reinforced, like a monthly salary, and behavior tends to
+    bunch up near the deadline. In a variable-interval schedule, the first response after an
+    unpredictable time is reinforced, like checking email for a reply that could arrive at any
+    moment, and behavior stays slow and steady.
+  </p>
+  <p>
+    If you want to know why a behavior is so persistent, look at its schedule before you look at
+    the reward. Unpredictable rewards build the most durable behavior of all.
+  </p>
+
+  <h2 id="shaping">Shaping: Reinforcing Steps Toward a Behavior</h2>
+  <p>
+    Some behaviors will never appear on their own, so there is nothing to reinforce. Shaping
+    solves this. The trainer reinforces successive approximations, small steps that move closer
+    and closer to the target behavior, and gradually stops reinforcing the earlier steps.
+  </p>
+  <p>
+    Skinner used shaping to teach pigeons behaviors they would never produce by chance, such as
+    turning in a circle. First, any turn of the head toward the correct side earned food. Then
+    only a quarter turn. Then a half turn. Then the full circle. The same method teaches a child
+    to write, a dog to fetch, and an athlete a complex movement: reward the closest version the
+    learner can currently produce, then raise the standard in small steps. Shaping works because
+    every step is achievable, so the learner keeps succeeding and keeps going.
+  </p>
+
+  <h2 id="extinction">Extinction and the Extinction Burst</h2>
+  <p>
+    When reinforcement stops, the behavior it maintained fades. This is extinction in operant
+    conditioning, and it has a feature that catches people off guard. Before the behavior fades,
+    it often gets worse. A child whose whining used to produce a snack whines louder and longer
+    when the snack stops coming. A person presses a broken vending machine button harder before
+    giving up. This temporary spike is called an extinction burst.
+  </p>
+  <p>
+    The burst is where most attempts to change behavior fail. The parent who gives in during the
+    burst has just reinforced louder whining, and taught the child that escalation works. Worse,
+    the behavior is now on a variable schedule, rewarded only sometimes and unpredictably, which
+    is the schedule that makes behavior most resistant to extinction. Understanding the burst
+    turns it from a sign of failure into a sign that extinction is working.
+  </p>
+
+  <h2 id="real-life">Where Reinforcement Shows Up in Real Life</h2>
+  <p>
+    Once you know the pattern, you see it everywhere. Specific praise in a classroom reinforces
+    the exact behavior named, which is why "you checked your work before handing it in" changes
+    behavior and "good job" mostly does not. Pay, bonuses, and recognition reinforce workplace
+    behavior, and the schedule explains why annual reviews change so little: a fixed-interval
+    consequence twelve months away has almost no grip on daily behavior.
+  </p>
+  <p>
+    Digital products are reinforcement machines. A notification, a like, a streak counter, and a
+    refreshed feed all deliver small, unpredictable rewards on variable schedules. The sound of
+    the notification also becomes a conditioned stimulus through
+    <a href="/classical-conditioning/">classical conditioning</a>, which is why the tone alone can
+    pull your attention before you have seen anything. Habits work the same way. A behavior
+    followed immediately by a small reward, relief, satisfaction, a tick on a list, is a behavior
+    that will repeat. A behavior whose reward is distant and abstract, like health in thirty
+    years, struggles against any behavior rewarded right now. That is not a character flaw. It is
+    the schedule doing what schedules do.
+  </p>
+
+  <h2 id="mistakes">The Mistakes People Make With Reinforcement</h2>
+  <p>
+    The first mistake is calling negative reinforcement punishment. If behavior increased, it was
+    reinforcement. The seatbelt buzzer stopping is not a punishment for buckling up; it is the
+    reason you buckle up faster.
+  </p>
+  <p>
+    The second mistake is reinforcing too late, then wondering why nothing changed. A consequence
+    teaches the behavior it follows most closely. Delayed rewards mostly reinforce waiting,
+    complaining, or whatever filled the gap.
+  </p>
+  <p>
+    The third mistake is accidentally reinforcing the behavior you want to stop. Giving in to
+    whining, answering the tenth repeated question, or laughing at the disruption you just told a
+    class to stop all deliver a consequence that makes the behavior more likely. Attention is a
+    reinforcer for many learners, even when the attention is annoyed.
+  </p>
+  <p>
+    The fourth mistake is assuming a reward is reinforcing because it looks like one.
+    Reinforcement is defined by effect. If the behavior did not increase, the consequence was not
+    a reinforcer for that learner, and the answer is to change the consequence, not to repeat it
+    louder.
+  </p>
+  <p>
+    The fifth mistake is quitting during the extinction burst. The spike feels like proof the
+    plan failed. It is usually proof the plan is working, and giving in at that moment builds a
+    stronger version of the behavior than the one you started with.
+  </p>
+  <p>
+    Reinforcement is not a trick and it is not manipulation. It is a description of how
+    consequences teach. Every environment is reinforcing something. The only real question is
+    whether the consequences around a behavior are building the behavior you actually want.
+  </p>
+
+  <p>In-text citations: Thorndike, E. L. (1911). Animal Intelligence; Skinner, B. F. (1938). The Behavior of Organisms; Ferster, C. B., and Skinner, B. F. (1957). Schedules of Reinforcement.</p>
+</ArticleLayout>

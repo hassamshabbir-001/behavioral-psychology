@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "reinforcement",
+    title: "Reinforcement in Psychology: How Rewards Shape Behavior",
+    description: "Reinforcement in psychology is how rewards shape behavior. Learn positive and negative reinforcement, primary and secondary reinforcers, schedules, shaping, and extinction.",
+    date: "2026-12-05",
+    image: "/images/hero-reinforcement.webp",
+    imageAlt: "A hand placing a gold star sticker on a reward chart filled with gold stars",
+    href: "/reinforcement/",
+    kicker: "Foundations",
+  },
+  {
     slug: "classical-conditioning",
     title: "Classical Conditioning: How Associations Shape Behavior",
     description: "Classical conditioning explains how associations shape behavior. Learn Pavlov's dogs, UCS, UCR, CS and CR, acquisition, extinction, generalization, and Little Albert.",
