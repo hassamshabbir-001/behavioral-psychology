@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "social-learning-theory",
+    title: "Social Learning Theory: How We Learn by Watching Others",
+    description: "Social learning theory explains how we learn by watching others: Bandura's Bobo doll studies, attention, retention, reproduction, motivation, and vicarious reinforcement.",
+    date: "2026-12-06",
+    image: "/images/hero-social-learning-theory.webp",
+    imageAlt: "A young child seen from behind watching an adult's hands demonstrate tying a shoelace",
+    href: "/social-learning-theory/",
+    kicker: "Foundations",
+  },
+  {
     slug: "reinforcement",
     title: "Reinforcement in Psychology: How Rewards Shape Behavior",
     description: "Reinforcement in psychology is how rewards shape behavior. Learn positive and negative reinforcement, primary and secondary reinforcers, schedules, shaping, and extinction.",
