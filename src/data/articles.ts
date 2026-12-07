@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "behavior-modification",
+    title: "Behavior Modification: How Consequences Change Behavior",
+    description: "Behavior modification uses planned consequences to change behavior. Learn token economies, contingency management, what the evidence shows, and the ethics.",
+    date: "2026-12-07",
+    image: "/images/hero-behavior-modification.webp",
+    imageAlt: "A hand dropping a round wooden token into a clear glass jar beside a paper checklist with check marks",
+    href: "/behavior-modification/",
+    kicker: "Foundations",
+  },
+  {
     slug: "social-learning-theory",
     title: "Social Learning Theory: How We Learn by Watching Others",
     description: "Social learning theory explains how we learn by watching others: Bandura's Bobo doll studies, attention, retention, reproduction, motivation, and vicarious reinforcement.",
