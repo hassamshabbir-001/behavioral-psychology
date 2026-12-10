@@ -5,6 +5,7 @@ interface Props {
   title: string;
   description: string;
   date: string; // ISO date, e.g. "2026-11-03"
+  updated?: string; // ISO dateModified, defaults to date
   heroImage: string;
   heroAlt: string;
   heroWidth?: number;
@@ -21,7 +22,7 @@ interface Props {
 }
 
 const {
-  title, description, date,
+  title, description, date, updated,
   heroImage, heroAlt, heroWidth = 1168, heroHeight = 784,
   deck = "", figcaption = "", toc = [],
   takeaways = [], disclaimer = "",
@@ -32,6 +33,9 @@ const {
 const site = 'https://behavioralpsychology.pro';
 const pageUrl = new URL(Astro.url.pathname, site).href;
 const prettyDate = new Date(date + 'T00:00:00').toLocaleDateString('en-US', {
+  year: 'numeric', month: 'long', day: 'numeric',
+});
+const prettyUpdated = new Date((updated ?? date) + 'T00:00:00').toLocaleDateString('en-US', {
   year: 'numeric', month: 'long', day: 'numeric',
 });
 const authorPortrait = '/images/author-hassam-shabbir.webp';
@@ -56,7 +60,7 @@ const jsonLd = {
       "description": description,
       "image": new URL(heroImage, site).href,
       "datePublished": date,
-      "dateModified": date,
+      "dateModified": updated ?? date,
       "author": { "@type": "Person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/" },
       "publisher": { "@type": "Organization", "name": "Behavioral Psychology", "url": site + "/" },
       "mainEntityOfPage": { "@id": pageUrl + "#webpage" }
@@ -199,7 +203,7 @@ const jsonLd = {
         </a>
         <dl class="article-dates">
           <div><dt>Published</dt><dd>{prettyDate}</dd></div>
-          <div><dt>Evidence reviewed</dt><dd>{prettyDate}</dd></div>
+          <div><dt>Evidence reviewed</dt><dd>{prettyUpdated}</dd></div>
         </dl>
         <a class="article-process" href="/editorial-standards/">How we research <span aria-hidden="true">→</span></a>
       </div>

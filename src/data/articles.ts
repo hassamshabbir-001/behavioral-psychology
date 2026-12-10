@@ -71,6 +71,16 @@ export const articles: Article[] = [
     kicker: "Foundations",
   },
   {
+    slug: "cognitive-behavioral-psychology",
+    title: "Cognitive Behavioral Psychology: Thoughts Shape Behavior",
+    description: "Cognitive behavioral psychology: thoughts, feelings, and behavior shape each other in a loop. History, distortions, and core techniques, explained plainly.",
+    date: "2026-11-27",
+    image: "/images/hero-cognitive-behavioral-psychology.webp",
+    imageAlt: "A person pausing to reflect beside a notebook in a quiet, bright room",
+    href: "/cognitive-behavioral-psychology/",
+    kicker: "Foundations",
+  },
+  {
     slug: "applied-behavioral-psychology",
     title: "Applied Behavioral Psychology: ABA, Careers & Certification",
     description: "Applied behavioral psychology explained: what ABA is, the three branches, where it is used, and the RBT to BCBA career ladder with certification steps.",
@@ -83,7 +93,7 @@ export const articles: Article[] = [
   {
     slug: "best-behavioral-psychology-graduate-programs",
     title: "Best Behavioral Psychology Graduate Programs: How to Choose",
-    description: "Best behavioral psychology graduate programs compared honestly: accreditation, BCBA pathways, costs, and how to choose. Verified programs only.",
+    description: "The best behavioral psychology graduate programs, checked against accreditation and 2026 BCBA rules. Master's and doctoral picks, costs, and how to choose.",
     date: "2026-11-12",
     image: "/images/hero-best-behavioral-psychology-graduate-programs.webp",
     imageAlt: "Graduate students walking on a university campus",
@@ -103,7 +113,7 @@ export const articles: Article[] = [
   {
     slug: "degrees",
     title: "Behavioral Psychology Degree: The Complete Guide",
-    description: "Thinking about a behavioral psychology degree? Compare levels, programs, costs, careers, and salaries to choose the right path for you.",
+    description: "Behavioral psychology degree guide: compare associate, bachelor's, master's, and PhD paths, costs, online options, careers, and salaries.",
     date: "2026-11-03",
     image: "/images/hero-degrees-behavioral-psychology.webp",
     imageAlt: "Graduation caps thrown in celebration",
@@ -113,7 +123,7 @@ export const articles: Article[] = [
   {
     slug: "ms-behavioral-psychology",
     title: "MS in Behavioral Psychology: Degrees, Careers, Salary",
-    description: "Explore MS in Behavioral Psychology programs: admission requirements, curriculum, online options, careers, and salary outlook in this complete guide.",
+    description: "MS in behavioral psychology explained: curriculum, admission, online options, BCBA path, careers, and salary. Compare the MS with the MA and PhD.",
     date: "2026-11-02",
     image: "/images/hero-ms-behavioral-psychology.webp",
     imageAlt: "Graduate student studying in a university library",
@@ -133,7 +143,7 @@ export const articles: Article[] = [
   {
     slug: "masters-in-behavioral-psychology",
     title: "Master's in Behavioral Psychology: Programs Guide",
-    description: "A practical guide to a master's in behavioral psychology: program types, admission, costs, online options, and career paths after graduation.",
+    description: "Master's in behavioral psychology guide: MS vs MA, program types, admission, costs, online options, careers, and salary after graduation.",
     date: "2026-10-31",
     image: "/images/hero-masters-in-behavioral-psychology.webp",
     imageAlt: "Master's degree graduate holding a diploma",
@@ -153,7 +163,7 @@ export const articles: Article[] = [
   {
     slug: "careers",
     title: "Behavioral Psychology Jobs: Careers and Salaries",
-    description: "Explore behavioral psychology jobs across research, education, business, and health. See typical roles, requirements, and salary ranges.",
+    description: "Behavioral psychology jobs and salaries: research, education, business, and health roles, degree requirements, and the job outlook to 2034.",
     date: "2026-10-29",
     image: "/images/hero-careers-behavioral-psychology.webp",
     imageAlt: "Professional team meeting in a modern office",
@@ -163,7 +173,7 @@ export const articles: Article[] = [
   {
     slug: "behavioral-perspective-psychology",
     title: "The Behavioral Perspective in Psychology Explained",
-    description: "What is the behavioral perspective in psychology? Learn its core ideas, key researchers, and how it explains human behavior.",
+    description: "What is the behavioral perspective in psychology? Core assumptions, Pavlov, Watson, Skinner, and Bandura, plus strengths, criticisms, and exam points.",
     date: "2026-10-28",
     image: "/images/hero-behavioral-perspective-psychology.webp",
     imageAlt: "Diagram illustrating the behavioral perspective in psychology",
@@ -173,7 +183,7 @@ export const articles: Article[] = [
   {
     slug: "behavioral-psychology-examples",
     title: "Behavioral Psychology Examples in Everyday Life",
-    description: "See behavioral psychology in action with clear everyday examples, from habit formation to advertising, explained in plain language.",
+    description: "Behavioral psychology examples from daily life: habits, parenting, classrooms, work, advertising, sports, and pet training, each tied to its principle.",
     date: "2026-10-27",
     image: "/images/hero-behavioral-psychology-examples.webp",
     imageAlt: "Everyday scenes showing habits and routines in daily life",
@@ -183,7 +193,7 @@ export const articles: Article[] = [
   {
     slug: "behavioral-science-vs-psychology",
     title: "Behavioral Science vs Psychology: What's Different?",
-    description: "Behavioral science vs psychology: learn how these fields differ in focus, methods, degrees, and careers so you can pick the right one.",
+    description: "Behavioral science vs psychology, side by side: focus, methods, degrees, careers, and pay. See which field fits your goals before you choose a program.",
     date: "2026-10-25",
     image: "/images/hero-behavioral-science-vs-psychology.webp",
     imageAlt: "Side-by-side comparison concept of behavioral science and psychology",
