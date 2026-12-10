@@ -25,6 +25,12 @@
 
 ## Articles
 
+- [ABC Model of Behavior: Antecedent, Behavior, Consequence](https://behavioralpsychology.pro/abc-model-of-behavior/) (2026-12-10): how to record ABC data, the four functions of behavior, and how to change a behavior.
+- [Behavior Modification: How Consequences Change Behavior](https://behavioralpsychology.pro/behavior-modification/) (2026-12-07): token economies, contingency management evidence, and ethics.
+- [Social Learning Theory: How We Learn by Watching Others](https://behavioralpsychology.pro/social-learning-theory/) (2026-12-06): Bandura's studies and the four processes of observational learning.
+- [Reinforcement in Psychology: How Rewards Shape Behavior](https://behavioralpsychology.pro/reinforcement/) (2026-12-05): positive and negative reinforcement, schedules, shaping, and extinction.
+- [Classical Conditioning: How Associations Shape Behavior](https://behavioralpsychology.pro/classical-conditioning/) (2026-12-04): Pavlov, conditioned responses, and everyday examples.
+- [Operant Conditioning: How Reinforcement and Punishment Shape Behavior](https://behavioralpsychology.pro/operant-conditioning/) (2026-12-03): the four quadrants, schedules, shaping, and extinction.
 - [MS in Behavioral Psychology: Degrees, Careers, Salary](https://behavioralpsychology.pro/degrees/ms-behavioral-psychology/) (2026-11-02): admission, curriculum, and outlook for the MS path.
 - [Online Behavioral Psychology Degree Programs](https://behavioralpsychology.pro/degrees/online-behavioral-psychology-degree/) (2026-11-01): accreditation, formats, and costs.
 - [Master's in Behavioral Psychology: Programs Guide](https://behavioralpsychology.pro/degrees/masters-in-behavioral-psychology/) (2026-10-31): program types, admission, and careers.

@@ -1,0 +1,348 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "what-abc-means", label: "What ABC stands for" },
+  { id: "origins", label: "Where the model came from" },
+  { id: "examples", label: "Examples from classrooms, homes, and work" },
+  { id: "how-to-use", label: "How to use it on a real behavior" },
+  { id: "functions", label: "The four functions of behavior" },
+  { id: "changing-behavior", label: "Changing a behavior with ABC" },
+  { id: "mistakes", label: "Mistakes that make ABC data useless" },
+];
+
+const takeaways = [
+  "The ABC model of behavior breaks any action into three parts: the antecedent that came just before it, the behavior itself, and the consequence that followed. Behavior makes sense only when you see all three.",
+  "The model comes from B. F. Skinner's three-term contingency, set out in Science and Human Behavior (1953). Applied behavior analysis later turned it into a working tool for classrooms, clinics, and homes.",
+  "The consequence is the part that teaches. A behavior that keeps happening is being paid somehow, in attention, escape from a demand, access to something wanted, or a payoff built into the behavior itself.",
+  "Good ABC data records what a camera would see, not what you think it meant. Vague labels like \"attention seeking\" written in the behavior column make the whole record useless.",
+  "You change a behavior at the A or the C. Adjust what triggers it, teach a replacement that earns the same payoff acceptably, and stop paying the old behavior for doing the job.",
+];
+
+const faqs = [
+  {
+    q: "What does ABC stand for in psychology?",
+    a: "In behavioral psychology, ABC stands for antecedent, behavior, and consequence. The antecedent is what happens immediately before a behavior, the behavior is the observable action itself, and the consequence is what follows it. The three parts together explain why a behavior happened and why it is likely to happen again."
+  },
+  {
+    q: "Who created the ABC model of behavior?",
+    a: "The model grows out of B. F. Skinner's three-term contingency, which he described in Science and Human Behavior in 1953: a discriminative stimulus sets the occasion for a response, and a reinforcing consequence maintains it. Practitioners in applied behavior analysis later simplified the language to antecedent, behavior, and consequence, and ABC recording became a standard assessment tool in schools and clinics."
+  },
+  {
+    q: "What is an example of the ABC model in a classroom?",
+    a: "A teacher hands out a math worksheet (antecedent). A student pushes the paper away and argues (behavior). The teacher sends the student to the hallway, and the worksheet goes away (consequence). If that sequence repeats, the arguing is probably being maintained by escape from difficult work, and the fix is to adjust the task or teach the student to ask for help or a break, not simply to punish the arguing."
+  },
+  {
+    q: "Is the ABC model the same as Ellis's ABCDE model?",
+    a: "No. The ABC model of behavior comes from behavioral psychology and tracks observable events around an action. Albert Ellis's ABCDE model comes from rational emotive behavior therapy and tracks beliefs: an activating event, the belief about it, and the emotional consequence, followed by disputation and a new effect. The shared letters cause real confusion in textbooks and search results, so check which tradition a source belongs to before borrowing its method."
+  },
+  {
+    q: "How long should you collect ABC data before acting on it?",
+    a: "Long enough to see a pattern repeat. One incident tells you almost nothing, because almost any consequence can follow a behavior once by chance. Practitioners usually record across several occurrences and more than one setting, then look for which antecedents reliably precede the behavior and which consequences reliably follow it. If the same payoff shows up nearly every time, you have a working hypothesis worth testing."
+  },
+  {
+    q: "Can I use the ABC model on my own habits?",
+    a: "Yes, and self-monitoring is one of its oldest uses. Pick one behavior, define it so you could count it, and write down what happened right before and right after each time it occurs. Phone checking is the classic case: the antecedent is often boredom or a notification, and the consequence is a small hit of novelty. Once you see the pattern on paper, you can change the antecedent, for example by moving the phone out of reach, instead of relying on willpower at the moment of the urge."
+  },
+];
+
+const sources = [
+  { label: "IRIS Center, Vanderbilt University. Behavior assessment module: ABC analysis (accessed 10 Dec 2026)", href: "https://iris.peabody.vanderbilt.edu/module/bp/cresource/q1/p02/" },
+  { label: "Baylor College of Medicine. How behaviors are learned: the ABC model (accessed 10 Dec 2026)", href: "https://www.bcm.edu/research/faculty-labs/luna-learning-to-understand-and-navigate-anxiety/caregiver-modules/module-10-parenting-strategies-for-managing-challenging-behavior/how-behaviors-are-learned-the-abc-model" },
+  { label: "Psychology Tools. ABC model worksheet (accessed 10 Dec 2026)", href: "https://www.psychologytools.com/tools/pdf-tools/abc-model" },
+];
+
+const related = [
+  { title: "Operant Conditioning: How Reinforcement and Punishment Shape Behavior", href: "/operant-conditioning/", description: "Operant conditioning explains how consequences shape behavior. Learn the four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples." },
+  { title: "Reinforcement in Psychology: How Rewards Shape Behavior", href: "/reinforcement/", description: "Reinforcement in psychology is how rewards shape behavior. Learn positive and negative reinforcement, primary and secondary reinforcers, schedules, shaping, and extinction." },
+  { title: "Behavior Modification: How Consequences Change Behavior", href: "/behavior-modification/", description: "Behavior modification uses planned consequences to change behavior. Learn token economies, contingency management, what the evidence shows, and the ethics." },
+];
+---
+
+<!--
+  EDITOR NOTE, NOT FOR PUBLICATION:
+  Author-credentials block: TO BE ADDED AT THE APPROVAL STAGE. Do not publish with invented
+  credentials. Hassam to supply the exact credential wording he wants shown. This article
+  contains no credential claims about Hassam.
+  Advice-framing decision pending his call at approval. The article is written in general
+  educational terms. Techniques are described, not prescribed to individual readers. If he wants
+  advice or treatment framing added, that decision and its exact wording come at approval, and
+  the disclaimer must be revised to match.
+  The internal link targets were verified against src/pages/ files.
+-->
+
+<ArticleLayout
+  title="ABC Model of Behavior: Antecedent, Behavior, Consequence"
+  description="The ABC model of behavior breaks any action into antecedent, behavior, and consequence. Learn how to use it, with classroom, parenting, and workplace examples."
+  date="2026-12-10"
+  heroImage="/images/hero-abc-model-of-behavior.webp"
+  heroAlt="Three plain wooden blocks in a row on a desk beside an open notebook and pencil"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="The ABC model of behavior is the simplest useful tool in behavioral psychology: write down what happened before a behavior, the behavior itself, and what followed, and the pattern usually explains itself. I explain where the model came from, how to collect ABC data that is actually worth reading, the four functions behavior serves, and how to change a behavior once you know what is paying for it."
+  figcaption="Three blocks in a row: what came before, the behavior, and what followed."
+  disclaimer="This article is educational content about how behavior works. It is not a substitute for professional advice, diagnosis, or treatment."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "ABC Model of Behavior" }]}
+  related={related}
+>
+  <p>
+    The ABC model of behavior explains any action by splitting it into three parts: the antecedent
+    that came just before it, the behavior itself, and the consequence that followed. That is the
+    whole model, and its simplicity is the point. A child who screams in a grocery store, an
+    employee who misses every Monday deadline, you checking your phone forty times before lunch.
+    Each one looks like a character trait from the outside. Written out as A, B, and C, each one
+    usually turns into a pattern with a cause you can point to and a payoff you can name.
+  </p>
+  <p>
+    I use this model the way a mechanic uses a checklist. It does not fix anything by itself. It
+    stops you from guessing. Most failed attempts to change behavior, your own or someone else's,
+    fail because they aim at the behavior alone and ignore the two parts that control it: what
+    triggers it and what it earns.
+  </p>
+
+  <h2 id="what-abc-means">What Does ABC Stand For in the ABC Model of Behavior?</h2>
+  <p>
+    ABC stands for antecedent, behavior, and consequence. The antecedent is the event immediately
+    before the behavior: an instruction, a notification, a difficult question, another person's
+    tone of voice. The behavior is the observable action, described in terms a camera could
+    record. The consequence is what happens right after, whether anyone planned it or not. Of the
+    three, the consequence does the teaching, because it decides whether the behavior is worth
+    repeating.
+  </p>
+  <p>
+    Two details matter more than they look. First, the behavior has to be defined so that two
+    people watching would agree it happened. "Being disrespectful" fails that test. "Raised his
+    voice and left the room" passes it. Second, antecedents come in two kinds. The immediate
+    trigger is what happened seconds before. Setting events are the slower conditions that make
+    the trigger more powerful: poor sleep, hunger, illness, a fight that morning. A worksheet
+    that a rested student starts without complaint can be the same worksheet that a tired, hungry
+    student refuses. The A column should catch both.
+  </p>
+  <p>
+    If you have read my overview of <a href="/what-is-behavioral-psychology/">what behavioral
+    psychology is</a>, this model is that field in miniature. It assumes behavior is lawful, that
+    it responds to its environment, and that you understand it by watching what surrounds it
+    rather than by speculating about what is inside the person.
+  </p>
+
+  <h2 id="origins">Where Did the ABC Model Come From?</h2>
+  <p>
+    The ABC model comes from B. F. Skinner's three-term contingency, which he set out in
+    <em>Science and Human Behavior</em> in 1953. Skinner argued that a response cannot be
+    understood from the response alone. You need the stimulus that set the occasion for it, the
+    response itself, and the reinforcing consequence that maintains it. A rat presses a lever when
+    the light is on because pressing pays off when the light is on and does not when it is off.
+    The light does not force the press. It signals that pressing will work.
+  </p>
+  <p>
+    That last point is where most casual explanations go wrong. Antecedents do not cause behavior
+    the way a billiard ball causes the next one to move. They signal that a behavior is likely to
+    pay off, based on past experience. The phone buzz does not make you check. It tells you, from
+    thousands of previous checks, that checking is about to be rewarded with something new.
+  </p>
+  <p>
+    When applied behavior analysis took shape as a discipline, with Baer, Wolf, and Risley's
+    defining paper in 1968, practitioners needed language that teachers and parents could use
+    without a laboratory vocabulary. Discriminative stimulus became antecedent. Response became
+    behavior. Reinforcing stimulus became consequence. The ABC record sheet, three columns on a
+    page, spread through schools and clinics because anyone could fill one in. Cooper, Heron, and
+    Heward's textbook <em>Applied Behavior Analysis</em>, now in its third edition, still treats
+    the three-term contingency as the basic unit of analysis for the whole field.
+  </p>
+
+  <h2 id="examples">What Are Examples of the ABC Model in Everyday Life?</h2>
+  <p>
+    The fastest way to learn the model is to see it filled in. Each row below is a behavior people
+    usually explain with a personality label, rewritten as A, B, and C. Notice how the consequence
+    column, not the behavior column, tells you what to change.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Setting</th>
+        <th>Antecedent</th>
+        <th>Behavior</th>
+        <th>Consequence</th>
+        <th>Likely function</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Classroom</td>
+        <td>Teacher hands out a hard math worksheet</td>
+        <td>Student argues and refuses to start</td>
+        <td>Sent to the hallway; worksheet goes away</td>
+        <td>Escape from difficult work</td>
+      </tr>
+      <tr>
+        <td>Grocery store</td>
+        <td>Parent says no to candy at the checkout</td>
+        <td>Child screams and drops to the floor</td>
+        <td>Parent buys the candy to end the scene</td>
+        <td>Access to a wanted item</td>
+      </tr>
+      <tr>
+        <td>Office</td>
+        <td>Manager assigns a report with a Friday deadline</td>
+        <td>Employee starts it Thursday night, every week</td>
+        <td>Deadline pressure produces focus; report still accepted</td>
+        <td>Escape from an aversive task, until escape stops working</td>
+      </tr>
+      <tr>
+        <td>Your desk</td>
+        <td>Phone buzzes during deep work</td>
+        <td>You pick it up and scroll for six minutes</td>
+        <td>Novelty, messages, a small break from effort</td>
+        <td>Access to stimulation; escape from effort</td>
+      </tr>
+      <tr>
+        <td>Home</td>
+        <td>Parent is on a long phone call</td>
+        <td>Child interrupts repeatedly with questions</td>
+        <td>Parent stops the call and answers</td>
+        <td>Attention</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Take the grocery store row, because it teaches the sharpest lesson. The parent believes the
+    consequence is a one-time surrender. The child learns something else: screaming at checkout
+    works. Next week's louder scene is not a worse temperament. It is last week's lesson, applied.
+    This is <a href="/operant-conditioning/">operant conditioning</a> running in public, and the
+    parent is training the behavior they are trying to stop. I do not say that to blame parents.
+    The same trap catches teachers, managers, and anyone changing their own habits. The
+    consequence you deliver under pressure is the one that teaches.
+  </p>
+
+  <h2 id="how-to-use">How Do You Use the ABC Model to Understand a Behavior?</h2>
+  <p>
+    You use the ABC model by recording several occurrences of one defined behavior, then reading
+    the columns for a pattern. Five steps cover most real cases. Define the behavior in observable
+    terms. Record the antecedent and consequence each time it happens, as soon as you can. Keep
+    going until the same payoff appears repeatedly. Form a hypothesis about the function. Then
+    test the hypothesis by changing one part and watching what happens.
+  </p>
+  <ol>
+    <li>
+      <strong>Define the behavior so it can be counted.</strong> "Tantrums" is too loose. "Screams
+      louder than speaking voice for more than ten seconds" can be counted, timed, and agreed on
+      by two observers.
+    </li>
+    <li>
+      <strong>Record immediately, in plain words.</strong> Memory edits consequences. Write what
+      the camera would see: who was there, what was said, what changed right after. Leave your
+      interpretation out of the record. Interpretation comes later, with data in hand.
+    </li>
+    <li>
+      <strong>Collect across settings and days.</strong> A behavior that appears only before math,
+      only with one teacher, or only when a particular sibling is present is telling you where its
+      antecedents live. Patterns across settings separate a trigger from a coincidence.
+    </li>
+    <li>
+      <strong>Name the likely function.</strong> Ask what the behavior reliably produces or
+      removes. Attention, escape, access, or a sensory payoff. The next section covers these four.
+    </li>
+    <li>
+      <strong>Test, do not just conclude.</strong> If you believe the function is escape from hard
+      work, offer a help card or a timed break and see whether the arguing drops. A hypothesis
+      that survives a change is worth more than a confident label.
+    </li>
+  </ol>
+  <p>
+    The IRIS Center at Vanderbilt University publishes a behavior assessment module that walks
+    teachers through exactly this recording process, and it remains one of the clearest free
+    explanations of ABC analysis I know. Baylor College of Medicine publishes a caregiver version
+    of the same material. Both are in the sources below.
+  </p>
+
+  <h2 id="functions">What Are the Four Functions of Behavior?</h2>
+  <p>
+    In applied behavior analysis, behavior is usually maintained by one of four functions:
+    attention from other people, escape or avoidance of something aversive, access to items or
+    activities, or automatic reinforcement, meaning a payoff the behavior produces by itself, such
+    as the sensory result of rocking, humming, or picking at skin. Two behaviors can look
+    identical and serve different functions, and the same function can drive very different
+    behaviors. That is why the function, not the form, decides the intervention.
+  </p>
+  <p>
+    These functions have been tested experimentally. Brian Iwata and colleagues published a landmark study in 1982,
+    reprinted in 1994, that tested these functions experimentally with people who engaged in
+    self-injurious behavior. By arranging conditions that offered attention, escape from demands,
+    or neither, they showed that the same person's behavior could be controlled by different
+    consequences, and that treatment worked when it matched the function and failed when it did
+    not. Functional analysis, the experimental version of what ABC recording does descriptively,
+    dates from that work.
+  </p>
+  <p>
+    The practical payoff for a non-specialist is a better question. Instead of asking "how do I
+    stop this behavior," ask "what is this behavior earning, and how else could that be earned?"
+    A student arguing to escape hard work needs a legitimate route to help or a break. A child
+    interrupting for attention needs attention that arrives before the interrupting starts. Punish
+    the form while leaving the function unpaid, and the behavior usually returns in a new costume.
+  </p>
+
+  <h2 id="changing-behavior">How Do You Change a Behavior With the ABC Model?</h2>
+  <p>
+    You change a behavior by working on the A and the C, because the B is the one part you cannot
+    directly control in another person. Change the antecedent so the behavior is less likely to be
+    triggered. Teach a replacement behavior that earns the same payoff in an acceptable way.
+    Change the consequence so the replacement pays and the old behavior stops paying. Plans that
+    do only one of these often work briefly and then fade.
+  </p>
+  <p>
+    Antecedent changes are the cheapest wins and the most underused. Shorten the worksheet, offer
+    a choice of which problem to start with, warn before a transition, move the phone to another
+    room. None of these require the person to try harder at the moment of temptation. They change
+    what the moment asks of them. In my article on <a href="/reinforcement/">reinforcement</a>, I
+    explain why consequences delivered immediately and consistently beat larger rewards delivered
+    late. The same timing rule governs the C column here: the replacement behavior has to pay off
+    faster and more reliably than the problem behavior did, at least at first.
+  </p>
+  <p>
+    One warning belongs in every honest account of this model. When a behavior stops paying, it
+    often gets worse before it gets better. Behavior analysts call this an extinction burst: the
+    child screams louder, the student argues harder, you reach for the phone more often in the
+    first days after moving it. The burst is not proof the plan failed. It is the old behavior
+    testing whether the payoff really is gone. Plans collapse here because the adult, exhausted,
+    pays the louder version, and teaches that escalation is the price of success. If you want the
+    fuller method behind this, my article on <a href="/behavior-modification/">behavior
+    modification</a> covers how working plans are built and where the evidence is strongest.
+  </p>
+
+  <h2 id="mistakes">What Mistakes Make ABC Data Useless?</h2>
+  <p>
+    The most common mistake is writing an interpretation in the behavior column. "Attention
+    seeking," "being manipulative," "refusing to cooperate" are conclusions, not observations, and
+    once they are in the record every later reading just confirms them. Write what happened. Save
+    the why for the pattern across rows.
+  </p>
+  <p>
+    The second mistake is stopping at one incident. Any single ABC row can mislead, because
+    consequences follow behavior by chance all day long. The model earns its keep across
+    repetitions, when the same antecedent keeps preceding and the same payoff keeps following.
+    Related to that: recording only the bad days. If you never note the mornings the worksheet
+    caused no argument, you cannot see what was different about them, and the difference is often
+    the whole answer. Sleep, task difficulty, who else was in the room. Setting events hide in the
+    uneventful rows.
+  </p>
+  <p>
+    The third mistake is treating the hypothesis as a verdict. ABC recording is descriptive. It
+    suggests a function; it does not prove one. The proof comes from the test: change the
+    antecedent or the consequence in the direction your hypothesis predicts, and watch whether the
+    behavior moves. If it does not move, your hypothesis was wrong, and that is useful
+    information, not failure. Behavior that does not respond to a well-matched plan deserves a
+    closer look from a qualified professional, especially where safety is involved.
+  </p>
+  <p>
+    The ABC model will not tell you everything about a person. It was never meant to. What it does
+    is replace the two explanations people reach for first, bad character and bad luck, with a
+    pattern you can see, test, and change. For a three-column sheet of paper, that is a lot. If
+    you want to study the field behind it properly, the <a href="/degrees/">behavioral psychology
+    degree paths</a> on this site lay out where this training happens and what each level
+    qualifies you to do.
+  </p>
+</ArticleLayout>

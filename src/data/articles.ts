@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "abc-model-of-behavior",
+    title: "ABC Model of Behavior: Antecedent, Behavior, Consequence",
+    description: "The ABC model of behavior breaks any action into antecedent, behavior, and consequence. Learn how to use it, with classroom, parenting, and workplace examples.",
+    date: "2026-12-10",
+    image: "/images/hero-abc-model-of-behavior.webp",
+    imageAlt: "Three plain wooden blocks in a row on a desk beside an open notebook and pencil",
+    href: "/abc-model-of-behavior/",
+    kicker: "Foundations",
+  },
+  {
     slug: "behavior-modification",
     title: "Behavior Modification: How Consequences Change Behavior",
     description: "Behavior modification uses planned consequences to change behavior. Learn token economies, contingency management, what the evidence shows, and the ethics.",
