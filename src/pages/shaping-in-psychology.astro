@@ -1,0 +1,378 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "what-is-shaping", label: "What shaping means" },
+  { id: "successive-approximations", label: "Successive approximations" },
+  { id: "origins", label: "Skinner and the pigeons" },
+  { id: "examples", label: "Examples: speech, dogs, classrooms" },
+  { id: "how-to-shape", label: "How shaping works, step by step" },
+  { id: "shaping-vs-others", label: "Shaping vs chaining, prompting, fading" },
+  { id: "limits", label: "Where shaping fails" },
+];
+
+const takeaways = [
+  "Shaping in psychology is how a new behavior gets built when the finished behavior almost never happens on its own. You reinforce the closest attempt the learner can already make, then keep raising the standard in small steps.",
+  "The steps are called successive approximations. Each one is a little closer to the target than the last, and the earlier, rougher versions stop earning reinforcement once a better version appears.",
+  "B. F. Skinner gave the method its name. In 1943 he, Keller Breland, and Norman Guttman shaped a pigeon to swipe a wooden ball down a miniature alley, and Skinner explained the method to the public in Scientific American in 1951.",
+  "Shaping is not chaining, prompting, or fading. Shaping builds one new response. Chaining links responses already learned into a sequence. Prompting adds help before the response, and fading removes that help.",
+  "Shaping fails in predictable ways: steps that are too big, reinforcement that arrives late or does not matter to the learner, and targets that fight the learner's own biology, as Keller and Marian Breland showed in 1961.",
+];
+
+const faqs = [
+  {
+    q: "What is shaping in psychology?",
+    a: "Shaping is an operant conditioning method for building a new behavior by reinforcing successive approximations to it. You reward the closest attempt the learner can already make, then gradually require closer attempts, until the target behavior itself is what earns reinforcement. The APA Dictionary of Psychology calls it the production of new forms of operant behavior by reinforcement of successive approximations."
+  },
+  {
+    q: "What is an example of shaping?",
+    a: "Teaching a dog to touch a target mat with its paw is a clean example. First any step toward the mat earns a treat. Then only steps that land near it. Then only a paw on the edge, and finally only a paw placed in the middle. The dog was never punished for the early attempts. The standard simply moved, one small step at a time."
+  },
+  {
+    q: "Who discovered shaping?",
+    a: "B. F. Skinner. He had described response differentiation by successive approximation in The Behavior of Organisms in 1938, but his first shaping by hand came in 1943, when he, Keller Breland, and Norman Guttman taught a pigeon to swipe a small wooden ball down a miniature bowling alley in a Minneapolis flour mill laboratory. Skinner explained the method publicly in his 1951 Scientific American article, How to Teach Animals."
+  },
+  {
+    q: "What are successive approximations?",
+    a: "Successive approximations are the intermediate versions of a behavior between where the learner starts and the finished target. A baby moving from babbling, to a sound like ba, to ball, to a clear request for the ball is producing successive approximations. Shaping is the process of reinforcing those versions in order, each one a little closer to the goal."
+  },
+  {
+    q: "How is shaping different from chaining?",
+    a: "Shaping builds a single new response that does not yet exist, by reinforcing closer and closer attempts at it. Chaining links several responses the learner can already do into a sequence, such as the steps of hand washing, where finishing one step sets up the next. In practice the two often work together: you shape each link, then chain the links."
+  },
+  {
+    q: "Can shaping be used on your own habits?",
+    a: "Yes, and it is usually kinder and more reliable than demanding the finished habit on day one. If the target is writing for an hour each morning, the first approximation might be sitting at the desk with the document open for five minutes, reinforced with coffee or a checked box. Raise the requirement only when the current step feels easy. Steps that stay too hard for too long are where most self-imposed plans die."
+  },
+];
+
+const sources = [
+  { label: "American Psychological Association. Shaping; method of successive approximations. APA Dictionary of Psychology (updated 19 Apr 2018)", href: "https://dictionary.apa.org/shaping" },
+  { label: "Peterson, G. B. (2004). A day of great illumination: B. F. Skinner's discovery of shaping. Journal of the Experimental Analysis of Behavior, 82, 317-328", href: "https://www.appstate.edu/~steelekm/classes/psy5150/Documents/Peterson2004.pdf" },
+  { label: "Skinner, B. F. (1951). How to teach animals. Scientific American, 185(6), 26-29", href: "https://appstate.edu/~steelekm/classes/psy3214/Documents/Skinner1951.pdf" },
+];
+
+const related = [
+  { title: "Operant Conditioning: How Reinforcement and Punishment Shape Behavior", href: "/operant-conditioning/", description: "Operant conditioning explains how consequences shape behavior. Learn the four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples." },
+  { title: "Reinforcement in Psychology: How Rewards Shape Behavior", href: "/reinforcement/", description: "Reinforcement in psychology is how rewards shape behavior. Learn positive and negative reinforcement, primary and secondary reinforcers, schedules, shaping, and extinction." },
+  { title: "ABC Model of Behavior: Antecedent, Behavior, Consequence", href: "/abc-model-of-behavior/", description: "The ABC model of behavior breaks any action into antecedent, behavior, and consequence. Learn how to use it, with classroom, parenting, and workplace examples." },
+];
+---
+
+<ArticleLayout
+  title="Shaping in Psychology: Successive Approximations Explained"
+  description="Shaping in psychology builds a new behavior by reinforcing successive approximations. Learn how it works, with Skinner's pigeons, speech, dog training, and classroom examples."
+  date="2026-12-11"
+  heroImage="/images/hero-shaping-in-psychology.webp"
+  heroAlt="A dog placing one paw on a round blue target mat while a trainer's hand offers a treat, with low wooden steps behind"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="Shaping in psychology is the answer to a practical problem: how do you reinforce a behavior that never happens? You do not wait for the finished version. You reinforce the closest attempt the learner can already make, then raise the standard in small steps until the target behavior is the one that pays. I explain successive approximations, Skinner's pigeons, and where shaping differs from chaining, prompting, and fading."
+  figcaption="One paw on the mat earns the treat today. Last week, a step in the right direction was enough."
+  disclaimer="This article is educational content about how behavior works. It is not a substitute for professional advice, diagnosis, or treatment."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Shaping in Psychology" }]}
+  related={related}
+>
+  <p>
+    Shaping in psychology is a method for building a new behavior by reinforcing successive
+    approximations to it: attempts that get closer and closer to the target. Instead of waiting for
+    the finished behavior and rewarding only that, you reward the best attempt the learner can
+    already produce, then gradually require a little more. A pigeon learning to peck a spot on a
+    wall, a baby learning to say a word, a dog learning to touch a target mat. None of them start
+    with the finished act. All of them get there in steps small enough to succeed at.
+  </p>
+  <p>
+    I think of shaping as the honest answer to the most common teaching mistake, which is setting
+    the bar at the finished behavior and then blaming the learner for not clearing it. The bar is
+    not wrong. It is just in the wrong place for today. Shaping moves the bar to where success is
+    possible now, and then moves it again, and again, until it sits where you wanted it all along.
+  </p>
+
+  <h2 id="what-is-shaping">What Is Shaping in Psychology?</h2>
+  <p>
+    Shaping in psychology is the differential reinforcement of successive approximations to a target
+    behavior. Responses closer to the goal are reinforced; rougher ones stop being reinforced. The
+    criterion rises step by step until the target behavior itself pays. It is part of
+    <a href="/operant-conditioning/">operant conditioning</a>, because consequences do the teaching.
+  </p>
+  <p>
+    The American Psychological Association's dictionary defines shaping as "the production of new
+    forms of operant behavior by reinforcement of successive approximations to the behavior." Two
+    words in that definition carry the method. New: shaping exists for behaviors that are not yet
+    in the learner's repertoire, or are so rare that waiting to reinforce them would take forever.
+    Approximations: you are not reinforcing the target at first, because the target is not there
+    yet. You are reinforcing movement in its direction.
+  </p>
+  <p>
+    Notice what is absent. There is no punishment for the rough early attempts, and no requirement
+    that the learner understand the final goal. The dog stepping toward the mat does not know about
+    the finished paw placement. It only learns that this attempt paid and that one did not. If you
+    have read my overview of <a href="/what-is-behavioral-psychology/">what behavioral psychology
+    is</a>, shaping is that field's most practical tool: behavior treated as something built by
+    its consequences, one reinforced step at a time.
+  </p>
+
+  <h2 id="successive-approximations">What Are Successive Approximations?</h2>
+  <p>
+    Successive approximations are the intermediate behaviors between a learner's starting point and
+    the target, each closer than the one before. Babbling, then "ba," then "ball," then a clear
+    request for the ball. The approximations are the steps. Shaping is the process that climbs them,
+    reinforcing each version in order.
+  </p>
+  <p>
+    The mechanism underneath is variation. No learner repeats a behavior in exactly the same form
+    every time. Some attempts are a little louder, a little closer, a little longer, a little
+    clearer than the rest. Reinforce the attempts at the better edge of that range and the whole
+    range shifts. Now the average attempt is what the best attempt used to be, and new best
+    attempts appear beyond it. Reinforce those, and the range shifts again. That is why shaping
+    can produce behavior that would never have appeared whole. It never asks for a leap. It keeps
+    selecting from variation that already exists.
+  </p>
+  <p>
+    This also explains the part beginners find hardest: you must stop reinforcing the old step.
+    If stepping near the mat keeps earning treats after the dog can place a paw on it, the dog
+    will keep stepping near the mat. Why work harder for the same pay? Withholding reinforcement
+    from the earlier approximation is not cruelty or inconsistency. It is half the method. My
+    article on <a href="/reinforcement/">reinforcement</a> covers the other half, including why
+    timing matters so much: the consequence has to land close enough to the attempt that the
+    learner can connect the two.
+  </p>
+
+  <h2 id="origins">Where Did Shaping Come From?</h2>
+  <p>
+    Shaping comes from B. F. Skinner. He wrote about successive approximation in <em>The Behavior of
+    Organisms</em> in 1938, but the famous demonstration came in 1943. In a Minneapolis flour mill
+    laboratory, Skinner, Keller Breland, and Norman Guttman taught a pigeon to bowl, swiping a
+    wooden ball down a miniature alley.
+  </p>
+  <p>
+    Waiting for a full swipe would have taken forever, so they reinforced anything that resembled
+    one. A look at the ball earned food. Then only a movement toward it. Then contact. Then a
+    sideways swipe. Within a short session the pigeon was bowling. Gail Peterson's 2004 history of
+    that day, published in the <em>Journal of the Experimental Analysis of Behavior</em>, calls it
+    a genuine turning point in Skinner's thinking: complex behavior could be built quickly, by
+    hand, if a person watched closely and delivered reinforcement at the right moments.
+  </p>
+  <p>
+    Skinner took the method public in 1951 with "How to Teach Animals" in <em>Scientific
+    American</em>, walking ordinary readers through teaching a dog or a pigeon with a conditioned
+    reinforcer, a sound paired with food, so the exact attempt could be marked the instant it
+    happened. That sound is the ancestor of the clicker in modern dog training. In <em>Science and
+    Human Behavior</em> in 1953 he gave the method its lasting image: operant conditioning shapes
+    behavior as a sculptor shapes a lump of clay. His example there is a pigeon and a spot on the
+    wall. Food first for turning slightly toward the spot, then only for moving toward it, then
+    only for positions closer to it, then only for a forward movement of the head, and finally
+    only when the beak touches the spot. Read that sequence once and you understand shaping better
+    than most definitions manage.
+  </p>
+
+  <h2 id="examples">What Are Examples of Shaping in Everyday Life?</h2>
+  <p>
+    The clearest examples of shaping are behaviors too hard to demand whole: a child learning to
+    talk, a dog learning a target behavior, a student building time on task, a learner in applied
+    behavior analysis learning to request a break. In each case, the closest current attempt is
+    reinforced first.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Target behavior</th>
+        <th>First approximation reinforced</th>
+        <th>Later approximations</th>
+        <th>Finished behavior</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Child asks for a ball by name</td>
+        <td>Any babbling while looking at the ball</td>
+        <td>"Ba" sounds, then "ball" said unclearly</td>
+        <td>Says "ball" clearly to request it</td>
+      </tr>
+      <tr>
+        <td>Dog places a paw on a target mat</td>
+        <td>Any step toward the mat</td>
+        <td>Paw near the mat, then paw on the edge</td>
+        <td>Paw placed in the middle of the mat on cue</td>
+      </tr>
+      <tr>
+        <td>Student stays with independent work</td>
+        <td>Two minutes of work before a break</td>
+        <td>Five minutes, then ten, with praise at each step</td>
+        <td>A full work period completed independently</td>
+      </tr>
+      <tr>
+        <td>Learner requests a break appropriately</td>
+        <td>Any gesture or sound toward the break card</td>
+        <td>Touching the card, then handing it over</td>
+        <td>Requests a break with the card or words</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    The speech example deserves a closer look, because parents shape language without ever hearing
+    the term. A baby babbles and the room responds with smiles, talk, and attention. Sounds that
+    resemble the family's language get bigger reactions than random noise. "Ba" while reaching for
+    a ball gets the ball and a delighted repeat of the word. Nobody sits the baby down for a
+    lesson. The environment simply pays more for closer approximations, and speech is what grows.
+    Skinner argued in <em>Verbal Behavior</em> in 1957 that this kind of consequence-driven
+    selection was central to how language is learned. That claim was and remains debated, but the
+    everyday observation underneath it is hard to argue with: children say more of what gets a
+    response.
+  </p>
+  <p>
+    In applied settings, shaping is a standard teaching procedure within
+    <a href="/applied-behavioral-psychology/">applied behavior analysis</a>, used educationally to
+    build communication, self-care, and classroom skills in small, recorded steps. The last row of
+    the table shows why it matters there. A learner who cannot yet ask for a break may leave,
+    shout, or shut down instead. Shaping a request, gesture first, then card, then words, gives
+    that learner a behavior that works better than the one it replaces. My article on
+    <a href="/abc-model-of-behavior/">the ABC model of behavior</a> explains how practitioners
+    work out what a behavior is earning before deciding what to teach in its place.
+  </p>
+
+  <h2 id="how-to-shape">How Does Shaping Work, Step by Step?</h2>
+  <p>
+    Shaping works through a short loop: define the target, find what the learner can already do,
+    reinforce the closest approximation, and raise the criterion in small steps as each becomes
+    reliable. Reinforcement must be immediate and valued. When progress stalls, the step was
+    usually too big.
+  </p>
+  <ol>
+    <li>
+      <strong>Define the target so you could recognize it on video.</strong> "Be more confident"
+      cannot be shaped. "Ask one question in the meeting" can. Vague targets produce vague
+      criteria, and the learner cannot tell which attempts paid.
+    </li>
+    <li>
+      <strong>Start from the learner's current behavior, not your wish.</strong> Watch first. The
+      first approximation to reinforce is something the learner already does, in the direction of
+      the target. If nothing in that direction ever happens, the target or the setting needs
+      rethinking before shaping can begin.
+    </li>
+    <li>
+      <strong>Reinforce immediately, and make it count.</strong> A treat, praise, a break, access
+      to the wanted item. Whatever it is, it has to be something this learner values, delivered
+      close enough to the attempt to mark it. A marker sound or word, Skinner's conditioned
+      reinforcer, buys you the seconds you need.
+    </li>
+    <li>
+      <strong>Raise the criterion in small steps.</strong> Once a step is happening reliably,
+      stop paying for it and pay only for the next closer version. Small steps keep the rate of
+      success high. A learner who succeeds often keeps trying. A learner who suddenly cannot earn
+      anything stops.
+    </li>
+    <li>
+      <strong>Expect a rough patch at each new step.</strong> When the old approximation stops
+      paying, learners often try it harder before trying something new. That burst of effort is
+      normal, and it is often where the next approximation appears. Giving in and paying for the
+      old step at that moment teaches that persistence at the old level works.
+    </li>
+    <li>
+      <strong>Fade the artificial reinforcement at the end.</strong> Once the target behavior is
+      established, shift from paying every time to paying sometimes, and let the natural payoff
+      take over: the ball arrives, the break happens, the work gets finished. A behavior that only
+      runs on treats has not finished being taught.
+    </li>
+  </ol>
+  <p>
+    Karen Pryor, who carried these methods from marine mammal training into dog training and
+    everyday life in <em>Don't Shoot the Dog</em> in 1984, put the practical rule plainly: raise
+    criteria in increments small enough that the learner has a realistic chance of success. Most
+    failed shaping I have seen, in training plans and in people's plans for themselves, breaks
+    that one rule. The steps look reasonable on paper and are simply too far apart in practice.
+  </p>
+
+  <h2 id="shaping-vs-others">How Is Shaping Different From Chaining, Prompting, and Fading?</h2>
+  <p>
+    Shaping builds one new response by reinforcing closer attempts at it. Chaining links responses
+    the learner can already perform into a sequence, like the steps of hand washing. Prompting
+    adds help before a response, such as pointing, modeling, or guiding. Fading is the gradual
+    removal of that help. The four are often combined, but they solve different problems.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Method</th>
+        <th>Problem it solves</th>
+        <th>Example</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Shaping</td>
+        <td>The behavior does not exist yet</td>
+        <td>Reinforcing closer and closer attempts at a word</td>
+      </tr>
+      <tr>
+        <td>Chaining</td>
+        <td>The parts exist but not the sequence</td>
+        <td>Teaching hand washing step by step, in order</td>
+      </tr>
+      <tr>
+        <td>Prompting</td>
+        <td>The learner needs help to respond at all</td>
+        <td>Pointing to the break card before the learner touches it</td>
+      </tr>
+      <tr>
+        <td>Fading</td>
+        <td>The help has become a crutch</td>
+        <td>Pointing from farther away, then not pointing</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    The confusion is understandable because real teaching mixes all four in one session. A teacher
+    might prompt a learner toward a break card, shape the request from a gesture into handing the
+    card over, fade the pointing prompt, and later chain the request into a longer routine of
+    asking, waiting, and returning to work. Naming which tool you are using at a given moment is
+    not academic fussiness. Each one fails differently. Shaping fails when steps are too big.
+    Prompting fails when the prompt is never faded and the learner waits for help that should no
+    longer be needed. Chaining fails when one weak link was never actually learned. If you cannot
+    say which method you are using, you cannot say why it stopped working. The wider toolkit sits
+    inside <a href="/behavior-modification/">behavior modification</a>, where planned consequences
+    are used to change behavior in classrooms, clinics, and homes.
+  </p>
+
+  <h2 id="limits">Where Does Shaping Fail?</h2>
+  <p>
+    Shaping fails when steps are too large, reinforcement is late or not valued by the learner, or
+    the target fights the learner's biology. It also has an ethical edge: the target must be worth
+    teaching and chosen with the learner's interests in mind, not only the teacher's convenience.
+  </p>
+  <p>
+    The biology limit has a famous demonstration. Keller and Marian Breland, Skinner's former
+    students turned animal trainers, published "The Misbehavior of Organisms" in 1961. They had
+    trained pigs and raccoons to deposit coins in a piggy bank for food. The animals learned, then
+    began to drift: pigs rooted at the coins as if digging for food, raccoons rubbed and washed
+    them as raccoons do with food items. The trained behavior deteriorated even though it delayed
+    the reward. The Brelands called this instinctive drift. A food-related task had pulled
+    species-typical food behavior into the performance, and no schedule of reinforcement fully
+    overrode it. The lesson still stands: learners are not blank slates, and a shaping plan that
+    ignores what a species, or a person, is built to do will eventually be corrected by reality.
+  </p>
+  <p>
+    The everyday failures are less dramatic. Raise the criterion too fast and the learner stops
+    earning anything, then stops trying; trainers call the result ratio strain when it comes from
+    demanding too much work per reinforcer. Keep reinforcing an easy step too long and behavior
+    settles there. Deliver the reinforcer late and you may reinforce whatever happened last, which
+    might be looking away. Choose a reinforcer the learner does not care about and nothing moves at
+    all, which is information about your choice, not about the learner's ability. And some targets
+    should not be shaped at all. A method that can build a request for a break can also build
+    quiet compliance that serves only the adults in the room. The technique does not decide which
+    behaviors are worth building. People do, and that decision deserves the same care as the
+    procedure.
+  </p>
+  <p>
+    None of this weakens the basic finding. When a behavior is missing, demanding it whole rarely
+    works, and reinforcing closer and closer attempts usually does. That is as true for your own
+    habits as for a pigeon in a flour mill in 1943. Start where success is possible, pay for it,
+    and move the bar a little. If you want the formal training behind this work, the
+    <a href="/degrees/">behavioral psychology degree paths</a> on this site lay out where it is
+    taught and what each level qualifies you to do.
+  </p>
+</ArticleLayout>

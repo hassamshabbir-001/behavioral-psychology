@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "shaping-in-psychology",
+    title: "Shaping in Psychology: Successive Approximations Explained",
+    description: "Shaping in psychology builds a new behavior by reinforcing successive approximations. Learn how it works, with Skinner's pigeons, speech, dog training, and classroom examples.",
+    date: "2026-12-11",
+    image: "/images/hero-shaping-in-psychology.webp",
+    imageAlt: "A dog placing one paw on a round blue target mat while a trainer's hand offers a treat, with low wooden steps behind",
+    href: "/shaping-in-psychology/",
+    kicker: "Foundations",
+  },
+  {
     slug: "abc-model-of-behavior",
     title: "ABC Model of Behavior: Antecedent, Behavior, Consequence",
     description: "The ABC model of behavior breaks any action into antecedent, behavior, and consequence. Learn how to use it, with classroom, parenting, and workplace examples.",
