@@ -1,0 +1,288 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "what-is-extinction", label: "What extinction means" },
+  { id: "extinction-burst", label: "Why behavior spikes first" },
+  { id: "extinction-vs-punishment", label: "Extinction vs punishment and forgetting" },
+  { id: "how-fast", label: "What affects how fast it works" },
+  { id: "real-life", label: "Extinction in real life" },
+];
+
+const takeaways = [
+  "Extinction in psychology is the fading of a learned response when the reinforcement that maintained it stops. Nothing new is added. The payoff is withheld, and the behavior weakens because it no longer works.",
+  "Behavior usually gets worse before it gets better. This temporary spike is the extinction burst: the learner tries the old behavior harder, louder, or more often before giving up on it.",
+  "Extinction is not punishment. Punishment adds an unpleasant consequence or removes something valued. Extinction simply stops paying for the behavior, so the behavior has nothing left to run on.",
+  "Extinction does not erase the original learning. After a break, the behavior can reappear on its own, a pattern called spontaneous recovery. What extinction builds is new learning that the old payoff is gone, and that new learning is tied to context.",
+  "How the behavior was reinforced before decides how fast it fades. Behavior rewarded every time usually fades quickly. Behavior rewarded only sometimes can persist far longer once the rewards stop.",
+];
+
+const faqs = [
+  {
+    q: "What is an example of extinction in psychology?",
+    a: "A vending machine that takes your money and gives nothing back is the classic example. The first time, you press the button again, then press it harder, then try a different button. After a few attempts with no snack, you stop pressing and walk away. Pressing was reinforced with food before. When the food stopped, the pressing faded. That fading is extinction."
+  },
+  {
+    q: "What is an extinction burst?",
+    a: "An extinction burst is the temporary increase in a behavior right after its reinforcement stops. The behavior becomes more frequent, more intense, or more varied before it declines. A child whose whining no longer earns candy whines louder first. The burst is a sign extinction has started, not a sign it is failing."
+  },
+  {
+    q: "How is extinction different from punishment?",
+    a: "Extinction withholds the payoff that maintained a behavior, so the behavior fades because it stops working. Punishment adds an unpleasant consequence, or removes something valued, after the behavior. A parent who stops handing over candy for whining is using extinction. A parent who takes away a toy for whining is using punishment. The two are often confused, but the mechanism is different."
+  },
+  {
+    q: "Why does an extinguished behavior come back?",
+    a: "Because extinction does not erase the original learning. It adds new learning that the behavior no longer pays in this situation. After time passes, the old behavior can reappear without any new reinforcement. Pavlov called this spontaneous recovery. A change of place can bring the behavior back too, because the new learning is partly tied to the context where it happened."
+  },
+  {
+    q: "How long does extinction take?",
+    a: "There is no fixed timeline. Behavior that was rewarded every time can fade within a few unrewarded attempts. Behavior rewarded only sometimes, like checking a phone for messages, can persist for a long time after the payoff stops. Consistency matters most: if the payoff returns even occasionally, the behavior learns to keep trying, and extinction takes much longer."
+  },
+];
+
+const sources = [
+  { label: "American Psychological Association. Extinction. APA Dictionary of Psychology (updated 19 Apr 2018)", href: "https://dictionary.apa.org/extinction" },
+  { label: "Bouton, M. E. (2004). Context and behavioral processes in extinction. Learning & Memory, 11(5), 485-494", href: "https://www.psychologie.uzh.ch/dam/jcr:ece34929-7df2-4ce3-8b29-c3f487dfeac2/Bouton.LearnMem.2004.Extinction.pdf" },
+  { label: "Breland, K., & Breland, M. (1961). The misbehavior of organisms. American Psychologist, 16, 681-684", href: "https://psychclassics.yorku.ca/Breland/misbehavior.htm" },
+];
+
+const related = [
+  { title: "Shaping in Psychology: Successive Approximations Explained", href: "/shaping-in-psychology/", description: "Shaping in psychology builds a new behavior by reinforcing successive approximations. Learn how it works, with Skinner's pigeons, speech, dog training, and classroom examples." },
+  { title: "Operant Conditioning: How Reinforcement and Punishment Shape Behavior", href: "/operant-conditioning/", description: "Operant conditioning explains how consequences shape behavior. Learn the four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples." },
+  { title: "Reinforcement in Psychology: How Rewards Shape Behavior", href: "/reinforcement/", description: "Reinforcement in psychology is how rewards shape behavior. Learn positive and negative reinforcement, primary and secondary reinforcers, schedules, shaping, and extinction." },
+];
+---
+
+<ArticleLayout
+  title="Extinction in Psychology: How Learned Behavior Fades"
+  h1="Extinction in Psychology: How a Learned Response Fades"
+  description="Extinction in psychology is the fading of a learned response when reinforcement stops. Learn how it works, why behavior spikes first, and where it is used."
+  date="2026-12-12"
+  updated="2026-12-12"
+  heroImage="/images/hero-extinction-in-psychology.webp"
+  heroAlt="A yellow Labrador sitting and looking up expectantly beside an empty glass treat jar on a wooden stool"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="Extinction in psychology is the gradual weakening of a learned response when the reinforcement that maintained it stops. The behavior does not vanish at once. It usually spikes first, then fades, and it can return after a break. I explain the extinction burst, how extinction differs from punishment and forgetting, what makes it fast or slow, and where it is used in daily life."
+  figcaption="The jar is empty and no treat is coming. The sitting and waiting will fade once it stops paying."
+  disclaimer="This article is educational content about how behavior works. It is not a substitute for professional advice, diagnosis, or treatment."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Extinction in Psychology" }]}
+  related={related}
+>
+  <p>
+    Extinction in psychology is the gradual weakening and eventual fading of a learned response when
+    the reinforcement that maintained it stops. A child whines at the checkout because whining has
+    worked before: a parent, worn down, hands over the candy. The day the candy stops coming, the
+    whining does not stop with it. It gets louder first. Then, if the candy truly never comes, it
+    fades. A dog that begs at the table runs on the same rule. Begging paid in scraps, so begging
+    continued. When the scraps stop for good, the begging weakens, though rarely in a straight line.
+  </p>
+  <p>
+    I consider extinction the most misunderstood idea in learning theory, because people expect
+    behavior to switch off the moment the payoff ends. It does not. Extinction has a shape: a spike,
+    a decline, and sometimes a quiet return weeks later. Once you know that shape, a great deal of
+    everyday behavior, your own included, becomes easier to read.
+  </p>
+
+  <h2 id="what-is-extinction">What Is Extinction in Psychology?</h2>
+  <p>
+    Extinction in psychology is the gradual weakening of a learned response when the reinforcement
+    that maintained it stops. A behavior that used to earn a reward, attention, or relief no longer
+    earns any of those, so it happens less and less often until it fades.
+  </p>
+  <p>
+    The idea appears in both kinds of conditioning. In <a href="/classical-conditioning/">classical
+    conditioning</a>, Ivan Pavlov showed that a dog conditioned to salivate at a bell stopped
+    salivating when the bell rang again and again with no food after it. Pavlov described this in
+    <em>Conditioned Reflexes</em>, published in English in 1927, and he gave extinction its name. In
+    <a href="/operant-conditioning/">operant conditioning</a>, B. F. Skinner watched the same pattern
+    in his operant chambers: a rat or pigeon that had earned food by pressing a lever or pecking a
+    key pressed and pecked less and less once the food stopped arriving. The American Psychological
+    Association's dictionary keeps both meanings side by side. In classical conditioning, extinction
+    is presenting the conditioned stimulus alone until the conditioned response declines. In operant
+    conditioning, it is discontinuing reinforcement until the formerly reinforced response declines.
+  </p>
+  <p>
+    Two details matter. First, extinction is a process, not an event. The response weakens over
+    repeated unrewarded attempts, not in a single trial. Second, the thing being withheld has to be
+    the actual payoff that maintained the behavior. Withholding candy does nothing to whining that
+    is maintained by attention. That is why the first step in any extinction plan is working out
+    what the behavior earns, the same question behind <a href="/abc-model-of-behavior/">the ABC
+    model of behavior</a>. Get the payoff wrong and you are withholding the wrong thing, and the
+    behavior quite reasonably continues.
+  </p>
+
+  <h2 id="extinction-burst">Why Does Behavior Get Worse Before It Gets Better?</h2>
+  <p>
+    Behavior often gets worse before it gets better because of the extinction burst. When a behavior
+    stops paying, the learner first tries it harder, louder, or more often, as if the usual payoff
+    were simply delayed. Only when that extra effort also fails does the behavior start to fade.
+  </p>
+  <p>
+    You have done this yourself at a vending machine. The snack does not drop, so you press the
+    button again, press it harder, press a neighboring button, maybe thump the glass. Nothing about
+    that is irrational. Pressing has worked hundreds of times, so one failure reads as a delay, not
+    as a new rule. The burst is the learner testing whether more effort restores the payoff. Children
+    do it with whining, dogs do it with barking at the door, and adults do it with refreshing an
+    inbox. The form differs. The logic is identical.
+  </p>
+  <p>
+    The burst is where most extinction plans die, and I say that from watching the pattern repeat.
+    A parent decides whining will no longer earn candy, holds firm through two loud minutes, then
+    gives in at the peak of the burst to end the scene. The lesson the child takes away is not that
+    whining stopped working. It is that whining works if it gets loud enough and lasts long enough.
+    The next burst will be bigger, because bigger is what paid. Trainers and behavior analysts plan
+    for the burst in advance for exactly this reason: everyone involved needs to know the spike is
+    expected, temporary, and not a reason to restore the payoff. My article on
+    <a href="/shaping-in-psychology/">shaping</a> describes the same rough patch from the other
+    side, when an earlier approximation stops earning reinforcement and the learner tries it harder
+    before trying something new.
+  </p>
+
+  <h2 id="extinction-vs-punishment">How Is Extinction Different From Punishment and Forgetting?</h2>
+  <p>
+    Extinction removes the payoff for a behavior, while punishment adds an unpleasant consequence or
+    takes away something valued. Forgetting is different again: the learning itself weakens with
+    time and disuse. In extinction, the learner remembers perfectly well. The behavior fades because
+    it no longer works, not because it was forgotten.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Process</th>
+        <th>What changes</th>
+        <th>Example</th>
+        <th>What the learner takes away</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Extinction</td>
+        <td>The payoff stops</td>
+        <td>Whining no longer earns candy</td>
+        <td>Whining does not work anymore</td>
+      </tr>
+      <tr>
+        <td>Punishment</td>
+        <td>An unpleasant consequence is added, or something valued is removed</td>
+        <td>Whining costs the child a toy for the evening</td>
+        <td>Whining leads to something bad</td>
+      </tr>
+      <tr>
+        <td>Forgetting</td>
+        <td>Time passes without practice</td>
+        <td>A phone number unused for years cannot be recalled</td>
+        <td>The learning itself has weakened</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    The distinction is not academic. Punishment can suppress a behavior while teaching nothing about
+    what to do instead, and the behavior often returns when the punisher is absent. Extinction
+    teaches that the behavior itself no longer pays, which holds up better, but it is slower and it
+    comes with the burst. Forgetting is the odd one out: nobody arranges it, and it is not what
+    happens in extinction at all. Pavlov's dogs had not forgotten the bell. After a rest, the
+    salivation came back on its own, weaker than before. He called that spontaneous recovery, and it
+    remains the cleanest proof that extinction covers learning up rather than wiping it out. Mark
+    Bouton's 2004 review of the extinction literature in <em>Learning &amp; Memory</em> pulls the
+    evidence together: extinction produces new, context-dependent learning that competes with the
+    original learning instead of destroying it. Change the context, wait long enough, or present
+    the old payoff once, and the original behavior can resurface.
+  </p>
+
+  <h2 id="how-fast">What Affects How Fast Extinction Works?</h2>
+  <p>
+    How fast extinction works depends mainly on how the behavior was reinforced before. Behavior
+    rewarded every time usually fades quickly once rewards stop. Behavior rewarded only sometimes,
+    on an unpredictable schedule, can persist far longer. A longer history of reinforcement and a
+    stronger payoff also slow extinction down.
+  </p>
+  <p>
+    The schedule effect has a name: the partial reinforcement extinction effect. A behavior rewarded
+    on every attempt makes the change obvious when rewards end, so it fades fast. A behavior
+    rewarded only sometimes has already taught the learner that unrewarded attempts are normal and
+    worth pushing through. Slot machines and phone notifications run on this schedule, which is why
+    checking behavior is so stubborn. My article on <a href="/reinforcement/">reinforcement</a>
+    covers the schedules themselves. For extinction, the practical point is that intermittent
+    payoffs build behavior that is hard to switch off, including the accidental kind: the parent who
+    gives in to whining one time in five has built a schedule, not a solution.
+  </p>
+  <p>
+    History and payoff strength matter too. A behavior reinforced for years, with something the
+    learner values deeply, will outlast a behavior reinforced twice with something mild. Consistency
+    during extinction matters as much as anything before it. Every time the payoff slips back in,
+    the learner's evidence resets: the behavior still works sometimes, so keep trying. There is
+    also a limit extinction cannot cross. Keller and Marian Breland showed in 1961 that some
+    species-typical behavior persists even when it delays or prevents reinforcement, as their pigs
+    rooted at coins and their raccoons washed them instead of depositing them for food. Behavior
+    with deep biological roots does not always fade just because the payoff stopped, a useful check
+    on any plan that treats extinction as a universal off switch.
+  </p>
+
+  <h2 id="real-life">Where Is Extinction Used in Real Life?</h2>
+  <p>
+    Extinction is used wherever a behavior is maintained by its payoff. Parents and teachers use
+    planned ignoring so attention-seeking behavior stops earning attention. Dog trainers stop
+    rewarding jumping up. In clinical settings, exposure-based work uses extinction principles so
+    feared situations stop triggering avoidance. The method is the same: remove the payoff,
+    consistently.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Setting</th>
+        <th>Behavior</th>
+        <th>Payoff withheld</th>
+        <th>What to expect</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Home</td>
+        <td>Whining for candy at the checkout</td>
+        <td>The candy, and the negotiation</td>
+        <td>A louder burst first, then fading over repeated trips</td>
+      </tr>
+      <tr>
+        <td>Classroom</td>
+        <td>Calling out for attention</td>
+        <td>Teacher attention for calling out, given instead for hand raising</td>
+        <td>A burst of calling out, then more hand raising</td>
+      </tr>
+      <tr>
+        <td>Dog training</td>
+        <td>Jumping up on visitors</td>
+        <td>Eye contact, touch, and talk while jumping</td>
+        <td>Harder jumping at first, then four paws on the floor</td>
+      </tr>
+      <tr>
+        <td>Your own habits</td>
+        <td>Checking a phone for messages</td>
+        <td>The notification, by turning alerts off</td>
+        <td>Frequent checking at first, then longer gaps</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Notice the classroom row. Extinction works best when it is paired with reinforcement for a
+    replacement behavior: attention stops for calling out and starts flowing to hand raising. Pure
+    extinction leaves a gap, and behavior abhors a gap. The learner will fill it with something,
+    and it may not be something you like. In applied behavior analysis, extinction is therefore
+    almost always taught alongside a replacement. The same pairing helps at home:
+    whining earns nothing, asking politely earns a hearing.
+  </p>
+  <p>
+    In clinical psychology, extinction principles sit inside exposure-based approaches, where a
+    feared situation is faced repeatedly without the feared outcome, so the fear response and the
+    avoidance it drives gradually weaken. I mention this as education about how the principle is
+    used, not as guidance for any reader's own situation; that kind of work belongs with a qualified
+    professional who knows the person. The everyday version needs no professional. Pick one behavior
+    of your own, name its payoff honestly, and remove the payoff while rewarding a replacement. Then
+    expect the burst, plan for the return after a break, and do not mistake either one for failure.
+    They are the signature of extinction doing exactly what Pavlov and Skinner watched it do.
+  </p>
+</ArticleLayout>

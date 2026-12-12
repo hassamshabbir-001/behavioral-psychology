@@ -3,6 +3,7 @@ import BaseLayout from './BaseLayout.astro';
 
 interface Props {
   title: string;
+  h1?: string; // optional H1 override, defaults to title
   description: string;
   date: string; // ISO date, e.g. "2026-11-03"
   updated?: string; // ISO dateModified, defaults to date
@@ -22,7 +23,7 @@ interface Props {
 }
 
 const {
-  title, description, date, updated,
+  title, h1, description, date, updated,
   heroImage, heroAlt, heroWidth = 1168, heroHeight = 784,
   deck = "", figcaption = "", toc = [],
   takeaways = [], disclaimer = "",
@@ -190,7 +191,7 @@ const jsonLd = {
         <a href="/">Home</a>
         {crumbs.map((c) => (<Fragment> &rsaquo; {c.href ? <a href={c.href}>{c.label}</a> : <span>{c.label}</span>}</Fragment>))}
       </p>
-      <h1>{title}</h1>
+      <h1>{h1 ?? title}</h1>
       {deck && <p class="article-deck">{deck}</p>}
       <div class="article-byline">
         <a class="article-author" href="/author/hassam-shabbir/">

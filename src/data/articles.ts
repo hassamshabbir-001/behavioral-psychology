@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "extinction-in-psychology",
+    title: "Extinction in Psychology: How Learned Behavior Fades",
+    description: "Extinction in psychology is the fading of a learned response when reinforcement stops. Learn how it works, why behavior spikes first, and where it is used.",
+    date: "2026-12-12",
+    image: "/images/hero-extinction-in-psychology.webp",
+    imageAlt: "A yellow Labrador sitting and looking up expectantly beside an empty glass treat jar on a wooden stool",
+    href: "/extinction-in-psychology/",
+    kicker: "Foundations",
+  },
+  {
     slug: "shaping-in-psychology",
     title: "Shaping in Psychology: Successive Approximations Explained",
     description: "Shaping in psychology builds a new behavior by reinforcing successive approximations. Learn how it works, with Skinner's pigeons, speech, dog training, and classroom examples.",
