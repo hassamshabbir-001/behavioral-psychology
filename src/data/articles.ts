@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "punishment-in-psychology",
+    title: "Punishment in Psychology: Types, Examples and Effects",
+    description: "Punishment in psychology is a consequence that makes a behavior less likely. Learn positive and negative punishment, examples, effects, and safer alternatives.",
+    date: "2026-12-13",
+    image: "/images/hero-punishment-in-psychology.webp",
+    imageAlt: "A red wooden toy truck placed on a high wooden shelf out of reach, with a small empty wooden chair below it",
+    href: "/punishment-in-psychology/",
+    kicker: "Foundations",
+  },
+  {
     slug: "extinction-in-psychology",
     title: "Extinction in Psychology: How Learned Behavior Fades",
     description: "Extinction in psychology is the fading of a learned response when reinforcement stops. Learn how it works, why behavior spikes first, and where it is used.",

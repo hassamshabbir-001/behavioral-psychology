@@ -1,0 +1,337 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "what-is-punishment", label: "What punishment means" },
+  { id: "two-types", label: "Positive and negative punishment" },
+  { id: "punishment-vs-extinction", label: "Punishment vs negative reinforcement and extinction" },
+  { id: "when-it-works", label: "When punishment works and when it fails" },
+  { id: "what-works-better", label: "What works better" },
+];
+
+const takeaways = [
+  "Punishment in psychology is any consequence that makes a behavior less likely to happen again. The test is the effect on future behavior, not how harsh the consequence feels or what the person giving it intended.",
+  "Positive punishment adds something unpleasant after a behavior, such as a scolding or a speeding ticket. Negative punishment removes something valued, such as a toy, phone time, or a privilege. Positive and negative mean add and remove, not good and bad.",
+  "Punishment is not negative reinforcement. Negative reinforcement removes something unpleasant to make a behavior more likely. Punishment always aims to make a behavior less likely, and it is also different from extinction, which withholds the payoff that maintained the behavior.",
+  "Punishment can suppress behavior fast, but it teaches what not to do, not what to do instead. The behavior often returns when the punisher is absent, and fear, avoidance, or aggression can come with it.",
+  "The stronger plan pairs a clear consequence with reinforcement for a replacement behavior. Teach the behavior you want, reward it when it happens, and the unwanted behavior has less room and less reason to return.",
+];
+
+const faqs = [
+  {
+    q: "What is an example of punishment in psychology?",
+    a: "A speeding ticket is a clear example. The driver speeds, an unpleasant consequence follows, and speeding becomes less likely, at least on that road. Losing phone time after breaking curfew is the other type: something valued is removed. In both cases, what makes it punishment is the drop in future behavior, not the intention behind the consequence."
+  },
+  {
+    q: "What is the difference between positive and negative punishment?",
+    a: "Positive punishment adds something unpleasant after a behavior, such as a reprimand, extra chores, or a fine. Negative punishment removes something valued, such as a toy, screen time, or access to a favorite activity. Positive means something is added and negative means something is taken away. Neither word means good or bad."
+  },
+  {
+    q: "Is negative reinforcement the same as punishment?",
+    a: "No, and this is the most common mix-up in the topic. Negative reinforcement removes something unpleasant so a behavior becomes more likely, like fastening a seat belt to stop the warning beep. Punishment makes a behavior less likely. If behavior goes up, it is reinforcement. If behavior goes down, it is punishment."
+  },
+  {
+    q: "How is punishment different from extinction?",
+    a: "Punishment adds an unpleasant consequence or removes something valued after a behavior. Extinction withholds the payoff that maintained the behavior, so the behavior fades because it stops working. A parent who takes away a toy for whining is using punishment. A parent who stops handing over candy for whining is using extinction."
+  },
+  {
+    q: "Does punishment work in the long term?",
+    a: "It can stop behavior in the moment, but the long-term record is weak. Punishment suppresses behavior without teaching a replacement, so the behavior often returns when the punisher leaves. For physical punishment of children, Gershoff and Grogan-Kaylor (2016) found links with worse outcomes across most outcomes they studied, and no link with better long-term compliance."
+  },
+  {
+    q: "What should be used instead of punishment?",
+    a: "Teach and reinforce the replacement behavior. Name the behavior you want, make it easy to do, and reward it when it happens. Pair that with a calm, predictable consequence for the unwanted behavior and, where the payoff can be withheld, extinction. This is education about learning principles, not advice for a specific child, student, or patient."
+  },
+];
+
+const sources = [
+  { label: "Gershoff, E. T., & Grogan-Kaylor, A. (2016). Spanking and child outcomes: Old controversies and new meta-analyses. Journal of Family Psychology, 30(4), 453-469", href: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7992110/" },
+  { label: "LibreTexts. Punishment. General Psychology for Honors Students", href: "https://socialsci.libretexts.org/Bookshelves/Psychology/Introductory_Psychology/General_Psychology_for_Honors_Students_(Votaw)/18:_Operant_Conditioning/18.03:_Punishment" },
+  { label: "LibreTexts. Changing behavior through reinforcement and punishment: Operant conditioning", href: "https://socialsci.libretexts.org/Courses/Rio_Hondo/Introduction_to_Psychology_2020/03%3A_Learning/3.04%3A_Changing_Behavior_Through_Reinforcement_and_Punishment-_Operant_Conditioning" },
+];
+
+const related = [
+  { title: "Extinction in Psychology: How Learned Behavior Fades", href: "/extinction-in-psychology/", description: "Extinction in psychology is the fading of a learned response when reinforcement stops. Learn how it works, why behavior spikes first, and where it is used." },
+  { title: "Operant Conditioning: How Reinforcement and Punishment Shape Behavior", href: "/operant-conditioning/", description: "Operant conditioning explains how consequences shape behavior. Learn the four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples." },
+  { title: "Reinforcement in Psychology: How Rewards Shape Behavior", href: "/reinforcement/", description: "Reinforcement in psychology is how rewards shape behavior. Learn positive and negative reinforcement, primary and secondary reinforcers, schedules, shaping, and extinction." },
+];
+---
+
+<ArticleLayout
+  title="Punishment in Psychology: Types, Examples and Effects"
+  h1="Punishment in Psychology: Types, Examples, and Effects"
+  description="Punishment in psychology is a consequence that makes a behavior less likely. Learn positive and negative punishment, examples, effects, and safer alternatives."
+  date="2026-12-13"
+  updated="2026-12-13"
+  heroImage="/images/hero-punishment-in-psychology.webp"
+  heroAlt="A red wooden toy truck placed on a high wooden shelf out of reach, with a small empty wooden chair below it"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="Punishment in psychology is a consequence that makes a behavior less likely to happen again. It comes in two types, it is often confused with negative reinforcement, and it works less well than most people expect. I explain both types with examples, how punishment differs from extinction, when it suppresses behavior and when it backfires, and what to use instead."
+  figcaption="The toy is out of reach for now. Removing something valued after a behavior is negative punishment, if the behavior then becomes less likely."
+  disclaimer="This article is educational content about how behavior works. It is not a substitute for professional advice, diagnosis, or treatment, and it is not guidance for disciplining a specific child."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Punishment in Psychology" }]}
+  related={related}
+>
+  <p>
+    Punishment in psychology is a consequence that makes a behavior less likely to happen again. A
+    driver who gets a speeding ticket slows down on that road. A teenager who loses phone time after
+    breaking curfew comes home earlier the next night. A dog that is scolded for jumping on visitors
+    jumps less, at least while the owner is watching. In each case, something followed the behavior,
+    and the behavior dropped. That drop is the whole definition.
+  </p>
+  <p>
+    I stress the definition because everyday language misleads here. People call a consequence
+    punishment because it feels harsh or because they meant it as a lesson. Psychology asks a colder
+    question: did the behavior become less likely? If a scolding makes a child act out more to get
+    attention, that scolding functioned as reinforcement, whatever the adult intended. Intent does
+    not decide the category. The effect on future behavior does.
+  </p>
+
+  <h2 id="what-is-punishment">What Is Punishment in Psychology?</h2>
+  <p>
+    Punishment in psychology is any consequence that follows a behavior and makes that behavior less
+    likely to happen again. It is one half of operant conditioning, the learning process in which
+    behavior is shaped by its consequences. Reinforcement increases behavior. Punishment decreases
+    it. The effect, not the intention, decides which one happened.
+  </p>
+  <p>
+    The roots go back to Edward Thorndike and his law of effect, stated in <em>Animal Intelligence</em>
+    in 1911. Responses followed by satisfaction, Thorndike wrote, become more firmly connected to the
+    situation, while responses followed by discomfort become weaker. B. F. Skinner later rebuilt the
+    idea without the language of satisfaction. In <a href="/operant-conditioning/">operant
+    conditioning</a>, a punisher is simply a consequence that reduces the future rate of a behavior,
+    and a reinforcer is one that raises it. Skinner was no fan of punishment as a teaching tool. In
+    <em>Science and Human Behavior</em> (1953), he argued that punishment suppresses behavior for a
+    time rather than removing it, and that the suppressed behavior tends to return when the threat
+    lifts.
+  </p>
+  <p>
+    That last point shapes everything else in this article. Punishment tells the learner what not to
+    do. It says nothing about what to do instead. A student punished for talking in class learns to
+    stop talking while the teacher is near. The student has learned nothing about how to get help,
+    ask a question, or earn attention in a way the class can accept. The gap matters, and it is why
+    punishment alone is a weak plan even when it looks effective in the moment.
+  </p>
+
+  <h2 id="two-types">What Are the Two Types of Punishment?</h2>
+  <p>
+    The two types of punishment are positive punishment and negative punishment. Positive punishment
+    adds something unpleasant after a behavior, such as a reprimand or a fine. Negative punishment
+    removes something valued, such as a toy, phone time, or a privilege. Positive means added.
+    Negative means removed. Neither word means good or bad.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>What happens</th>
+        <th>Example</th>
+        <th>Effect that must follow</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Positive punishment</td>
+        <td>Something unpleasant is added</td>
+        <td>A speeding ticket after driving too fast</td>
+        <td>Speeding becomes less likely</td>
+      </tr>
+      <tr>
+        <td>Positive punishment</td>
+        <td>Something unpleasant is added</td>
+        <td>Extra chores after breaking a house rule</td>
+        <td>Breaking the rule becomes less likely</td>
+      </tr>
+      <tr>
+        <td>Negative punishment</td>
+        <td>Something valued is removed</td>
+        <td>A toy is put on a high shelf after it is thrown</td>
+        <td>Throwing the toy becomes less likely</td>
+      </tr>
+      <tr>
+        <td>Negative punishment</td>
+        <td>Something valued is removed</td>
+        <td>Phone time is lost after a missed curfew</td>
+        <td>Missing curfew becomes less likely</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Time-out is the example students ask about most, and it shows why the effect test matters.
+    Time-out is meant to be negative punishment: the child is removed from a rewarding activity, so
+    the behavior that led there should drop. But if the activity was boring or hard, being sent away
+    is a relief, and the behavior that earns time-out can increase. The same procedure can be
+    punishment for one child and escape for another. My article on
+    <a href="/abc-model-of-behavior/">the ABC model of behavior</a> covers how to check what a
+    behavior earns before choosing a consequence, because guessing wrong here reverses the result.
+  </p>
+  <p>
+    A fine works the same way. A parking fine is positive punishment only if parking there becomes
+    less likely for that driver. For a driver who treats the fine as a cheap parking fee, the fine
+    changed nothing, and calling it punishment is just a label. Psychology keeps the label honest by
+    tying it to measured behavior, not to the name on the ticket.
+  </p>
+
+  <h2 id="punishment-vs-extinction">How Is Punishment Different From Negative Reinforcement and Extinction?</h2>
+  <p>
+    Punishment makes a behavior less likely, while negative reinforcement makes a behavior more
+    likely by removing something unpleasant, such as fastening a seat belt to stop a warning beep.
+    Extinction is different from both: the payoff that maintained a behavior stops, so the behavior
+    fades because it no longer works.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Process</th>
+        <th>What changes</th>
+        <th>Example</th>
+        <th>Behavior goes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Positive punishment</td>
+        <td>Something unpleasant is added</td>
+        <td>A ticket for speeding</td>
+        <td>Down</td>
+      </tr>
+      <tr>
+        <td>Negative punishment</td>
+        <td>Something valued is removed</td>
+        <td>Phone time lost for a missed curfew</td>
+        <td>Down</td>
+      </tr>
+      <tr>
+        <td>Negative reinforcement</td>
+        <td>Something unpleasant is removed</td>
+        <td>The seat belt beep stops when the belt clicks</td>
+        <td>Up</td>
+      </tr>
+      <tr>
+        <td>Extinction</td>
+        <td>The payoff stops</td>
+        <td>Whining no longer earns candy</td>
+        <td>Down, after a temporary spike</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    The punishment and extinction contrast deserves care, because both reduce behavior and people
+    blend them into one idea. In <a href="/extinction-in-psychology/">extinction</a>, nothing bad is
+    added and nothing valued is taken as a penalty. The behavior simply stops paying. Whining earns
+    no candy, calling out earns no attention, begging earns no scraps. The learner's lesson is that
+    the behavior does not work anymore. In punishment, the lesson is that the behavior leads to
+    something bad. Those are different lessons, and they hold up differently. Extinction learning
+    tends to travel with the learner. Punishment learning often stays tied to the presence of the
+    person who delivers it, which is why behavior suppressed at home can reappear at school, and
+    behavior suppressed at school can reappear the moment a substitute teacher walks in.
+  </p>
+  <p>
+    Negative reinforcement is the other classic confusion, and the word negative causes it. Negative
+    only means removal. Remove something unpleasant and behavior rises: that is negative
+    reinforcement, covered in my article on <a href="/reinforcement/">reinforcement</a>. Remove
+    something valued and behavior falls: that is negative punishment. Same word, opposite direction.
+    When in doubt, ignore the labels and ask which way the behavior moved.
+  </p>
+
+  <h2 id="when-it-works">When Does Punishment Work, and When Does It Fail?</h2>
+  <p>
+    Punishment suppresses behavior fastest when it is immediate, certain, and clearly tied to the
+    behavior, with a rewarded alternative available. It fails when it is delayed, inconsistent, or
+    the only tool in use. Then behavior returns when the punisher leaves, and fear, avoidance, lying,
+    or aggression can grow alongside the suppression.
+  </p>
+  <p>
+    Timing and certainty explain most of the gap between laboratory results and daily life. A
+    consequence that arrives seconds after the behavior, every time, teaches a clean link. A
+    consequence that arrives hours later, or only when an adult happens to notice, teaches a murkier
+    lesson: do not get caught. That is not a moral judgment. It is what the contingencies actually
+    reward. The learner who hides the behavior has found the behavior that pays, and hiding gets
+    reinforced every time it works.
+  </p>
+  <p>
+    Physical punishment of children is where the evidence is clearest, so I will state it plainly.
+    Elizabeth Gershoff and Andrew Grogan-Kaylor published meta-analyses in the <em>Journal of Family
+    Psychology</em> in 2016 covering 111 effect sizes and 160,927 children. Thirteen of the 17 mean
+    effect sizes were significant, and every one pointed toward worse outcomes for children who were
+    spanked, including more aggression and more behavior problems. Spanking was not linked with
+    better immediate or long-term compliance, which is the outcome parents usually want from it. The
+    authors also note the limit of this research: most studies cannot prove cause on their own. The
+    pattern across five decades of studies is still consistent, and it matches Skinner's old warning
+    that punishment suppresses without teaching.
+  </p>
+  <p>
+    There is a quieter failure mode too. Punishment can damage the relationship between the learner
+    and the person delivering it. A child, student, employee, or dog that expects unpleasant
+    consequences from you learns to avoid you, not just the behavior. Avoidance then blocks the
+    contact you need to teach the replacement behavior. I consider this the strongest practical
+    argument against leading with punishment: it spends trust to buy silence, and silence is not
+    learning.
+  </p>
+
+  <h2 id="what-works-better">What Works Better Than Punishment?</h2>
+  <p>
+    Teaching and reinforcing a replacement behavior works better than punishment alone. Name the
+    behavior you want, make it easy to do, and reward it right away when it happens. Pair that with
+    extinction where the old payoff can be withheld, and keep any consequence calm, brief, and
+    predictable.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Setting</th>
+        <th>Unwanted behavior</th>
+        <th>Replacement to reinforce</th>
+        <th>Consequence that stays calm</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Home</td>
+        <td>Whining for candy at the checkout</td>
+        <td>Asking politely, and accepting no</td>
+        <td>No candy for whining, a hearing for polite asking</td>
+      </tr>
+      <tr>
+        <td>Classroom</td>
+        <td>Calling out for attention</td>
+        <td>Hand raising</td>
+        <td>Attention goes to hand raising, not to calling out</td>
+      </tr>
+      <tr>
+        <td>Dog training</td>
+        <td>Jumping up on visitors</td>
+        <td>Four paws on the floor, then sitting</td>
+        <td>No eye contact or touch while jumping</td>
+      </tr>
+      <tr>
+        <td>Workplace</td>
+        <td>Reports arriving late</td>
+        <td>Reports filed by the agreed time</td>
+        <td>A predictable check-in on late work, credit for on-time work</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Notice what each row does. The replacement behavior earns the same kind of payoff the unwanted
+    behavior used to earn: attention, access, contact, credit. That is the engine of
+    <a href="/behavior-modification/">behavior modification</a> done well. You are not only closing a
+    door. You are opening a better one and paying the learner for walking through it. Punishment may
+    still have a small role as a clear, calm boundary, such as losing phone time for a missed
+    curfew. It works there because the rule is known in advance, the consequence is brief, and the
+    path back is obvious: come home on time and the phone stays.
+  </p>
+  <p>
+    One boundary needs stating. This article explains a learning principle. It is not advice for a
+    specific child, student, employee, or patient, and serious behavior problems belong with a
+    qualified professional who knows the person and the setting. For everyday use, the test I would
+    leave you with is simple. Before choosing a consequence, ask what behavior you want instead,
+    and how that behavior will earn its payoff. If you cannot answer, punishment will fill the gap
+    with silence. Teach the replacement first, and the silence becomes unnecessary.
+  </p>
+</ArticleLayout>
