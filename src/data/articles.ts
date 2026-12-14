@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "behavioral-neuroscience",
+    title: "Behavioral Neuroscience: Definition, Methods and Careers",
+    description: "Behavioral neuroscience studies how the brain and nervous system shape behavior. Learn its methods, history, related fields, degrees, and careers.",
+    date: "2026-12-14",
+    image: "/images/hero-behavioral-neuroscience.webp",
+    imageAlt: "An anatomical brain model on a stand beside a black EEG electrode cap on a laboratory desk, with a blurred brain scan on a monitor behind",
+    href: "/behavioral-neuroscience/",
+    kicker: "Foundations",
+  },
+  {
     slug: "punishment-in-psychology",
     title: "Punishment in Psychology: Types, Examples and Effects",
     description: "Punishment in psychology is a consequence that makes a behavior less likely. Learn positive and negative punishment, examples, effects, and safer alternatives.",
