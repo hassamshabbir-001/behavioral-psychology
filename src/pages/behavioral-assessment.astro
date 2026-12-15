@@ -1,0 +1,332 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "what-is-behavioral-assessment", label: "What behavioral assessment means" },
+  { id: "methods", label: "Main methods and tools" },
+  { id: "functional-behavior-assessment", label: "Functional behavior assessment" },
+  { id: "steps", label: "How an assessment runs, step by step" },
+  { id: "example", label: "A worked example" },
+  { id: "limits", label: "Limits and common mistakes" },
+  { id: "who-conducts", label: "Who conducts it" },
+];
+
+const takeaways = [
+  "Behavioral assessment is the structured measurement of what a person does, in which settings, how often, and under what conditions. It replaces labels such as aggressive or unmotivated with observable, countable behavior that two observers would record the same way.",
+  "Its main methods are direct observation, ABC recording of antecedents and consequences, interviews and record review, standardized rating scales such as the BASC-3 and the Child Behavior Checklist, and, where a function must be proven, an experimental functional analysis.",
+  "A functional behavior assessment asks why a behavior keeps happening. It sorts the evidence into a testable explanation, such as escape from demands or access to attention, and that explanation is what a behavior intervention plan is built on.",
+  "No single tool settles the question. Rating scales report impressions, observation samples only some hours, and ABC records show patterns, not proof of cause. Strong assessments combine methods and say plainly where the evidence is thin.",
+  "Assessment comes before intervention. The Behavior Analyst Certification Board ethics code requires behavior analysts to select assessments before designing interventions, and United States school law ties functional behavioral assessment to certain disciplinary decisions for students with disabilities.",
+];
+
+const faqs = [
+  {
+    q: "What is behavioral assessment in simple terms?",
+    a: "Behavioral assessment is a structured way of measuring what a person actually does, where and when it happens, how often, and what tends to come before and after it. Instead of a label such as defiant, it produces counts, timings, and records that can be checked, compared over time, and used to plan support."
+  },
+  {
+    q: "What is the difference between behavioral assessment and a functional behavior assessment?",
+    a: "Behavioral assessment is the wider term. It covers observation, interviews, rating scales, and skills testing. A functional behavior assessment is one part of it, focused on why a specific behavior happens and what it gets the person or helps them avoid. Every functional behavior assessment is a behavioral assessment, but not every behavioral assessment studies function."
+  },
+  {
+    q: "What tools are used in behavioral assessment?",
+    a: "Common tools include direct observation sheets, ABC recording forms, scatterplot records, structured interviews, and standardized rating scales. Named examples are the Behavior Assessment System for Children, Third Edition (BASC-3), the Child Behavior Checklist from the Achenbach system, and the Vineland Adaptive Behavior Scales for everyday adaptive skills. Indirect questionnaires about function include the Motivation Assessment Scale and Questions About Behavioral Function."
+  },
+  {
+    q: "Who can conduct a behavioral assessment?",
+    a: "It depends on the setting and the tool. Teachers, parents, and support staff often collect observation and ABC data. School psychologists, clinical psychologists, and board certified behavior analysts interpret results and run functional assessments within their training and local rules. Published rating scales carry publisher qualification levels, so who may buy and score them is restricted."
+  },
+  {
+    q: "How long does a behavioral assessment take?",
+    a: "There is no fixed length. A focused classroom observation cycle can run over several days. A full functional behavior assessment with interviews, record review, repeated observation across settings, and a written report commonly takes weeks. The honest answer depends on how often the behavior occurs and how many settings must be sampled before a pattern can be trusted."
+  },
+  {
+    q: "Can behavioral assessment diagnose a condition?",
+    a: "On its own, no. Behavioral assessment describes and measures behavior and the conditions around it. Some rating scales support a wider diagnostic evaluation by a qualified professional, and adaptive behavior scales contribute to evaluations of intellectual disability, but a diagnosis rests on the full evaluation, not on one observation sheet or one questionnaire score."
+  },
+];
+
+const sources = [
+  { label: "Cooper, J. O., Heron, T. E., & Heward, W. L. (2020). Applied Behavior Analysis (3rd ed.). Pearson", href: "https://www.pearson.com/en-us/subject-catalog/p/applied-behavior-analysis/P200000000905?view=educator" },
+  { label: "Behavior Analyst Certification Board. (2020). Ethics Code for Behavior Analysts (effective January 1, 2022)", href: "https://www.bacb.com/wp-content/uploads/2022/01/Ethics-Code-for-Behavior-Analysts-240830-a.pdf" },
+  { label: "Reynolds, C. R., & Kamphaus, R. W. (2015). Behavior Assessment System for Children, Third Edition (BASC-3). Pearson", href: "https://www.pearsonclinical.asia/store/en/p/P100015013.html?format=ALL_PRODUCTS&platform_type=qglobal_platform_type" },
+  { label: "Individuals with Disabilities Education Act regulations, 34 CFR Part 300. U.S. Department of Education (eCFR)", href: "https://www.ecfr.gov/current/title-34/subtitle-B/chapter-III/part-300" },
+];
+
+const related = [
+  { title: "ABC Model of Behavior: Antecedent, Behavior, Consequence", href: "/abc-model-of-behavior/", description: "The ABC model of behavior breaks any action into antecedent, behavior, and consequence. Learn how to use it, with classroom, parenting, and workplace examples." },
+  { title: "Applied Behavioral Psychology: ABA, Careers & Certification", href: "/applied-behavioral-psychology/", description: "Applied behavioral psychology explained: what ABA is, the three branches, where it is used, and the RBT to BCBA career ladder with certification steps." },
+  { title: "Behavior Modification: How Consequences Change Behavior", href: "/behavior-modification/", description: "Behavior modification uses planned consequences to change behavior. Learn token economies, contingency management, what the evidence shows, and the ethics." },
+];
+---
+
+<ArticleLayout
+  title="Behavioral Assessment: Methods, Tools and Examples"
+  h1="Behavioral Assessment: Methods, Tools, and Examples"
+  description="Behavioral assessment measures what a person does, where, and why. Learn direct observation, ABC recording, functional behavior assessment, and rating scales."
+  date="2026-12-15"
+  updated="2026-12-15"
+  heroImage="/images/hero-behavioral-assessment.webp"
+  heroAlt="A clipboard with a three-column observation sheet and tally marks on a classroom desk, beside a pencil, a hand tally counter, and a stopwatch"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="Behavioral assessment is the structured measurement of what a person does, in which settings, how often, and under what conditions. I explain the main methods, from direct observation and ABC recording to rating scales and functional behavior assessment, then walk through the steps, a worked example, and the limits every reader should know."
+  figcaption="An observation sheet, a tally counter, and a stopwatch. Behavioral assessment starts with counting and timing real behavior, not with a label."
+  disclaimer="This article is educational content about assessment methods. It is not a substitute for professional advice, diagnosis, or treatment, and it does not describe care for any specific person or condition."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Behavioral Assessment" }]}
+  related={related}
+>
+  <p>
+    Behavioral assessment is how professionals turn a vague concern into evidence. A referral rarely
+    arrives as data. It arrives as a sentence: he will not stay in his seat, she shuts down during
+    group work, the hitting is getting worse. Each sentence may be sincere, and none of them can be
+    acted on safely, because nobody yet knows exactly what happens, how often, where, or what the
+    behavior produces for the person doing it. Assessment answers those questions before anyone
+    designs a plan.
+  </p>
+  <p>
+    I write about behavioral psychology on this site, and assessment is where the field earns its
+    keep. My article on <a href="/what-is-behavioral-psychology/">what behavioral psychology is</a>
+    explains the learning principles. This article explains the measuring work that comes first. The
+    short version is simple to say and harder to do well: define the behavior so two people would
+    count the same event, record it in the settings where it matters, look for the conditions around
+    it, and only then explain it.
+  </p>
+
+  <h2 id="what-is-behavioral-assessment">What Is Behavioral Assessment?</h2>
+  <p>
+    Behavioral assessment is the systematic measurement of observable behavior and the conditions
+    around it. It records what a person does, how often, for how long, in which settings, and what
+    tends to happen just before and just after, using observation, interviews, records, and
+    standardized rating scales.
+  </p>
+  <p>
+    The word observable does the heavy lifting. Aggressive is an interpretation. Hit a classmate with
+    an open hand is an observation. Unmotivated is a guess about an inner state. Started the worksheet
+    after four prompts and stopped after two minutes is a record. Cooper, Heron, and Heward, in
+    <em>Applied Behavior Analysis</em> (3rd edition, 2020), treat this precision as the foundation of
+    the whole applied field: a target behavior must be defined so that it can be measured repeatedly,
+    by different people, with agreement. If two observers watching the same ten minutes produce
+    different counts, the definition is not finished yet.
+  </p>
+  <p>
+    Assessment also measures strengths and skills alongside problems. A school evaluation may record
+    how often a student leaves the classroom and, in the same week, which tasks the student completes
+    independently, how requests for help are made, and which routines already work. That second half
+    matters, because a plan built only on deficits has nothing to build with. Skills inventories and
+    adaptive behavior scales exist for exactly this reason.
+  </p>
+
+  <h2 id="methods">Which Methods and Tools Are Used?</h2>
+  <p>
+    The main methods are direct observation, ABC recording, interviews and record review,
+    standardized rating scales, and experimental functional analysis. Each answers a different
+    question. Observation counts behavior as it happens, rating scales compare reports against norms,
+    and functional analysis tests what maintains a behavior.
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>Method</th>
+        <th>What it records</th>
+        <th>Strength</th>
+        <th>Limit</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Direct observation</td>
+        <td>Frequency, duration, latency, or intensity of a defined behavior</td>
+        <td>Real behavior, counted as it happens</td>
+        <td>Samples only the hours observed</td>
+      </tr>
+      <tr>
+        <td>ABC recording</td>
+        <td>Antecedent, behavior, and consequence for each episode</td>
+        <td>Shows patterns around the behavior</td>
+        <td>Patterns suggest, they do not prove cause</td>
+      </tr>
+      <tr>
+        <td>Interviews and records</td>
+        <td>History, routines, health, past strategies and their results</td>
+        <td>Context no observer can see in one visit</td>
+        <td>Memory and opinion shape the account</td>
+      </tr>
+      <tr>
+        <td>Rating scales</td>
+        <td>Standardized parent, teacher, or self-report scores</td>
+        <td>Comparison against age norms, broad coverage</td>
+        <td>Reports impressions, not observed counts</td>
+      </tr>
+      <tr>
+        <td>Functional analysis</td>
+        <td>Behavior under arranged test and control conditions</td>
+        <td>Can demonstrate what maintains behavior</td>
+        <td>Needs trained staff, safeguards, and time</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>
+    Direct observation is the backbone. The observer defines the behavior, then counts how often it
+    happens, times how long it lasts, or records how long the person takes to start after an
+    instruction. Scatterplot recording adds the clock: episodes are marked against times of day, so a
+    pattern such as trouble only before lunch becomes visible on one page. My guide to the
+    <a href="/abc-model-of-behavior/">ABC model of behavior</a> covers the recording side in detail,
+    including how antecedents and consequences are written down without smuggling in opinions.
+  </p>
+  <p>
+    Rating scales do a different job. The Behavior Assessment System for Children, Third Edition
+    (BASC-3), by Reynolds and Kamphaus (2015), collects parent and teacher ratings for ages 2 through
+    21 years 11 months, with self-report forms from age 6, and scores both problem behaviors and
+    adaptive strengths. The Child Behavior Checklist, part of the Achenbach System of Empirically
+    Based Assessment, gathers parent, teacher, and youth reports in a similar broad sweep. The
+    Vineland Adaptive Behavior Scales measure everyday communication, daily living, and socialization
+    skills, usually through a caregiver interview or rating form. These instruments are published,
+    normed, and sold under publisher qualification levels. A score is a comparison against a norm
+    group. It is not a count of what happened on Tuesday, and treating it as one is a common error.
+  </p>
+  <p>
+    Indirect questionnaires about function sit between interviews and scales. The Motivation
+    Assessment Scale and Questions About Behavioral Function ask people who know the person well to
+    rate how likely the behavior is under conditions such as demands, denied items, or low attention.
+    They are quick and useful for forming a first explanation. They are also the weakest evidence in
+    the room, because they measure what informants believe, and beliefs about why behavior happens
+    are often wrong in a consistent direction: toward attention, away from escape.
+  </p>
+
+  <h2 id="functional-behavior-assessment">What Is a Functional Behavior Assessment?</h2>
+  <p>
+    A functional behavior assessment, or FBA, is a process for finding out why a behavior keeps
+    happening. It combines record review, interviews, and direct observation to identify what
+    predicts the behavior and what consequence maintains it, then states that explanation as a
+    testable summary.
+  </p>
+  <p>
+    The explanation is called the function, and the field works with four common ones: access to
+    attention, access to a tangible item or activity, escape or avoidance of a demand or situation,
+    and automatic reinforcement, where the behavior itself produces the payoff, such as a sound or a
+    sensation. Two students can leave their seats for opposite reasons. One leaves to reach a friend
+    and earns attention. The other leaves when writing starts and earns escape. The behavior looks
+    identical on a tally sheet. The plans that would help are not interchangeable, which is why
+    assessment comes before intervention.
+  </p>
+  <p>
+    Where the explanation must be proven rather than inferred, trained professionals may run a
+    functional analysis. Conditions are arranged on purpose, each testing one possible reinforcer
+    against a control condition, and the behavior is compared across them. The method traces to
+    Iwata, Dorsey, Slifer, Bauman, and Richman, whose study of self-injury was first published in 1982
+    and reprinted in the <em>Journal of Applied Behavior Analysis</em> in 1994. It remains the
+    strongest design for showing a functional relation, and the most demanding: it deliberately
+    creates conditions where problem behavior may occur, so it requires trained staff, consent,
+    safeguards, and a clear reason.
+  </p>
+  <p>
+    In United States schools, the FBA also has a legal address. Under the Individuals with
+    Disabilities Education Act regulations at 34 CFR Part 300, when a disciplinary change of placement
+    is proposed for a student with a disability and the behavior is determined to be a manifestation
+    of the disability, the IEP team must conduct a functional behavioral assessment, unless one was
+    already done, and implement a behavior intervention plan, or review and revise the existing plan.
+    That is a specific legal trigger, not a general rule for every student, and I state it narrowly
+    for that reason.
+  </p>
+
+  <h2 id="steps">How Does an Assessment Run, Step by Step?</h2>
+  <p>
+    A sound assessment defines the behavior in observable terms, reviews records, interviews the
+    people involved, observes across settings and times, analyzes the patterns, and ends with a
+    written summary that states the explanation, the evidence for it, and what should happen next.
+  </p>
+  <ol>
+    <li><strong>Define the behavior.</strong> Write what counts and what does not, in terms a second observer could apply. Leaves seat means buttocks off the chair for more than three seconds, not restless.</li>
+    <li><strong>Review records and interview.</strong> Health, sleep, medication changes, routines, past plans, and what has already been tried. The Behavior Analyst Certification Board ethics code (2020) also expects medical needs to be considered when a behavior may have a medical cause.</li>
+    <li><strong>Observe and record.</strong> Count frequency or duration, keep ABC records, and sample times when the behavior does not happen. The contrast hours often carry the answer.</li>
+    <li><strong>Add standardized measures where they fit.</strong> Rating scales for broad screening and norm comparison, adaptive scales for daily living skills, skills inventories for teaching targets.</li>
+    <li><strong>Analyze the pattern.</strong> Group episodes by antecedent and by consequence. Which triggers repeat? Which outcome follows most often? Where do informants disagree?</li>
+    <li><strong>Write the summary.</strong> One testable statement: when this condition occurs, the person does this behavior, and it is maintained by this consequence. State the strength of the evidence beside it.</li>
+    <li><strong>Plan and keep measuring.</strong> The intervention is built on the summary, and the same counts continue, so the team can see whether the explanation was right.</li>
+  </ol>
+  <p>
+    That last step is the one teams skip, and it is the one that protects the person. An assessment
+    explanation is a hypothesis. If the plan built on it does not change the counts, the explanation
+    was wrong or incomplete, and the honest move is to assess again, not to push the same plan
+    harder. My article on <a href="/behavior-modification/">behavior modification</a> covers what
+    happens after assessment, when consequences are planned on purpose.
+  </p>
+
+  <h2 id="example">What Does It Look Like in Practice?</h2>
+  <p>
+    Consider a hypothetical student who shouts during lessons. Interviews suggest attention seeking.
+    ABC records across two weeks show shouting starts within a minute of multi-step written tasks,
+    rarely during discussion, and ends with the task being removed or reduced. The pattern points to
+    escape, not attention.
+  </p>
+  <p>
+    The numbers make the argument. Suppose the records hold 23 episodes. In 18 of them, the
+    antecedent is a written task with several steps. In 19, the consequence is the task going away,
+    being shortened, or an adult completing the first part. Shouting during preferred activities is
+    near zero. A rating scale might still flag attention problems in general terms, because scales
+    summarize impressions across months. The observation record is more specific, and specificity
+    wins when the two disagree.
+  </p>
+  <p>
+    The summary statement writes itself: when presented with multi-step written work, the student
+    shouts, and the behavior is maintained by escape from the task. A plan built on that statement
+    teaches a replacement, such as requesting a break or help, adjusts task presentation, and
+    reinforces starting work. A plan built on the interview guess, attention, would have done
+    something close to the opposite. I use invented numbers in this example, and I say so plainly.
+    The method, however, is the real one: count, record the conditions, and let the pattern overrule
+    the first impression. Readers who want the career side of this work can start with my guide to
+    <a href="/applied-behavioral-psychology/">applied behavioral psychology</a>, which covers the
+    RBT to BCBA ladder.
+  </p>
+
+  <h2 id="limits">What Are the Limits and Common Mistakes?</h2>
+  <p>
+    Assessment samples behavior, it does not capture all of it. Observation covers limited hours,
+    people behave differently when watched, rating scales reflect informant impressions, and ABC
+    patterns show association, not proof. A careful report states these limits instead of hiding
+    them behind a confident tone.
+  </p>
+  <p>
+    The most common mistake is assessing a label. If the referral says defiance and the team never
+    defines which actions count, every observer records a different behavior and the data cannot be
+    compared. The second mistake is one-setting assessment: behavior at school and behavior at home
+    can serve different functions, and a plan exported from one setting to the other fails for
+    reasons nobody wrote down. The third is stopping at the questionnaire. Indirect tools are a
+    starting point. Cooper, Heron, and Heward (2020) place direct measurement at the center of
+    applied work for a reason: what people report and what people do are related, and they are not
+    the same data.
+  </p>
+  <p>
+    There is an ethical limit as well. Assessment is intrusive. It involves watching a person,
+    asking families personal questions, and writing records that follow the person across settings.
+    The Behavior Analyst Certification Board <em>Ethics Code for Behavior Analysts</em> (2020,
+    effective January 1, 2022) requires assessments to be selected before interventions are designed,
+    to be based on scientific evidence, to fit the needs and context of the client, and to be
+    summarized in writing. Consent, privacy, and the least intrusive method that can answer the
+    question are part of competent assessment, not paperwork around it.
+  </p>
+
+  <h2 id="who-conducts">Who Conducts It?</h2>
+  <p>
+    Data collection is shared, interpretation is not. Teachers, parents, and support staff often keep
+    observation and ABC records. School psychologists, clinical psychologists, and board certified
+    behavior analysts design assessments, interpret results, and run functional analyses within their
+    training, credentials, and local rules.
+  </p>
+  <p>
+    The split matters for readers in two directions. If you are a parent or teacher, your records are
+    genuinely valuable evidence, and a professional who dismisses them is making a mistake. If you
+    are a student choosing a career, know that the interpretive end of this work sits behind graduate
+    training and, in behavior analysis, certification. My guides to
+    <a href="/degrees/">behavioral psychology degrees</a> and
+    <a href="/careers/">behavioral psychology careers</a> map those routes. Assessment skill is the
+    thread through all of them: define it, count it, find the conditions, test the explanation, and
+    keep counting after the plan starts. That discipline is the difference between helping and
+    guessing.
+  </p>
+</ArticleLayout>

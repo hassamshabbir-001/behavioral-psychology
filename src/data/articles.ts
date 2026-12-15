@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "behavioral-assessment",
+    title: "Behavioral Assessment: Methods, Tools and Examples",
+    description: "Behavioral assessment measures what a person does, where, and why. Learn direct observation, ABC recording, functional behavior assessment, and rating scales.",
+    date: "2026-12-15",
+    image: "/images/hero-behavioral-assessment.webp",
+    imageAlt: "A clipboard with a three-column observation sheet and tally marks on a classroom desk, beside a pencil, a hand tally counter, and a stopwatch",
+    href: "/behavioral-assessment/",
+    kicker: "Foundations",
+  },
+  {
     slug: "behavioral-neuroscience",
     title: "Behavioral Neuroscience: Definition, Methods and Careers",
     description: "Behavioral neuroscience studies how the brain and nervous system shape behavior. Learn its methods, history, related fields, degrees, and careers.",
