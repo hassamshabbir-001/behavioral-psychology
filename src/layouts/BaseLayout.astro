@@ -39,6 +39,36 @@ const nav: NavItem[] = [
   { label: 'About', href: '/about/' },
 ];
 const current = Astro.url.pathname;
+const webPageLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": site + "/#website",
+      "url": site + "/",
+      "name": "Behavioral Psychology",
+      "publisher": { "@id": site + "/#organization" },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Organization",
+      "@id": site + "/#organization",
+      "name": "Behavioral Psychology",
+      "url": site + "/",
+      "logo": site + "/images/logo.webp"
+    },
+    {
+      "@type": "WebPage",
+      "@id": canonical + "#webpage",
+      "url": canonical,
+      "name": title,
+      "description": description,
+      "isPartOf": { "@id": site + "/#website" },
+      "about": { "@id": site + "/#organization" },
+      "inLanguage": "en-US"
+    }
+  ]
+};
 ---
 <!doctype html>
 <html lang="en-US">
@@ -67,6 +97,7 @@ const current = Astro.url.pathname;
   <meta name="twitter:image" content={ogAbsolute} />
   {articleDate && (<><meta property="article:published_time" content={articleDate} /><meta property="article:author" content="Hassam Shabbir" /></>)}
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>}
+  <script type="application/ld+json" set:html={JSON.stringify(webPageLd)}></script>
   <style is:global>
     :root {
       --purple: #8B7CF6;
