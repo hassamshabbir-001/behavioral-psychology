@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "how-to-become-a-behavioral-psychologist",
+    title: "How to Become a Behavioral Psychologist: Steps & Timeline",
+    description: "Learn how to become a behavioral psychologist: degree steps, BCBA vs licensed psychologist routes, supervised hours, exams, timeline, and pay with sources.",
+    date: "2026-12-16",
+    image: "/images/hero-how-to-become-a-behavioral-psychologist.webp",
+    imageAlt: "A diploma scroll tied with a purple ribbon beside stacked textbooks, an open blank notebook, reading glasses, and a laptop with a plain purple screen on a study desk",
+    href: "/how-to-become-a-behavioral-psychologist/",
+    kicker: "Careers",
+  },
+  {
     slug: "behavioral-assessment",
     title: "Behavioral Assessment: Methods, Tools and Examples",
     description: "Behavioral assessment measures what a person does, where, and why. Learn direct observation, ABC recording, functional behavior assessment, and rating scales.",
