@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "habit-formation",
+    title: "Habit Formation in Behavioral Psychology: How It Works",
+    description: "Habit formation in behavioral psychology explained: cue, routine, reward, automaticity research, how long habits take, and how to build or break one.",
+    date: "2026-12-19",
+    image: "/images/hero-habit-formation.webp",
+    imageAlt: "Hands marking a paper habit tracker with a pen beside running shoes and a water bottle on a wooden desk",
+    href: "/habit-formation/",
+    kicker: "Foundations",
+  },
+  {
     slug: "how-to-become-a-behavioral-psychologist",
     title: "How to Become a Behavioral Psychologist: Steps & Timeline",
     description: "Learn how to become a behavioral psychologist: degree steps, BCBA vs licensed psychologist routes, supervised hours, exams, timeline, and pay with sources.",
