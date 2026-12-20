@@ -19,6 +19,7 @@
 
 ## Guides and hubs
 
+- [Behavioral Psychology home](https://behavioralpsychology.pro/): evidence-reviewed guides on core ideas, degree programs, careers, and everyday applications.
 - [What Is Behavioral Psychology?](https://behavioralpsychology.pro/what-is-behavioral-psychology/): definition, core principles, history, and applications.
 - [Behavioral Psychology Degrees](https://behavioralpsychology.pro/degrees/): bachelor's, master's, doctoral, and online routes compared.
 - [Behavioral Psychology Careers](https://behavioralpsychology.pro/careers/): roles, requirements, and salary ranges.
@@ -38,6 +39,9 @@
 - [Reinforcement in Psychology: How Rewards Shape Behavior](https://behavioralpsychology.pro/reinforcement/) (2026-12-05): positive and negative reinforcement, schedules, shaping, and extinction.
 - [Classical Conditioning: How Associations Shape Behavior](https://behavioralpsychology.pro/classical-conditioning/) (2026-12-04): Pavlov, conditioned responses, and everyday examples.
 - [Operant Conditioning: How Reinforcement and Punishment Shape Behavior](https://behavioralpsychology.pro/operant-conditioning/) (2026-12-03): the four quadrants, schedules, shaping, and extinction.
+- [Cognitive Behavioral Psychology: Thoughts Shape Behavior](https://behavioralpsychology.pro/cognitive-behavioral-psychology/) (2026-11-27): thoughts, feelings, and behavior loop, history, cognitive distortions, and core techniques.
+- [Applied Behavioral Psychology: ABA, Careers & Certification](https://behavioralpsychology.pro/applied-behavioral-psychology/) (2026-11-14): what ABA is, the three branches, where it is used, and the RBT to BCBA career ladder with certification steps.
+- [Best Behavioral Psychology Graduate Programs: How to Choose](https://behavioralpsychology.pro/degrees/best-behavioral-psychology-graduate-programs/) (2026-11-12): programs checked against accreditation and 2026 BCBA rules, master's and doctoral picks, costs, and how to choose.
 - [MS in Behavioral Psychology: Degrees, Careers, Salary](https://behavioralpsychology.pro/degrees/ms-behavioral-psychology/) (2026-11-02): admission, curriculum, and outlook for the MS path.
 - [Online Behavioral Psychology Degree Programs](https://behavioralpsychology.pro/degrees/online-behavioral-psychology-degree/) (2026-11-01): accreditation, formats, and costs.
 - [Master's in Behavioral Psychology: Programs Guide](https://behavioralpsychology.pro/degrees/masters-in-behavioral-psychology/) (2026-10-31): program types, admission, and careers.

@@ -14,12 +14,13 @@ interface Props {
   crumbs?: { label: string; href?: string }[];
   faqs?: { q: string; a: string }[];
   explore?: { title: string; href: string; description: string }[];
+  sources?: { label: string; href: string }[];
 }
 
 const {
   title, description, date = "2026-11-03", published = "2026-11-03",
   heroImage, heroAlt, heroWidth = 1168, heroHeight = 784,
-  deck = "", crumbs = [], faqs = [], explore = [],
+  deck = "", crumbs = [], faqs = [], explore = [], sources = [],
 } = Astro.props;
 
 const site = 'https://behavioralpsychology.pro';
@@ -69,6 +70,10 @@ const jsonLd = {
   <style>
     .hub-body { background: #fff; padding: 12px 0 88px; }
     .hub-faq { max-width: 860px; margin: 64px auto 0; }
+    .sources-box { background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 26px 30px; margin-top: 52px; max-width: 860px; }
+    .sources-box h2 { font-size: 20px; margin: 0 0 12px; color: var(--navy); font-weight: 800; }
+    .sources-box ul { margin: 0; padding-left: 20px; }
+    .sources-box li { margin-bottom: 8px; font-size: 15px; }
     .hub-faq h2 { font-size: 30px; color: var(--navy); font-weight: 800; letter-spacing: -0.4px; margin: 0 0 22px; }
     .explore-band { background: var(--bg); border-top: 1px solid var(--line); padding: 72px 0; }
     .explore-band h2 { font-size: 30px; color: var(--navy); font-weight: 800; letter-spacing: -0.4px; margin: 0 0 12px; text-align: center; }
@@ -102,6 +107,14 @@ const jsonLd = {
       <div class="prose">
         <slot />
       </div>
+      {sources.length > 0 && (
+        <aside class="sources-box" aria-label="Sources">
+          <h2>Sources</h2>
+          <ul>
+            {sources.map((s) => (<li><a href={s.href} target="_blank" rel="noopener">{s.label}</a></li>))}
+          </ul>
+        </aside>
+      )}
       {faqs.length > 0 && (
         <section class="hub-faq" aria-label="Frequently asked questions">
           <h2>Frequently asked questions</h2>

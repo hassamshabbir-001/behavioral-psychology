@@ -1,1 +1,17 @@
-{"$schema":"https://openapi.vercel.sh/vercel.json","redirects":[{"destination":"https://behavioralpsychology.pro/:path*","has":[{"type":"host","value":"www.behavioralpsychology.pro"}],"permanent":true,"source":"/:path*"}]}
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.behavioralpsychology.pro"
+        }
+      ],
+      "destination": "https://behavioralpsychology.pro/:path*",
+      "statusCode": 301
+    }
+  ]
+}
