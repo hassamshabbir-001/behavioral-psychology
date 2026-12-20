@@ -18,9 +18,23 @@ const jsonLd = {
       "name": title,
       "description": description,
       "datePublished": "2026-11-03",
+      "dateModified": "2026-12-20",
+      "mainEntity": { "@id": pageUrl + "#itemlist" },
       "author": { "@type": "Person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/" },
       "publisher": { "@type": "Organization", "name": "Behavioral Psychology", "url": site + "/" },
       "isPartOf": { "@id": site + "/#website" }
+    },
+    {
+      "@type": "ItemList",
+      "@id": pageUrl + "#itemlist",
+      "name": "Behavioral psychology articles",
+      "numberOfItems": articles.length,
+      "itemListElement": articles.map((a, i) => ({
+        "@type": "ListItem",
+        "position": i + 1,
+        "name": a.title,
+        "url": site + a.href
+      }))
     },
     {
       "@type": "BreadcrumbList",
@@ -32,7 +46,7 @@ const jsonLd = {
   ]
 };
 ---
-<BaseLayout title={title} description={description} ogImage={ogImage} jsonLd={jsonLd}>
+<BaseLayout title={title} description={description} ogImage={ogImage} ogImageAlt="A calm conversation in a bright modern psychology office" jsonLd={jsonLd}>
   <style>
     .card-body h2 { margin: 0; font-size: 19px; color: var(--navy); font-weight: 800; line-height: 1.35; }
   </style>

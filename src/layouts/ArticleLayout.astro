@@ -62,7 +62,7 @@ const jsonLd = {
       "image": new URL(heroImage, site).href,
       "datePublished": date,
       "dateModified": updated ?? date,
-      "author": { "@type": "Person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/" },
+      "author": { "@type": "Person", "@id": site + "/author/hassam-shabbir/#person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/", "jobTitle": "Psychologist, Writer and Author", "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Sargodha" }, "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "B.S. in Psychology" } },
       "publisher": { "@type": "Organization", "name": "Behavioral Psychology", "url": site + "/" },
       "mainEntityOfPage": { "@id": pageUrl + "#webpage" }
     },
@@ -81,7 +81,7 @@ const jsonLd = {
   ]
 };
 ---
-<BaseLayout title={title} description={description} ogImage={heroImage} ogType="article" articleDate={date} jsonLd={jsonLd}>
+<BaseLayout title={title} description={description} ogImage={heroImage} ogImageAlt={heroAlt} ogType="article" articleDate={date} jsonLd={jsonLd}>
   <style>
     .article { padding: 56px 0 84px; background: #fff; }
     .article .crumbs { max-width: 860px; margin: 0 auto 20px; }
@@ -262,7 +262,7 @@ const jsonLd = {
             <div>
               <p>ABOUT THE AUTHOR</p>
               <h2>Hassam Shabbir</h2>
-              <p>Hassam Shabbir is a psychologist, writer and author. His background and editorial standards are on his author profile.</p>
+              <p>Hassam Shabbir holds a B.S. in Psychology from the University of Sargodha and writes and evidence-reviews this publication. He is not a licensed clinician, and this site is educational only.</p>
               <a href="/author/hassam-shabbir/">Review author background <span aria-hidden="true">→</span></a>
             </div>
           </aside>

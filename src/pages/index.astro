@@ -22,7 +22,7 @@ const faqs = [
   { q: 'What is this website about?', a: 'Behavioral Psychology is an independent educational publication that explains the science of behavior in plain language. It covers core ideas, the history of the field, degree programs, careers, and everyday applications.' },
   { q: 'Who writes the articles?', a: 'Every article is written and evidence-reviewed by Hassam Shabbir, a psychologist, writer, and author. You can read his full background on the author profile page.' },
   { q: 'Is this site a substitute for therapy?', a: 'No. All content here is educational only and is never a substitute for professional medical or psychological advice, diagnosis, or treatment. See the disclaimer page for details and US helpline resources.' },
-  { q: 'What degree do I need to work in behavioral psychology?', a: 'It depends on the role. Many applied roles are open to bachelor\u2019s and master\u2019s graduates, while research and university teaching usually require a doctorate. The degrees hub compares every level side by side.' },
+  { q: 'What degree do I need to work in behavioral psychology?', a: 'It depends on the role. Many applied roles are open to bachelor\u2019s and master\u2019s graduates, while research and university teaching usually require a doctorate. Our behavioral psychology degrees guide compares every level side by side.' },
   { q: 'Can I study behavioral psychology online?', a: 'Yes. Accredited online programs exist at the bachelor\u2019s, master\u2019s, and doctoral levels. The online degree guide explains accreditation, formats, and what to check before enrolling.' },
   { q: 'What is the difference between a behavioral scientist and a psychologist?', a: 'A psychologist is trained in one discipline, psychology, and licensed roles such as clinical practice sit inside it. A behavioral scientist works across disciplines, combining psychology with economics, sociology, and data methods to study how people decide and act. Our comparison guide breaks down degrees, careers, and pay for both paths.' },
   { q: 'How is this content researched?', a: 'Articles are built from textbooks, peer-reviewed literature, and official sources such as the APA and the US Bureau of Labor Statistics, then reviewed for accuracy. The editorial standards page documents the full process, including the corrections policy.' },
@@ -31,22 +31,6 @@ const faqs = [
 const schema = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://behavioralpsychology.pro/#website",
-      "url": "https://behavioralpsychology.pro/",
-      "name": "Behavioral Psychology",
-      "description": "Evidence-reviewed guides on behavioral psychology: core ideas, degree programs, careers, and everyday applications.",
-      "publisher": { "@id": "https://behavioralpsychology.pro/#organization" }
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://behavioralpsychology.pro/#organization",
-      "name": "Behavioral Psychology",
-      "url": "https://behavioralpsychology.pro/",
-      "logo": "https://behavioralpsychology.pro/images/logo.webp",
-      "contactPoint": { "@type": "ContactPoint", "email": "info@behavioralpsychology.pro", "contactType": "customer service" }
-    },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [{ "@type": "ListItem", "position": 1, "name": "Home", "item": "https://behavioralpsychology.pro/" }]
@@ -65,6 +49,8 @@ const schema = {
 <BaseLayout
   title="Behavioral Psychology: Behavior, Degrees & Career Guides"
   description="Evidence-reviewed guides on behavioral psychology: core ideas, degree programs, careers, and everyday applications, explained in plain language."
+  ogImage="/images/hero-behavioral-psychology.webp"
+  ogImageAlt="A calm conversation in a bright modern psychology office"
   jsonLd={schema}
 >
   <style>
@@ -190,6 +176,7 @@ const schema = {
           <li><span class="check"><Fragment set:html={checkSvg} /></span><span><strong>Sourced facts.</strong> Figures come from named sources. Nothing is invented.</span></li>
           <li><span class="check"><Fragment set:html={checkSvg} /></span><span><strong>Educational only.</strong> This site never offers diagnosis or treatment advice.</span></li>
           <li><span class="check"><Fragment set:html={checkSvg} /></span><span><strong>Corrections welcome.</strong> Errors are fixed openly under a public corrections policy.</span></li>
+          <li><span class="check"><Fragment set:html={checkSvg} /></span><span><strong>Named author, clear limits.</strong> <a href="/author/hassam-shabbir/">Hassam Shabbir</a> holds a B.S. in Psychology from the University of Sargodha. He is not a licensed clinician. Corrections and questions: <a href="mailto:info@behavioralpsychology.pro">info@behavioralpsychology.pro</a>.</span></li>
         </ul>
         <a class="btn btn-outline" href="/editorial-standards/">Read our editorial standards <Fragment set:html={arrow} /></a>
       </div>
@@ -252,7 +239,7 @@ const schema = {
   <section class="section">
     <div class="wrap">
       <div class="cta-band">
-        <img class="cta-bg" src="/images/cta-background.webp" alt="" width="1168" height="784" loading="lazy" decoding="async" aria-hidden="true" />
+        <img class="cta-bg" src="/images/cta-background.webp" alt="Calm study space with psychology books and a notebook" width="1168" height="784" loading="lazy" decoding="async" />
         <div class="cta-inner">
           <span class="kicker">Begin here</span>
           <h2>Start learning behavioral psychology today</h2>

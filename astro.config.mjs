@@ -5,16 +5,16 @@ import sitemap from '@astrojs/sitemap';
 // lastmod per page, from each page's updated date. Pages not listed
 // (trust and legal pages) get no lastmod rather than a guessed date.
 const lastmod = {
-  "/": "2026-12-19",
+  "/": "2026-12-20",
   "/abc-model-of-behavior/": "2026-12-20",
   "/applied-behavioral-psychology/": "2026-12-20",
   "/behavior-modification/": "2026-12-20",
-  "/behavioral-assessment/": "2026-12-15",
+  "/behavioral-assessment/": "2026-12-20",
   "/behavioral-neuroscience/": "2026-12-20",
   "/behavioral-perspective-psychology/": "2026-12-20",
   "/behavioral-psychology-examples/": "2026-12-20",
   "/behavioral-science-vs-psychology/": "2026-12-20",
-  "/blog/": "2026-12-19",
+  "/blog/": "2026-12-20",
   "/careers/": "2026-12-20",
   "/classical-conditioning/": "2026-12-20",
   "/cognitive-behavioral-psychology/": "2026-12-20",
@@ -32,7 +32,14 @@ const lastmod = {
   "/reinforcement/": "2026-12-20",
   "/shaping-in-psychology/": "2026-12-11",
   "/social-learning-theory/": "2026-12-20",
-  "/what-is-behavioral-psychology/": "2026-12-20"
+  "/what-is-behavioral-psychology/": "2026-12-20",
+  "/about/": "2026-12-20",
+  "/author/hassam-shabbir/": "2026-12-20",
+  "/contact/": "2026-12-20",
+  "/cookies/": "2026-12-20",
+  "/editorial-standards/": "2026-12-20",
+  "/privacy-policy/": "2026-12-20",
+  "/terms/": "2026-12-20",
 };
 
 // https://astro.build/config

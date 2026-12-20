@@ -46,6 +46,13 @@ const faqs = [
   },
 ];
 
+const sources = [
+  { label: "OpenStax, Psychology, 6.2 Classical Conditioning (accessed 20 Dec 2026)", href: "https://openstax.org/books/psychology/pages/6-2-classical-conditioning" },
+  { label: "OpenStax, Psychology, 6.3 Operant Conditioning (accessed 20 Dec 2026)", href: "https://openstax.org/books/psychology/pages/6-3-operant-conditioning" },
+  { label: "OpenStax, Psychology, 6.4 Observational Learning and Modeling (accessed 20 Dec 2026)", href: "https://openstax.org/books/psychology/pages/6-4-observational-learning-modeling" },
+  { label: "American Psychological Association, APA Dictionary of Psychology (accessed 20 Dec 2026)", href: "https://dictionary.apa.org/" },
+];
+
 const related = [
   { title: "The Behavioral Perspective", href: "/behavioral-perspective-psychology/", description: "The theory behind these examples, explained clearly." },
   { title: "What Is Behavioral Psychology?", href: "/what-is-behavioral-psychology/", description: "The definitional hub with history and key figures." },
@@ -66,6 +73,7 @@ const related = [
   takeaways={takeaways}
   disclaimer="This article is for educational purposes and is not medical or psychological advice."
   faqs={faqs}
+  sources={sources}
   crumbs={[{ label: "Articles", href: "/blog/" }, { label: "Everyday Examples" }]}
   related={related}
 >
@@ -92,7 +100,7 @@ const related = [
     behavioral research predicts they shape behavior weakly compared with immediate feedback.
   </p>
   <p>
-    Skinner's four reinforcement schedules show up here by name. Fixed-ratio rewards come after a set
+    Skinner's four <a href="/reinforcement/#schedules-chart">schedules of reinforcement</a> show up here by name, and the chart on that page maps each one to its response pattern. Fixed-ratio rewards come after a set
     number of responses, like a bonus for every tenth sale. Variable-ratio rewards arrive
     unpredictably, like surprise spot bonuses. Fixed-interval rewards come on a clock, like monthly
     targets, while variable-interval rewards arrive at random times. The finding I see surprise

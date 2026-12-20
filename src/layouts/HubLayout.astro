@@ -47,7 +47,7 @@ const jsonLd = {
       "description": description,
       "datePublished": published,
       "dateModified": date,
-      "author": { "@type": "Person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/" },
+      "author": { "@type": "Person", "@id": site + "/author/hassam-shabbir/#person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/", "jobTitle": "Psychologist, Writer and Author", "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Sargodha" }, "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "B.S. in Psychology" } },
       "publisher": { "@type": "Organization", "name": "Behavioral Psychology", "url": site + "/" },
       "isPartOf": { "@id": site + "/#website" }
     },
@@ -66,7 +66,7 @@ const jsonLd = {
   ]
 };
 ---
-<BaseLayout title={title} description={description} ogImage={heroImage} jsonLd={jsonLd}>
+<BaseLayout title={title} description={description} ogImage={heroImage} ogImageAlt={heroAlt} jsonLd={jsonLd}>
   <style>
     .hub-body { background: #fff; padding: 12px 0 88px; }
     .hub-faq { max-width: 860px; margin: 64px auto 0; }

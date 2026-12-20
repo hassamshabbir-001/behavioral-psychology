@@ -21,8 +21,8 @@
 
 - [Behavioral Psychology home](https://behavioralpsychology.pro/): evidence-reviewed guides on core ideas, degree programs, careers, and everyday applications.
 - [What Is Behavioral Psychology?](https://behavioralpsychology.pro/what-is-behavioral-psychology/): definition, core principles, history, and applications.
-- [Behavioral Psychology Degrees](https://behavioralpsychology.pro/degrees/): bachelor's, master's, doctoral, and online routes compared.
-- [Behavioral Psychology Careers](https://behavioralpsychology.pro/careers/): roles, requirements, and salary ranges.
+- [Behavioral Psychology Degrees](https://behavioralpsychology.pro/degrees/): bachelor's, master's, doctoral, and online routes compared, with a degree-fit table, program comparison checks, and dated cost and salary sources.
+- [Behavioral Psychology Careers](https://behavioralpsychology.pro/careers/): roles, requirements, and salary ranges, with a career-fit table by degree level and dated BLS pay and outlook figures.
 
 ## Articles
 
@@ -33,16 +33,16 @@
 - [Punishment in Psychology: Types, Examples and Effects](https://behavioralpsychology.pro/punishment-in-psychology/) (2026-12-13): positive and negative punishment, punishment vs negative reinforcement and extinction, limits, and replacement behavior.
 - [Extinction in Psychology: How Learned Behavior Fades](https://behavioralpsychology.pro/extinction-in-psychology/) (2026-12-12): how learned behavior fades when reinforcement stops, the extinction burst, spontaneous recovery, and extinction vs punishment.
 - [Shaping in Psychology: Successive Approximations Explained](https://behavioralpsychology.pro/shaping-in-psychology/) (2026-12-11): how successive approximations build new behavior, Skinner's pigeons, and shaping vs chaining, prompting, and fading.
-- [ABC Model of Behavior: Antecedent, Behavior, Consequence](https://behavioralpsychology.pro/abc-model-of-behavior/) (2026-12-10): how to record ABC data, the four functions of behavior, and how to change a behavior.
+- [ABC Model of Behavior: Antecedent, Behavior, Consequence](https://behavioralpsychology.pro/abc-model-of-behavior/) (2026-12-10): how to record ABC data, a completed ABC data table with a worked example at https://behavioralpsychology.pro/abc-model-of-behavior/#abc-data-table, the four functions of behavior, and how to change a behavior.
 - [Behavior Modification: How Consequences Change Behavior](https://behavioralpsychology.pro/behavior-modification/) (2026-12-07): token economies, contingency management evidence, and ethics.
 - [Social Learning Theory: How We Learn by Watching Others](https://behavioralpsychology.pro/social-learning-theory/) (2026-12-06): Bandura's studies and the four processes of observational learning.
-- [Reinforcement in Psychology: How Rewards Shape Behavior](https://behavioralpsychology.pro/reinforcement/) (2026-12-05): positive and negative reinforcement, schedules, shaping, and extinction.
+- [Reinforcement in Psychology: How Rewards Shape Behavior](https://behavioralpsychology.pro/reinforcement/) (2026-12-05): positive and negative reinforcement, a schedules of reinforcement chart at https://behavioralpsychology.pro/reinforcement/#schedules-chart, shaping, and extinction.
 - [Classical Conditioning: How Associations Shape Behavior](https://behavioralpsychology.pro/classical-conditioning/) (2026-12-04): Pavlov, conditioned responses, and everyday examples.
 - [Operant Conditioning: How Reinforcement and Punishment Shape Behavior](https://behavioralpsychology.pro/operant-conditioning/) (2026-12-03): the four quadrants, schedules, shaping, and extinction.
 - [Cognitive Behavioral Psychology: Thoughts Shape Behavior](https://behavioralpsychology.pro/cognitive-behavioral-psychology/) (2026-11-27): thoughts, feelings, and behavior loop, history, cognitive distortions, and core techniques.
 - [Applied Behavioral Psychology: ABA, Careers & Certification](https://behavioralpsychology.pro/applied-behavioral-psychology/) (2026-11-14): what ABA is, the three branches, where it is used, and the RBT to BCBA career ladder with certification steps.
 - [Best Behavioral Psychology Graduate Programs: How to Choose](https://behavioralpsychology.pro/degrees/best-behavioral-psychology-graduate-programs/) (2026-11-12): programs checked against accreditation and 2026 BCBA rules, master's and doctoral picks, costs, and how to choose.
-- [MS in Behavioral Psychology: Degrees, Careers, Salary](https://behavioralpsychology.pro/degrees/ms-behavioral-psychology/) (2026-11-02): admission, curriculum, and outlook for the MS path.
+- [MS in Behavioral Psychology: Degrees, Careers, Salary](https://behavioralpsychology.pro/degrees/ms-behavioral-psychology/) (2026-11-02): admission, curriculum, program criteria and accreditation checks, dated cost and salary sources, and outlook for the MS path.
 - [Online Behavioral Psychology Degree Programs](https://behavioralpsychology.pro/degrees/online-behavioral-psychology-degree/) (2026-11-01): accreditation, formats, and costs.
 - [Master's in Behavioral Psychology: Programs Guide](https://behavioralpsychology.pro/degrees/masters-in-behavioral-psychology/) (2026-10-31): program types, admission, and careers.
 - [PhD in Behavioral Psychology: Programs and Careers](https://behavioralpsychology.pro/degrees/phd-in-behavioral-psychology/) (2026-10-30): structure, funding, and research areas.
