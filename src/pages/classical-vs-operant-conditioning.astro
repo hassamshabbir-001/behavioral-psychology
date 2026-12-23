@@ -1,0 +1,325 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "core-difference", label: "The core difference" },
+  { id: "classical", label: "How classical conditioning works" },
+  { id: "operant", label: "How operant conditioning works" },
+  { id: "behavior-types", label: "Respondent vs operant behavior" },
+  { id: "together", label: "How they work together" },
+  { id: "tell-apart", label: "How to tell them apart" },
+  { id: "limits", label: "Limits of both accounts" },
+];
+
+const takeaways = [
+  "Classical conditioning links two stimuli: a signal comes to predict something that matters, and the body responds to the signal. Operant conditioning links a behavior to its consequence: what follows the behavior decides whether it happens more or less often.",
+  "Timing gives the fastest test. In classical conditioning the key event comes before the response, as a bell predicted food in Pavlov's dogs. In operant conditioning the key event comes after the behavior, as food followed lever pressing in Skinner's boxes.",
+  "The voluntary versus involuntary split is a rough guide, not a clean rule. Classical responses are usually reflexive or emotional, and operant behavior is usually emitted rather than triggered, but each system can influence behavior that looks like the other.",
+  "Real behavior usually runs both systems at once. A phone notification tone can trigger a conditioned urge to check, which is classical, while the messages that sometimes reward checking keep the checking habit alive, which is operant.",
+  "Both forms of learning fade through extinction, and both can return after a break. Bouton (2004) showed extinguished responses are suppressed by new learning about context rather than erased, which is why old reactions reappear in old settings.",
+  "Neither account explains all learning on its own. Tolman's rats formed cognitive maps without obvious reward, and Bandura's children learned by watching, so conditioning sits inside a wider picture of how people and animals learn.",
+];
+
+const faqs = [
+  {
+    q: "Which came first, classical or operant conditioning?",
+    a: "The experiments overlapped. Edward Thorndike published his puzzle box work with cats in 1898, and Ivan Pavlov presented his conditioned reflex findings in the early 1900s, with his lectures published in English in 1927. B. F. Skinner named and systematized operant conditioning decades later, in The Behavior of Organisms (1938). So the operant idea has early roots, while the classical label and method were formalized first."
+  },
+  {
+    q: "Is negative reinforcement the same as punishment?",
+    a: "No, and this is the most common exam error in the topic. Negative reinforcement removes something unpleasant after a behavior, which makes the behavior more likely, like buckling a seatbelt to stop the warning buzzer. Punishment makes a behavior less likely, either by adding something unpleasant or by removing something valued. Reinforcement always increases behavior. Punishment always decreases it. The words positive and negative only mean added or removed."
+  },
+  {
+    q: "Can the same behavior involve both types of conditioning?",
+    a: "Yes, and most everyday behavior does. Take checking a phone. The notification sound has been paired with interesting messages often enough that the sound alone creates an urge to look, which is classical conditioning. The checking itself is maintained by what follows it, since messages, likes, and news arrive on an unpredictable schedule, which is operant conditioning. One system supplies the trigger and the feeling. The other supplies the payoff that keeps the action going."
+  },
+  {
+    q: "Why does the voluntary versus involuntary test fail in exams?",
+    a: "Because many conditioned responses involve muscles you can also move on purpose, and many operant behaviors feel automatic after practice. A student who feels sick before an exam is showing a classical response, yet nausea involves no simple voluntary act. A practiced driver changing gear looks reflexive but was shaped by consequences. Examiners reward the timing test instead: ask whether the learning event came before the response as a predictor, or after the behavior as a consequence."
+  },
+  {
+    q: "Which type of conditioning lasts longer?",
+    a: "Neither wins in general. Both weaken when the pairing or the payoff stops, a process called extinction in each case, and both can return after time away, which Pavlov called spontaneous recovery. What decides durability is the schedule and the context. Operant behavior rewarded only sometimes is famously hard to extinguish, and classical responses learned in one setting often return in that setting even after they fade elsewhere, as Bouton (2004) documented."
+  },
+  {
+    q: "Can conditioning explain all human learning?",
+    a: "No. Conditioning explains a large share of habits, emotional reactions, and skills, but not everything. Tolman's rats learned the layout of a maze without reward and used that knowledge when reward appeared, which points to mental maps. Bandura showed children copying aggression they had only watched, with no direct reinforcement. Language, insight, and planning also need more than stimulus pairings and consequences. Treat conditioning as two well-tested mechanisms inside learning, not as the whole story."
+  },
+];
+
+const sources = [
+  { label: "Pavlov, I. P. (1927). Lectures on conditioned reflexes: Twenty-five years of objective study of the higher nervous activity of animals", href: "https://doi.org/10.1037/11081-000" },
+  { label: "Watson, J. B., and Rayner, R. (1920). Conditioned emotional reactions. Journal of Experimental Psychology", href: "https://doi.org/10.1037/h0069608" },
+  { label: "Skinner, B. F. (1948). 'Superstition' in the pigeon. Journal of Experimental Psychology", href: "https://doi.org/10.1037/h0055873" },
+  { label: "Garcia, J., Kimeldorf, D. J., and Koelling, R. A. (1955). Conditioned aversion to saccharin resulting from exposure to gamma radiation. Science", href: "https://doi.org/10.1126/science.122.3160.157" },
+  { label: "Seligman, M. E. P. (1971). Phobias and preparedness. Behavior Therapy", href: "https://doi.org/10.1016/S0005-7894(71)80064-3" },
+  { label: "Bouton, M. E. (2004). Context and behavioral processes in extinction. Learning and Memory", href: "https://doi.org/10.1101/lm.78804" },
+  { label: "American Psychological Association. APA Dictionary of Psychology: classical conditioning", href: "https://dictionary.apa.org/classical-conditioning" },
+  { label: "American Psychological Association. APA Dictionary of Psychology: operant conditioning", href: "https://dictionary.apa.org/operant-conditioning" },
+];
+
+const related = [
+  { title: "Classical Conditioning: How Associations Shape Behavior", href: "/classical-conditioning/", description: "Classical conditioning explains how associations shape behavior. Learn Pavlov's dogs, UCS, UCR, CS and CR, acquisition, extinction, generalization, and Little Albert." },
+  { title: "Operant Conditioning: How Reinforcement and Punishment Shape Behavior", href: "/operant-conditioning/", description: "Operant conditioning explains how consequences shape behavior. Learn the four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples." },
+  { title: "Reinforcement in Psychology: How Rewards Shape Behavior", href: "/reinforcement/", description: "Reinforcement in psychology is how rewards shape behavior. Learn positive and negative reinforcement, primary and secondary reinforcers, schedules, shaping, and extinction." },
+];
+---
+
+<ArticleLayout
+  title="Classical vs Operant Conditioning: Key Differences"
+  description="Classical vs operant conditioning explained: Pavlov vs Skinner, stimulus vs consequence, key differences in a table, real examples, and exam traps to avoid."
+  date="2026-12-23"
+  heroImage="/images/hero-classical-vs-operant-conditioning.webp"
+  heroAlt="A beagle sitting beside a brass hand bell on a wooden table, facing a wooden lever box with a dish of dog treats beside it"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="Classical conditioning teaches what predicts what. Operant conditioning teaches what pays off. I compare the two side by side, with Pavlov and Skinner, a differences table, worked examples, and the test I use to tell them apart in any scenario."
+  figcaption="A bell beside a dog stands for classical conditioning, where a signal predicts food. The lever box and treats stand for operant conditioning, where a consequence follows behavior."
+  disclaimer="This article is educational content about how learning works. It is not a substitute for professional advice, diagnosis, or treatment."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Classical vs Operant Conditioning" }]}
+  related={related}
+>
+  <p>
+    Classical vs operant conditioning is the comparison students meet in the first weeks of
+    psychology, and the one they still mix up in exams. The short version fits in a sentence.
+    Classical conditioning is learning by association between two stimuli, so a signal starts to
+    trigger a response. Operant conditioning is learning from consequences, so behavior that pays
+    off gets repeated and behavior that costs gets dropped. Pavlov's dogs salivating to a bell and
+    Skinner's rats pressing a lever for food are the two anchor images. Everything else in this
+    article is about applying that split correctly to real behavior, where the two systems usually
+    run together.
+  </p>
+
+  <h2 id="core-difference">Classical vs Operant Conditioning: What Is the Core Difference?</h2>
+  <p>
+    The core difference is what gets linked to what. Classical conditioning links a neutral signal
+    to an event that already triggers a response, until the signal triggers a version of that
+    response alone. Operant conditioning links a behavior to its consequence, until the consequence
+    controls how often the behavior occurs.
+  </p>
+  <p>
+    A useful way to hold the distinction is to ask where the learning event sits in time. In
+    classical conditioning, the important event comes before the response. The bell came before the
+    food, and the dog's salivation was a reaction to what the bell predicted. In operant
+    conditioning, the important event comes after the behavior. The food pellet arrived after the
+    lever press, and it changed the future probability of pressing. Before versus after sounds too
+    simple for a topic with this much terminology, but it survives contact with almost every
+    scenario you will meet.
+  </p>
+  <p>
+    The two traditions also ask different questions. Classical conditioning asks what the organism
+    has learned to expect, which is why its measures are things like salivation, heart rate, fear,
+    and craving. Operant conditioning asks what the organism has learned to do, which is why its
+    measures are rates of behavior: presses per minute, homework completed, cigarettes smoked. My
+    separate guides go deeper on each side, one on
+    <a href="/classical-conditioning/">classical conditioning</a> and one on
+    <a href="/operant-conditioning/">operant conditioning</a>. This page is about the boundary
+    between them.
+  </p>
+
+  <h3>The two types side by side</h3>
+  <div class="table-wrap"><table class="data-table">
+    <thead><tr><th scope="col">Feature</th><th scope="col">Classical conditioning</th><th scope="col">Operant conditioning</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">What is learned</th><td>An association between two stimuli</td><td>An association between behavior and consequence</td></tr>
+      <tr><th scope="row">Key event timing</th><td>Before the response, as a predictor</td><td>After the behavior, as a consequence</td></tr>
+      <tr><th scope="row">Behavior involved</th><td>Respondent behavior, elicited by a stimulus</td><td>Operant behavior, emitted by the organism</td></tr>
+      <tr><th scope="row">Main figures</th><td>Ivan Pavlov, John B. Watson</td><td>Edward Thorndike, B. F. Skinner</td></tr>
+      <tr><th scope="row">Classic setup</th><td>Bell paired with food, dog salivates to bell</td><td>Lever press followed by food, rat presses more</td></tr>
+      <tr><th scope="row">Everyday example</th><td>Feeling tense at the sound of a dentist's drill</td><td>Studying more after praise for good grades</td></tr>
+      <tr><th scope="row">How it fades</th><td>Extinction: signal repeated without the event</td><td>Extinction: behavior no longer followed by payoff</td></tr>
+    </tbody>
+  </table></div>
+  <p>
+    Read the table by rows and one pattern stands out. Classical conditioning is about prediction,
+    and operant conditioning is about control by outcomes. A conditioned signal tells the organism
+    what is coming. A consequence tells the organism whether the last action was worth repeating.
+  </p>
+
+  <h2 id="classical">How Does Classical Conditioning Work?</h2>
+  <p>
+    Classical conditioning works by pairing a neutral stimulus with an unconditioned stimulus that
+    already produces a response, until the neutral stimulus alone produces a conditioned response.
+    Pavlov paired a signal with food until dogs salivated to the signal itself, before any food
+    appeared. Repetition and timing decide how strong the link becomes.
+  </p>
+  <p>
+    The vocabulary is worth fixing precisely, because sloppy terms cause most of the confusion.
+    Food is the unconditioned stimulus, salivation to food is the unconditioned response, the bell
+    becomes the conditioned stimulus, and salivation to the bell is the conditioned response. Note
+    what the dog does not do. It does not salivate in order to get food, and its salivation does
+    not change whether food arrives. The response is elicited by the signal. That passivity is the
+    signature of the classical system.
+  </p>
+  <p>
+    Pavlov (1927) also mapped the processes around the basic effect. Acquisition is the build-up
+    of the conditioned response across pairings. Extinction is its decline when the signal stops
+    predicting the event. Generalization means similar signals trigger the response too, which is
+    why one bad experience with a dog can produce fear of dogs in general. Discrimination is the
+    reverse skill, responding to one signal and not to close copies. Spontaneous recovery means an
+    extinguished response can return after a rest, a finding that still matters for anyone who
+    thought an old reaction was gone for good.
+  </p>
+  <p>
+    Two later findings widened the classical picture. Watson and Rayner (1920) conditioned fear in
+    an infant known as Little Albert by pairing a white rat with a loud noise, showing that
+    emotional responses can be conditioned in humans, in a study that would not pass modern ethics
+    review. Garcia, Kimeldorf, and Koelling (1955) showed that rats learned an aversion to a taste
+    paired with radiation sickness after a single pairing, even with a long delay. Taste and
+    sickness belong together in a way that taste and electric shock do not. Seligman (1971) called
+    this preparedness: evolution makes some associations easy to learn and others hard. Classical
+    conditioning, in other words, is not a blank slate mechanism. It is tuned by biology.
+  </p>
+
+  <h2 id="operant">How Does Operant Conditioning Work?</h2>
+  <p>
+    Operant conditioning works through consequences. Behavior followed by reinforcement becomes
+    more frequent, and behavior followed by punishment becomes less frequent. Thorndike described
+    this as the law of effect in 1898, and Skinner built the experimental system around it, using
+    boxes where rats and pigeons earned food by pressing levers or pecking keys.
+  </p>
+  <p>
+    Skinner's key move was to treat the behavior as operating on the environment. A lever press is
+    not elicited by a signal the way salivation is. The rat emits it, at some rate, and the
+    consequence selects whether that rate rises or falls. This is why operant researchers graph
+    response rate over time rather than measuring the size of a reflex. The four consequence types
+    follow from two questions: does the behavior increase or decrease, and was something added or
+    removed? My guide to <a href="/reinforcement/">reinforcement in psychology</a> works through
+    all four quadrants with examples, and the companion piece on
+    <a href="/punishment-in-psychology/">punishment in psychology</a> covers why punishment so
+    often fails where reinforcement succeeds.
+  </p>
+  <p>
+    Schedules are where operant conditioning earns its reputation for explaining stubborn habits.
+    When every response pays, behavior stops quickly once payment stops. When payment arrives only
+    sometimes, on a variable schedule, behavior persists far longer through dry spells. Skinner
+    (1948) even showed pigeons developing superstitious rituals, turning in circles or bobbing
+    their heads, when food arrived at fixed times regardless of what they did. The birds behaved
+    as if their actions caused the food. Anyone who has kept refreshing a feed that only sometimes
+    delivers something interesting has met the human version of that schedule, which connects
+    directly to <a href="/habit-formation/">habit formation</a>.
+  </p>
+  <p>
+    Operant methods also build new behavior rather than only strengthening old behavior.
+    <a href="/shaping-in-psychology/">Shaping</a> reinforces successive approximations, paying for
+    closer and closer versions of a target action until the full behavior exists. That is how
+    trainers teach complex animal tricks and how teachers break a hard skill into rewarded steps.
+    Classical conditioning has no equivalent tool, because you cannot shape a reflex into a new
+    skill by paying for approximations.
+  </p>
+
+  <h2 id="behavior-types">What Is the Difference Between Respondent and Operant Behavior?</h2>
+  <p>
+    Respondent behavior is elicited by a stimulus that precedes it, like flinching, salivating, or
+    a racing heart. Operant behavior is emitted by the organism and controlled by its consequences,
+    like pressing, speaking, or studying. Skinner drew this line himself, and it remains the
+    cleanest way to sort behavior before asking how it was learned.
+  </p>
+  <p>
+    Textbooks often translate this into involuntary versus voluntary, and that shortcut causes
+    errors. Conditioned responses can involve skeletal muscles, as when a conditioned signal makes
+    an animal approach or freeze. Operant behavior can become so practiced that it feels automatic,
+    as with typing or driving a familiar route. Voluntary is a feeling, not a measurement. Elicited
+    versus emitted is a functional test: does a preceding stimulus pull the response out, or does
+    the response occur at a rate set by its history of consequences?
+  </p>
+  <p>
+    The same act can fall on either side depending on what controls it. A dog sitting can be an
+    operant, performed because sitting has earned treats, or part of a respondent pattern, frozen
+    in place by fear of a conditioned signal. The movement looks identical. The controlling
+    variables differ, and so does the intervention. This is why the
+    <a href="/abc-model-of-behavior/">ABC model of behavior</a>, which records antecedent,
+    behavior, and consequence, is so useful in practice. It forces you to look at both ends of the
+    behavior before naming the process.
+  </p>
+
+  <h2 id="together">How Do Classical and Operant Conditioning Work Together?</h2>
+  <p>
+    In daily life the two systems run in sequence. Classical conditioning attaches feelings and
+    urges to signals, places, and people. Operant conditioning then selects the actions taken in
+    response to those feelings, based on what those actions produce. Most habits, fears, and
+    cravings are products of both systems feeding each other.
+  </p>
+  <p>
+    Consider a student who dreads mathematics. Early experiences paired math class with
+    embarrassment, so the classroom, the textbook, and even the time of day became conditioned
+    signals for anxiety. That is classical. Avoiding homework then removes the anxiety, and relief
+    reinforces avoidance, so avoidance grows. That is operant, specifically negative reinforcement.
+    The two processes lock together: the feeling supplies the motive, and the consequence rewards
+    the escape. Mowrer's two-factor theory of fear and avoidance, developed in the 1940s and
+    1950s, was built on exactly this pairing, and it still shapes how clinicians think about
+    anxiety, which is one reason the <a href="/what-is-behavioral-psychology/">behavioral
+    psychology overview</a> treats the two conditionings as partners rather than rivals.
+  </p>
+  <p>
+    Advertising runs the same loop on purpose. Pair a product with music, attractive people, and
+    good feelings often enough and the brand itself starts to trigger a warm response, which is
+    classical conditioning in a thirty-second slot. Then discounts, loyalty points, and social
+    approval reward the purchase, which is operant. Dog training shows the blend at its clearest.
+    A clicker is first paired with food until the click itself predicts reward, a classical step.
+    After that, the click marks and reinforces whichever behavior it follows, an operant step.
+    Good trainers use both, usually without naming either.
+  </p>
+
+  <h2 id="tell-apart">How Can You Tell Which Type of Conditioning Is Happening?</h2>
+  <p>
+    Ask two questions in order. First, what changed: a response to a signal, or the frequency of
+    an action? Second, where does the teaching event sit: before the response as a predictor, or
+    after the behavior as a consequence? Signal plus before means classical. Frequency plus after
+    means operant. The worked examples below apply the test.
+  </p>
+
+  <h3>Worked examples, classified</h3>
+  <div class="table-wrap"><table class="data-table">
+    <thead><tr><th scope="col">Scenario</th><th scope="col">Type</th><th scope="col">Why</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">A child feels nervous whenever she enters the school hall where she once froze during a recital</th><td>Classical</td><td>The hall was paired with a frightening event and now elicits anxiety by itself</td></tr>
+      <tr><th scope="row">A teenager does homework earlier after his parents start paying for finished assignments</th><td>Operant</td><td>A consequence after the behavior raised its frequency</td></tr>
+      <tr><th scope="row">A coffee drinker feels alert at the smell of coffee before drinking any</th><td>Classical</td><td>The smell was paired with caffeine's effects and now triggers part of the response</td></tr>
+      <tr><th scope="row">A worker checks email less after the company removes the bonus for fast replies</th><td>Operant</td><td>Removing the payoff produced extinction of the checking behavior</td></tr>
+      <tr><th scope="row">A gambler feels a rush at the sounds of a casino, then keeps playing through losses</th><td>Both</td><td>Sounds were paired with wins, and occasional wins reinforce continued play</td></tr>
+    </tbody>
+  </table></div>
+  <p>
+    Notice the last row. Exam questions like clean answers, but honest classification often ends
+    with both, plus a sentence about which part each system explains. If a scenario mentions a
+    feeling, a reflex, or a reaction to a cue, start with classical. If it mentions frequency,
+    reward, punishment, or a behavior increasing or decreasing, start with operant. Then check
+    whether the other system is also present before you finalize the answer. The same care applies
+    to <a href="/extinction-in-psychology/">extinction in psychology</a>, where the word means
+    signal without event in one system and behavior without payoff in the other.
+  </p>
+
+  <h2 id="limits">What Are the Limits of Both Conditioning Accounts?</h2>
+  <p>
+    Both accounts explain learning from direct experience with pairings and consequences, and both
+    strain where learning happens without either. Animals form expectations and maps, people learn
+    by watching others, and biology restricts which associations form easily. Conditioning is best
+    read as two powerful mechanisms, not as a complete theory of learning.
+  </p>
+  <p>
+    The evidence for the limits is old and solid. Tolman's rats explored mazes without reward and
+    then ran them efficiently once food appeared, as if they had built a cognitive map during the
+    unrewarded days. Bandura's Bobo doll studies in the 1960s showed children reproducing
+    aggressive acts they had only observed, which is the core of
+    <a href="/social-learning-theory/">social learning theory</a>. Rescorla's work in the late
+    1960s also revised classical conditioning from inside, showing that what matters is not mere
+    pairing but whether the signal adds information, whether it predicts the event better than the
+    background does. Prediction, not just repetition, drives the learning.
+  </p>
+  <p>
+    None of this retires Pavlov or Skinner. Exposure-based help for fears rests on classical
+    extinction. Classrooms, workplaces, parenting, and animal training run on operant principles
+    whether or not anyone names them. The mature position, and the one I would defend in an exam
+    or a clinic corridor, is that classical conditioning explains how signals acquire emotional
+    and bodily meaning, operant conditioning explains how consequences sculpt action, and cognition
+    and observation explain much of the rest. If you can classify a new scenario with the timing
+    test and say which system does which part, you understand the topic better than most textbook
+    summaries teach it.
+  </p>
+
+</ArticleLayout>

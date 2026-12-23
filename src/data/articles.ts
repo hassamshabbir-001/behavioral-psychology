@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "classical-vs-operant-conditioning",
+    title: "Classical vs Operant Conditioning: Key Differences",
+    description: "Classical vs operant conditioning explained: Pavlov vs Skinner, stimulus vs consequence, key differences in a table, real examples, and exam traps to avoid.",
+    date: "2026-12-23",
+    image: "/images/hero-classical-vs-operant-conditioning.webp",
+    imageAlt: "A beagle sitting beside a brass hand bell on a wooden table, facing a wooden lever box with a dish of dog treats beside it",
+    href: "/classical-vs-operant-conditioning/",
+    kicker: "Foundations",
+  },
+  {
     slug: "habit-formation",
     title: "Habit Formation in Behavioral Psychology: How It Works",
     description: "Habit formation in behavioral psychology explained: cue, routine, reward, automaticity research, how long habits take, and how to build or break one.",
