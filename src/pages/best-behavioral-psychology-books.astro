@@ -1,0 +1,358 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "how-chosen", label: "How I chose these books" },
+  { id: "beginners", label: "Best books for beginners" },
+  { id: "students", label: "Best books for students" },
+  { id: "classics", label: "Classic books worth reading" },
+  { id: "watching", label: "Learning by watching others" },
+  { id: "bridge", label: "Behavioral economics bridge books" },
+  { id: "reading-order", label: "A reading order that works" },
+  { id: "skip", label: "What to skip or read with care" },
+];
+
+const takeaways = [
+  "There is no single best behavioral psychology book for everyone. A beginner who wants better habits, a student who needs conditioning theory, and a reader who wants the history need three different starting points, so this list is sorted by level and goal.",
+  "For most beginners I would start with James Clear's Atomic Habits (2018) for practice, then move to a real textbook or Skinner before trusting any popular summary. Popular books apply the science. They do not replace it.",
+  "The strongest student pick is Learning and Behavior by James E. Mazur and Amy L. Odum, ninth edition (2023), because it covers classical conditioning, operant conditioning, schedules, stimulus control, observational learning, and choice in one current text.",
+  "The classics still earn their place. Thorndike (1911) gives the law of effect, Pavlov (1927) gives conditioned reflexes, and Skinner's Science and Human Behavior (1953) shows how far an operant account can reach, with limits a modern reader should keep in view.",
+  "Bandura's Social Learning Theory (1977) is the bridge out of strict conditioning, because it explains learning by watching a model, with attention, retention, reproduction, and motivation doing work that direct reinforcement alone cannot explain.",
+  "Nudge (2008) and Thinking, Fast and Slow (2011) belong on the shelf next to behavioral psychology, not inside it. One is behavioral economics and the other is cognitive psychology of judgment, and I label both that way so the list stays honest.",
+];
+
+const faqs = [
+  {
+    q: "What is the best behavioral psychology book for a complete beginner?",
+    a: "Start with Atomic Habits by James Clear (Avery, 2018) if your goal is changing your own routines, because it turns cue, craving, response, and reward into steps you can test this week. If your goal is understanding the field itself, start with About Behaviorism by B. F. Skinner (Knopf, 1974), which answers common objections in plain language. Read Clear for practice and Skinner for the ideas behind the practice."
+  },
+  {
+    q: "Which book should a psychology student read first?",
+    a: "A current learning textbook should come first, and my pick is Learning and Behavior by James E. Mazur and Amy L. Odum, ninth edition (Routledge, 2023). It gives you classical and operant conditioning, reinforcement schedules, avoidance, punishment, stimulus control, observational learning, and choice with modern studies attached. After that, Skinner's Science and Human Behavior (1953) and Bandura's Social Learning Theory (1977) will make far more sense."
+  },
+  {
+    q: "Is Atomic Habits a behavioral psychology book?",
+    a: "It is a popular application book built on behavioral ideas, not a behavioral psychology text. Clear uses cues, rewards, environment design, and repetition, all of which come from conditioning and habit research. What it does not give you is the experimental record, the definitions, or the debates. Treat it as a well built manual that borrows from the science, then read a textbook if you want the science itself."
+  },
+  {
+    q: "Do I need to read Pavlov and Thorndike in the original?",
+    a: "No. Most readers get what they need from a good textbook summary of Pavlov's conditioned reflexes and Thorndike's law of effect. Read the originals if you study history of psychology, write about the field, or want to see how careful and how limited the early evidence was. Pavlov's Conditioned Reflexes (1927) and Thorndike's Animal Intelligence (1911) reward that kind of reader and slow down everyone else."
+  },
+  {
+    q: "Is Thinking, Fast and Slow behavioral psychology?",
+    a: "No, and the distinction matters. Daniel Kahneman's Thinking, Fast and Slow (Farrar, Straus and Giroux, 2011) is cognitive psychology about judgment, heuristics, biases, and prospect theory. It sits close to behavioral economics and it explains why choices go wrong, which is why I include it as a bridge book. It does not teach conditioning, reinforcement, or behavior analysis."
+  },
+  {
+    q: "In what order should I read these books?",
+    a: "Read for your goal first, then widen. A practical path is Atomic Habits, then The Power of Habit, then About Behaviorism, then a textbook such as Mazur and Odum. A student path is Mazur and Odum, then Bandura, then Skinner's Science and Human Behavior, then the classics. Add Nudge and Thinking, Fast and Slow last, once you can tell behavioral psychology apart from behavioral economics."
+  },
+];
+
+const sources = [
+  { label: "Mazur, J. E., and Odum, A. L. (2023). Learning and Behavior, ninth edition. Routledge", href: "https://www.routledge.com/Learning-and-Behavior/Mazur-Odum/p/book/9781003215950" },
+  { label: "Skinner, B. F. (1953). Science and human behavior. Macmillan. APA PsycNet record", href: "https://psycnet.apa.org/record/1954-05139-000" },
+  { label: "Skinner, B. F. (1974). About behaviorism. Alfred A. Knopf. B. F. Skinner Foundation bibliography", href: "https://www.bfskinner.org/publications/full-bibliography/" },
+  { label: "Pavlov, I. P. (1927). Conditioned reflexes: An investigation of the physiological activity of the cerebral cortex. Oxford University Press. APA PsycNet record", href: "https://psycnet.apa.org/record/1927-02531-000" },
+  { label: "Thorndike, E. L. (1911). Animal intelligence: Experimental studies. The Macmillan Company. Project Gutenberg edition", href: "https://www.gutenberg.org/files/69904/69904-h/69904-h.htm" },
+  { label: "Bandura, A. (1977). Social learning theory. Prentice-Hall. APA PsycNet record", href: "https://psycnet.apa.org/record/1979-05015-000" },
+  { label: "Thaler, R. H., and Sunstein, C. R. (2008; Final Edition 2021). Nudge. Yale University Press", href: "https://yalebooks.yale.edu/book/9780300262285/nudge/" },
+  { label: "Kahneman, D. (2011). Thinking, fast and slow. Farrar, Straus and Giroux. Macmillan publisher page", href: "https://academic.macmillan.com/academictrade/9780374275631/thinkingfastandslow/" },
+  { label: "Duhigg, C. (2012). The power of habit: Why we do what we do in life and business. Random House", href: "https://books.google.com/books?id=3IWKOZM-8isC&source=gbs_ViewAPI" },
+  { label: "Clear, J. (2018). Atomic habits. Avery. Penguin Random House publisher note", href: "https://global.penguinrandomhouse.com/announcements/avery-celebrates-5-years-of-atomic-habits-an-astounding-260-weeks-on-the-nyt-bestseller-list/" },
+];
+
+const related = [
+  { title: "What Is Behavioral Psychology? Definition and Basics", href: "/what-is-behavioral-psychology/", description: "Behavioral psychology studies how environment shapes behavior. Learn its definition, key principles, history, and real-world applications." },
+  { title: "Classical vs Operant Conditioning: Key Differences", href: "/classical-vs-operant-conditioning/", description: "Classical vs operant conditioning explained: Pavlov vs Skinner, stimulus vs consequence, key differences in a table, real examples, and exam traps to avoid." },
+  { title: "Habit Formation in Behavioral Psychology: How It Works", href: "/habit-formation/", description: "Habit formation in behavioral psychology explained: cue, routine, reward, automaticity research, how long habits take, and how to build or break one." },
+];
+---
+
+<ArticleLayout
+  title="Best Behavioral Psychology Books: Honest Picks by Level"
+  description="The best behavioral psychology books for beginners, students, and advanced readers: Skinner, Pavlov, Bandura, Kahneman, and honest picks by level."
+  date="2026-12-24"
+  heroImage="/images/hero-best-behavioral-psychology-books.webp"
+  heroAlt="A stack of plain-covered hardcover books with one purple cover on a wooden desk beside an open blank book, reading glasses, and a pencil"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="I sorted ten real books by who they actually suit: beginners who want habits that stick, students who need the theory straight, and advanced readers who want the classics and the honest bridge books beside them."
+  figcaption="Illustration: a stack of plain-covered books on a study desk. The picks below are sorted by level, from popular habit manuals to primary classics."
+  disclaimer="This article is educational content about books and how learning works. It is not a substitute for professional advice, diagnosis, or treatment."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Best Behavioral Psychology Books" }]}
+  related={related}
+>
+  <p>
+    The best behavioral psychology books depend on what you came for. If you want to change a
+    habit, a popular manual will serve you better than a 1927 lecture series. If you want to pass
+    an exam or understand conditioning properly, the manual will leave you with slogans and no
+    science. I read these lists the same way I read student essays: I check whether the writer
+    knows the difference between behavioral psychology, behaviorism, behavioral economics, and
+    self-help that borrows the vocabulary. Many lists blur all four. This one keeps them apart,
+    names the level of each pick, and tells you who should skip it. If you are new to the field,
+    my <a href="/what-is-behavioral-psychology/">behavioral psychology overview</a> gives you the
+    map before you choose a book.
+  </p>
+
+  <h2 id="how-chosen">How Did I Choose These Books?</h2>
+  <p>
+    I chose books that still teach something true, that a reader can actually obtain, and that do
+    a job no other pick on the list does better. Each pick had to earn its place by level: a
+    beginner manual, a student textbook, a classic primary source, or an honest bridge book from a
+    neighboring field, labeled as such.
+  </p>
+  <p>
+    Three rules kept the list clean. First, real books only, with author, year, and publisher
+    checked against publisher or APA records before inclusion. Second, no invented ratings,
+    prices, or page counts, because those change by edition and tell you little about whether a
+    book will teach you anything. Third, popular books carry a label and a limit. A habit manual
+    can be excellent at what it does and still be the wrong source for a definition of
+    <a href="/reinforcement/">reinforcement</a>. Where a book's fame outruns its evidence, I say
+    so in its entry rather than in a footnote nobody reads.
+  </p>
+  <p>
+    One famous name is missing on purpose. John B. Watson's <em>Behaviorism</em>, first published
+    in 1924 and revised in 1930, matters for history, and his Little Albert study still gets
+    taught. As a first read today it misleads more than it teaches, because its claims about
+    emotion, instinct, and child rearing have aged badly. Read about Watson in a textbook. Spend
+    your own hours on Skinner and Bandura, who argue with each other in ways that still shape the
+    field.
+  </p>
+
+  <h3>The ten picks at a glance</h3>
+  <div class="table-wrap"><table class="data-table">
+    <thead><tr><th scope="col">Book</th><th scope="col">Author and year</th><th scope="col">Level</th><th scope="col">Best for</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Atomic Habits</th><td>James Clear, 2018</td><td>Beginner, popular</td><td>Building and breaking your own habits</td></tr>
+      <tr><th scope="row">The Power of Habit</th><td>Charles Duhigg, 2012</td><td>Beginner, popular</td><td>Stories behind the cue, routine, reward loop</td></tr>
+      <tr><th scope="row">About Behaviorism</th><td>B. F. Skinner, 1974</td><td>Beginner to intermediate</td><td>Skinner's own answers to common objections</td></tr>
+      <tr><th scope="row">Learning and Behavior</th><td>Mazur and Odum, 2023, ninth edition</td><td>Student textbook</td><td>The full conditioning syllabus in one text</td></tr>
+      <tr><th scope="row">Animal Intelligence</th><td>Edward L. Thorndike, 1911</td><td>Advanced, classic</td><td>The law of effect at the source</td></tr>
+      <tr><th scope="row">Conditioned Reflexes</th><td>Ivan P. Pavlov, 1927</td><td>Advanced, classic</td><td>Classical conditioning at the source</td></tr>
+      <tr><th scope="row">Science and Human Behavior</th><td>B. F. Skinner, 1953</td><td>Intermediate to advanced</td><td>Operant analysis applied to human life</td></tr>
+      <tr><th scope="row">Social Learning Theory</th><td>Albert Bandura, 1977</td><td>Intermediate</td><td>Learning by watching a model</td></tr>
+      <tr><th scope="row">Nudge</th><td>Thaler and Sunstein, 2008</td><td>Beginner, bridge book</td><td>Choice architecture and policy design</td></tr>
+      <tr><th scope="row">Thinking, Fast and Slow</th><td>Daniel Kahneman, 2011</td><td>Beginner, bridge book</td><td>Judgment, biases, and decision errors</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="beginners">What Are the Best Behavioral Psychology Books for Beginners?</h2>
+  <p>
+    For beginners, start with Atomic Habits by James Clear (2018) if you want practice, and The
+    Power of Habit by Charles Duhigg (2012) if you want the story of the science first. Both are
+    popular books, clearly labeled here, and both work best when a textbook or Skinner follows
+    them rather than replaces them.
+  </p>
+  <h3>Atomic Habits by James Clear (Avery, 2018)</h3>
+  <p>
+    Clear builds a four step loop, cue, craving, response, reward, and turns each step into a
+    lever: make it obvious, make it attractive, make it easy, make it satisfying. The advice is
+    concrete in a way theory books rarely are. Shrink the habit until it takes two minutes. Attach
+    it to a habit you already have. Change the room before you blame your willpower. That last
+    point is pure behavioral psychology, even when Clear does not use the term: antecedents and
+    consequences beat intentions. My guide to <a href="/habit-formation/">habit formation</a>
+    covers the research underneath, including how long automaticity actually takes.
+  </p>
+  <p>
+    Read it with one limit in mind. Clear is a writer who organized other people's research well.
+    He is not reporting his own experiments, and the tidy four laws smooth over findings that are
+    messier in the journals. Who should skip it: a student who needs definitions, schedules, and
+    citations for an exam. Who should read it first: anyone whose honest goal is a better routine
+    by next month.
+  </p>
+  <h3>The Power of Habit by Charles Duhigg (Random House, 2012)</h3>
+  <p>
+    Duhigg, a journalist, tells the habit loop as cue, routine, reward, and carries it from
+    individual routines into companies and social movements. The storytelling is the strength. You
+    finish chapters remembering the people, and the loop sticks because of them. The limit is the
+    same as the strength: a good story can carry a claim further than the study under it, and the
+    book is now well over a decade old, so newer habit research is missing. Read Duhigg for
+    motivation and context. Read Clear for a system. Read neither as your source for what
+    <a href="/classical-conditioning/">classical conditioning</a> or
+    <a href="/operant-conditioning/">operant conditioning</a> formally means.
+  </p>
+
+  <h2 id="students">What Should Students Read to Learn the Theory Properly?</h2>
+  <p>
+    Students should read one current textbook cover to cover, and my pick is Learning and
+    Behavior by James E. Mazur and Amy L. Odum, ninth edition (Routledge, 2023). Pair it with
+    Skinner's About Behaviorism (1974) for the philosophy, and you have definitions, evidence,
+    and argument in the right order.
+  </p>
+  <h3>Learning and Behavior by Mazur and Odum (Routledge, 2023)</h3>
+  <p>
+    A textbook earns its keep by coverage and currency, and this one has both. The ninth edition
+    moves from history and innate behavior into classical conditioning and its theories, operant
+    conditioning, reinforcement schedules, avoidance and punishment, stimulus control, concept
+    learning, observational learning, and choice. That arc matters, because students who only
+    learn Pavlov and Skinner as two anecdotes cannot handle a scenario question. Students who
+    work through schedules and stimulus control can. The publisher positions it for undergraduate
+    and graduate courses in learning and behavior analysis, which matches the level: demanding,
+    structured, and built for study rather than bedtime reading.
+  </p>
+  <p>
+    Who should skip it: a casual reader with no course and no deadline. A textbook without a
+    reason to finish it becomes furniture. If that is you, read About Behaviorism first and come
+    back when a question pulls you in. If you are choosing a degree path, my guides to
+    <a href="/degrees/">behavioral psychology degrees</a> and
+    <a href="/careers/">behavioral psychology careers</a> show where this material leads.
+  </p>
+  <h3>About Behaviorism by B. F. Skinner (Knopf, 1974)</h3>
+  <p>
+    Skinner wrote this book to answer his critics, and he opens by separating behaviorism, the
+    philosophy, from the science of behavior itself. That one distinction clears up half the
+    confusion I see in student writing. Chapter by chapter he takes the standard objections, that
+    behaviorism ignores feelings, that it treats people as machines, that it cannot handle
+    language or creativity, and answers each in his own terms. You do not have to agree with him.
+    You do have to stop arguing against a version of his position he never held, and this book
+    makes that possible. It is the best first Skinner for most readers, shorter and plainer than
+    the 1953 book below.
+  </p>
+
+  <h2 id="classics">Which Classic Books Are Still Worth Reading?</h2>
+  <p>
+    Three classics still repay a careful reader: Thorndike's Animal Intelligence (1911) for the
+    law of effect, Pavlov's Conditioned Reflexes (1927) for classical conditioning at the source,
+    and Skinner's Science and Human Behavior (1953) for operant analysis stretched across human
+    life. Read them after a textbook, not before one.
+  </p>
+  <h3>Animal Intelligence by Edward L. Thorndike (Macmillan, 1911)</h3>
+  <p>
+    Thorndike put cats in puzzle boxes and timed how they escaped. The escapes got faster across
+    trials, and from that curve he drew the law of effect: behavior followed by satisfying
+    consequences gets stamped in, and behavior followed by discomfort gets stamped out. Every
+    later account of <a href="/reinforcement/">reinforcement</a> and
+    <a href="/behavior-modification/">behavior modification</a> stands on that sentence. The book
+    gathers his early experimental studies, and parts read like lab reports, because they are.
+    Read it to see how thin and how honest the founding evidence was. Skip it if you want a
+    modern summary; Mazur and Odum will give you Thorndike in a few pages with a century of
+    corrections attached.
+  </p>
+  <h3>Conditioned Reflexes by Ivan P. Pavlov (Oxford University Press, 1927)</h3>
+  <p>
+    Pavlov's lectures, delivered in 1924 and published in English in 1927, present the conditioned
+    reflex work in full: acquisition, extinction, generalization, discrimination, and inhibition,
+    measured in drops of saliva and seconds of delay. Two things surprise first time readers. The
+    first is how quantitative the work is. The second is how much of the modern vocabulary was
+    already there. If your course covers <a href="/classical-conditioning/">classical
+    conditioning</a> and the <a href="/classical-vs-operant-conditioning/">classical versus
+    operant comparison</a>, Pavlov shows you where the classical half was built. The limit is
+    translation and era: the physiology is dated, and the dogs were not pets in a kitchen. Read
+    selected lectures, not all of them, unless history is your subject.
+  </p>
+  <h3>Science and Human Behavior by B. F. Skinner (Macmillan, 1953)</h3>
+  <p>
+    This is Skinner's widest book. He takes the operant principles from the laboratory, where
+    <a href="/operant-conditioning/">operant conditioning</a> was measured in lever presses, and
+    applies them to education, government, law, religion, and self control. Some applications
+    still read as sharp. Some read as a man of 1953 trusting his framework past the evidence, and
+    a good reader holds both reactions at once. I place it after About Behaviorism in the reading
+    order below, because the 1974 book teaches you how Skinner thinks, and this one shows you how
+    far he was willing to push it. Students of behavior analysis should read it. Beginners
+    hunting for habit tips should not.
+  </p>
+
+  <h2 id="watching">Which Book Explains Learning by Watching Others?</h2>
+  <p>
+    Albert Bandura's Social Learning Theory (Prentice-Hall, 1977) is the book for learning by
+    watching. Bandura argued that people acquire behavior by observing a model and the
+    consequences the model receives, through attention, retention, reproduction, and motivation,
+    without needing direct reinforcement of their own.
+  </p>
+  <p>
+    This book matters because it marks the point where strict conditioning stops being enough.
+    Children in Bandura's Bobo doll studies copied aggressive acts they had only watched, a result
+    my <a href="/social-learning-theory/">social learning theory</a> guide works through in
+    detail. The 1977 book gathers that program into one statement: cognitive processes mediate
+    learning, consequences can be vicarious, and person, behavior, and environment influence each
+    other in what Bandura called reciprocal determinism. Later he developed these ideas into
+    social cognitive theory, so read the 1977 book as the hinge, not the final word.
+  </p>
+  <p>
+    Who should read it: any student who can already explain reinforcement and wants the strongest
+    challenge to a purely operant account. Who should skip it for now: a reader still unsure what
+    a conditioned stimulus is. Bandura argues against a position you need to understand first,
+    which is one more reason the textbook comes early in my order.
+  </p>
+
+  <h2 id="bridge">Are Nudge and Thinking, Fast and Slow Behavioral Psychology Books?</h2>
+  <p>
+    No. Nudge by Richard Thaler and Cass Sunstein (2008) is behavioral economics, and Thinking,
+    Fast and Slow by Daniel Kahneman (2011) is cognitive psychology of judgment. I include both
+    as bridge books because behavioral psychology readers keep meeting them, and the honest move
+    is to shelve them correctly rather than pretend otherwise.
+  </p>
+  <h3>Nudge by Thaler and Sunstein (Yale University Press, 2008)</h3>
+  <p>
+    Thaler, an economist, and Sunstein, a legal scholar, argue that choices are always presented
+    inside an architecture, and that defaults, framing, and feedback can steer people toward
+    better decisions without removing options. They called the position libertarian paternalism.
+    The examples run through retirement savings, organ donation, school choice, and health. A
+    revised Final Edition appeared in 2021, and that is the edition to buy. Read Nudge if you
+    work in policy, product design, or management and want to change behavior at scale. Skip it
+    if your question is how conditioning works, because that is not its question. Its link to
+    this site's subject is real but indirect: both fields study how environments shape what
+    people do, which is the core of <a href="/what-is-behavioral-psychology/">behavioral
+    psychology</a> itself.
+  </p>
+  <h3>Thinking, Fast and Slow by Daniel Kahneman (Farrar, Straus and Giroux, 2011)</h3>
+  <p>
+    Kahneman sums up decades of work with Amos Tversky on heuristics and biases, organized around
+    fast, automatic System 1 and slow, effortful System 2. Anchoring, availability, loss
+    aversion, and overconfidence each get chapters a general reader can follow. The book explains
+    why a choice can feel right and still be wrong, which pairs well with conditioning accounts
+    of why a behavior persists. The limit to state plainly: some studies the book popularized
+    have faced replication trouble since 2011, so treat single experiments as illustrations and
+    the broad patterns as the durable part. Read it after the conditioning core, and it will
+    sharpen your thinking. Read it instead of the core, and you will mistake judgment research
+    for the whole field.
+  </p>
+
+  <h2 id="reading-order">What Reading Order Takes You From Beginner to Advanced?</h2>
+  <p>
+    Read in the order of your goal, then widen one ring at a time. A practical reader goes Clear,
+    Duhigg, Skinner's About Behaviorism, then a textbook. A student goes textbook first, then
+    Bandura, then Skinner's Science and Human Behavior, then the classics, with the bridge books
+    last for either path.
+  </p>
+  <p>
+    The practical path works because motivation comes before theory. Clear gives you a routine
+    that works, Duhigg gives you stories that explain why it works, and About Behaviorism then
+    gives you the argument underneath both. By the time you open Mazur and Odum, terms like
+    schedule and stimulus control attach to things you have already done. The student path reverses
+    the logic for a reason: an exam rewards precise definitions, and only the textbook supplies
+    them in order. Bandura next, because he challenges the textbook account while it is fresh.
+    Skinner 1953 after that, because you can now judge his reach for yourself. Thorndike and
+    Pavlov last, as primary sources you are finally equipped to read critically.
+  </p>
+  <p>
+    Whichever path you take, keep one habit while reading: after each book, write down one claim
+    you now doubt that you believed before. If a book never produces that sentence, you read it
+    as a fan. The best books on this list, Skinner and Bandura above all, reward readers who argue
+    back.
+  </p>
+
+  <h2 id="skip">What Should You Skip, or Read With Care?</h2>
+  <p>
+    Skip any list that mixes self-help, behavioral economics, and conditioning without labeling
+    them, and read Watson's Behaviorism and the popular habit books with care rather than as
+    sources. Fame is not evidence, a good story is not a study, and a bridge book is not a
+    textbook, however often the three get shelved together.
+  </p>
+  <p>
+    Three cautions cover most of the traps. First, dated classics: Watson's claims about emotion
+    and child rearing, and parts of Pavlov's physiology, belong to their era, so read them as
+    history with a textbook beside you. Second, popular simplification: Duhigg's loop and Clear's
+    four laws are teaching tools, and the research on <a href="/habit-formation/">habit
+    formation</a> is slower, more variable, and less tidy than either book suggests. Third,
+    category errors: Nudge will not teach you <a href="/reinforcement/">reinforcement</a>, and
+    Kahneman will not teach you extinction, because neither set out to. None of this makes those
+    books bad. It makes the reader's job specific. Know which shelf a book lives on, know what
+    job you hired it to do, and this list will take you from a first habit change to the primary
+    sources without wasting your hours on the wrong book at the wrong level.
+  </p>
+</ArticleLayout>

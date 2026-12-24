@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "best-behavioral-psychology-books",
+    title: "Best Behavioral Psychology Books: Honest Picks by Level",
+    description: "The best behavioral psychology books for beginners, students, and advanced readers: Skinner, Pavlov, Bandura, Kahneman, and honest picks by level.",
+    date: "2026-12-24",
+    image: "/images/hero-best-behavioral-psychology-books.webp",
+    imageAlt: "A stack of plain-covered hardcover books with one purple cover on a wooden desk beside an open blank book, reading glasses, and a pencil",
+    href: "/best-behavioral-psychology-books/",
+    kicker: "Foundations",
+  },
+  {
     slug: "classical-vs-operant-conditioning",
     title: "Classical vs Operant Conditioning: Key Differences",
     description: "Classical vs operant conditioning explained: Pavlov vs Skinner, stimulus vs consequence, key differences in a table, real examples, and exam traps to avoid.",
