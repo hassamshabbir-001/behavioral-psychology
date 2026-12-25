@@ -26,6 +26,7 @@
 
 ## Articles
 
+- [Behavioral Genetics: Twin Studies, Heritability, Limits](https://behavioralpsychology.pro/behavioral-genetics/) (2026-12-25): twin and adoption designs, Polderman 2015 average heritability 49 percent, Turkheimer three laws, gene-environment interplay, polygenic scores, and limits.
 - [Best Behavioral Psychology Books: Honest Picks by Level](https://behavioralpsychology.pro/best-behavioral-psychology-books/) (2026-12-24): ten verified picks by level, Clear and Duhigg for beginners, Mazur and Odum textbook for students, Thorndike, Pavlov, and Skinner classics, Bandura, and Nudge and Kahneman labeled as bridge books, with a reading order.
 - [Classical vs Operant Conditioning: Key Differences](https://behavioralpsychology.pro/classical-vs-operant-conditioning/) (2026-12-23): Pavlov vs Skinner, stimulus pairing vs consequences, differences table, respondent vs operant behavior, how the two work together, worked examples, and limits.
 - [Habit Formation in Behavioral Psychology: How It Works](https://behavioralpsychology.pro/habit-formation/) (2026-12-19): cue, routine, reward loop, automaticity, Lally 66-day average and 18 to 254 day range, implementation intentions, and how to build or break a habit.

@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "behavioral-genetics",
+    title: "Behavioral Genetics: Twin Studies, Heritability, Limits",
+    description: "Behavioral genetics explained: twin and adoption studies, heritability, gene-environment interplay, polygenic scores, and what the findings do not mean.",
+    date: "2026-12-25",
+    image: "/images/hero-behavioral-genetics.webp",
+    imageAlt: "A glowing purple DNA double helix rising above an open blank book on a wooden desk",
+    href: "/behavioral-genetics/",
+    kicker: "Foundations",
+  },
+  {
     slug: "best-behavioral-psychology-books",
     title: "Best Behavioral Psychology Books: Honest Picks by Level",
     description: "The best behavioral psychology books for beginners, students, and advanced readers: Skinner, Pavlov, Bandura, Kahneman, and honest picks by level.",
