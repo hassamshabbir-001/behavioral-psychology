@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "cognitive-vs-behavioral-psychology",
+    title: "Cognitive vs Behavioral Psychology: Key Differences",
+    description: "Cognitive vs behavioral psychology explained side by side: founders, view of mind, methods, key concepts, therapy roots, strengths, limits, and exam traps.",
+    date: "2026-12-26",
+    image: "/images/hero-cognitive-vs-behavioral-psychology.webp",
+    imageAlt: "Glowing purple gears and a network of connected nodes rising from an open blank book, beside a brass lever box, a dish of gold reward tokens, and a hand bell",
+    href: "/cognitive-vs-behavioral-psychology/",
+    kicker: "Foundations",
+  },
+  {
     slug: "behavioral-genetics",
     title: "Behavioral Genetics: Twin Studies, Heritability, Limits",
     description: "Behavioral genetics explained: twin and adoption studies, heritability, gene-environment interplay, polygenic scores, and what the findings do not mean.",

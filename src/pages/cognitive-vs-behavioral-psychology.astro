@@ -1,0 +1,346 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "core-difference", label: "The core difference" },
+  { id: "behavioral-focus", label: "What behavioral psychology studies" },
+  { id: "cognitive-focus", label: "What cognitive psychology studies" },
+  { id: "behaviorism-history", label: "How behaviorism started" },
+  { id: "cognitive-revolution", label: "The cognitive revolution" },
+  { id: "methods", label: "How their methods differ" },
+  { id: "strengths-limits", label: "Strengths and limits" },
+  { id: "where-they-meet", label: "Where the schools meet" },
+];
+
+const takeaways = [
+  "Behavioral psychology explains action through observable behavior, environment, and learning history. Cognitive psychology explains action through mental processes such as attention, memory, interpretation, and problem solving.",
+  "John B. Watson set out the behaviorist program in 1913, Ivan Pavlov supplied classical conditioning, and B. F. Skinner built the operant account in The Behavior of Organisms (1938) and Science and Human Behavior (1953).",
+  "George Miller (1956) showed that immediate memory holds about seven items, plus or minus two, and Ulric Neisser's Cognitive Psychology (1967) gave the cognitive school its name and shape.",
+  "The sharpest test is what each school treats as data. Behaviorists measure responses and their consequences. Cognitive psychologists infer internal processes from performance on controlled tasks.",
+  "Neither school won outright. Albert Bandura's Social Learning Theory (1977) put observation, expectation, and self-belief inside learning, and modern practice usually draws on both traditions.",
+  "Cognitive behavioral work is a later meeting point, not a third name for either school. Our separate guide covers that combined approach on its own page.",
+];
+
+const faqs = [
+  {
+    q: "What is the main difference between cognitive and behavioral psychology?",
+    a: "Behavioral psychology studies observable behavior and how environment and consequences shape it. Cognitive psychology studies mental processes such as attention, memory, language, and reasoning. One starts from what a person does. The other starts from how a person processes information before, during, and after acting."
+  },
+  {
+    q: "Who founded behavioral psychology and cognitive psychology?",
+    a: "Behavioral psychology is usually traced to John B. Watson's 1913 behaviorist manifesto, with Ivan Pavlov's conditioning work and B. F. Skinner's operant research giving it experimental depth. Cognitive psychology took its name from Ulric Neisser's 1967 book Cognitive Psychology, after George Miller's 1956 work on memory limits."
+  },
+  {
+    q: "Do behaviorists deny that thoughts exist?",
+    a: "The strict early behaviorists set thoughts aside as scientific data because thoughts could not be observed directly. Skinner's later radical behaviorism was subtler: private events such as thinking were real behavior, but they still needed explanation through learning history rather than serving as unexamined causes of action."
+  },
+  {
+    q: "What does cognitive psychology study that behaviorism ignored?",
+    a: "Cognitive psychology studies perception, attention, memory, language, reasoning, problem solving, and decision making. Early behaviorism treated those processes as a black box between stimulus and response. Cognitive researchers opened the box by designing tasks whose errors, speed, and patterns revealed how information is handled."
+  },
+  {
+    q: "Is cognitive behavioral psychology the same as cognitive psychology?",
+    a: "No. Cognitive psychology is a broad school and research field covering how the mind processes information. Cognitive behavioral psychology usually refers to applied approaches that combine attention to thoughts with attention to behavior and learning. The combined approach has its own history and techniques, covered separately on this site."
+  },
+  {
+    q: "Which approach is better, cognitive or behavioral?",
+    a: "Neither is better in general. Behavioral methods are strong when a clear behavior needs measuring and changing through cues and consequences. Cognitive methods are strong when interpretation, memory, or expectation drives the problem. Most modern researchers and practitioners combine both, because action and thinking influence each other."
+  },
+];
+
+const sources = [
+  { label: "Watson, J. B. (1913). Psychology as the behaviorist views it. Psychological Review, 20(2), 158-177", href: "https://doi.org/10.1037/h0074428" },
+  { label: "Skinner, B. F. (1938). The Behavior of Organisms: An Experimental Analysis. Appleton-Century; and Skinner, B. F. (1953). Science and Human Behavior. Macmillan", href: "https://www.encyclopedia.com/people/medicine/psychology-and-psychiatry-biographies/burrhus-frederic-skinner" },
+  { label: "Miller, G. A. (1956). The magical number seven, plus or minus two: Some limits on our capacity for processing information. Psychological Review, 63(2), 81-97", href: "https://doi.org/10.1037/h0043158" },
+  { label: "Neisser, U. (1967). Cognitive Psychology. Appleton-Century-Crofts", href: "https://doi.org/10.4324/9781315736174" },
+  { label: "Bandura, A. (1977). Social Learning Theory. Prentice Hall, summarized in EBSCO Research Starters, Social learning according to Albert Bandura", href: "https://www.ebsco.com/research-starters/psychology/social-learning-according-albert-bandura/" },
+];
+
+const related = [
+  { title: "Cognitive Behavioral Psychology: Thoughts Shape Behavior", href: "/cognitive-behavioral-psychology/", description: "The combined approach where thoughts, feelings, and behavior influence each other, with its history and core ideas." },
+  { title: "Classical vs Operant Conditioning: Key Differences", href: "/classical-vs-operant-conditioning/", description: "Pavlov vs Skinner, stimulus pairing vs consequences, with a differences table and worked examples." },
+  { title: "Social Learning Theory: How We Learn by Watching Others", href: "/social-learning-theory/", description: "Bandura's account of observational learning, and why watching a model changes behavior without direct reinforcement." },
+];
+---
+
+<ArticleLayout
+  title="Cognitive vs Behavioral Psychology: Key Differences"
+  description="Cognitive vs behavioral psychology explained side by side: founders, view of mind, methods, key concepts, therapy roots, strengths, limits, and exam traps."
+  date="2026-12-26"
+  heroImage="/images/hero-cognitive-vs-behavioral-psychology.webp"
+  heroAlt="Glowing purple gears and a network of connected nodes rising from an open blank book, beside a brass lever box, a dish of gold reward tokens, and a hand bell"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="One school watches what people do. The other asks what happens in the mind between a stimulus and a response. I compare cognitive and behavioral psychology head to head: founders, view of mind, methods, key concepts, and where each one runs into its limits."
+  figcaption="Illustration: purple gears and a node network above an open book, beside a brass lever box and reward tokens. Cognitive psychology studies mental processes; behavioral psychology studies observable behavior and its consequences."
+  disclaimer="This article is educational content about two schools of psychology and their history. It is not a substitute for professional advice, diagnosis, or treatment, and it does not recommend a therapy for any individual reader."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Cognitive vs Behavioral Psychology" }]}
+  related={related}
+>
+  <p>
+    Cognitive vs behavioral psychology is a comparison between two answers to one question: where
+    should a science of people look for its explanations? Behavioral psychology looks at observable
+    behavior, the environment around it, and the learning history that shaped it. Cognitive
+    psychology looks at mental processes: perception, attention, memory, language, and reasoning.
+    Students often blur the two because both talk about learning, and because a later combined
+    approach carries both names. This page keeps the schools separate and compares them directly.
+    Where the combined approach matters, I point to our guide on
+    <a href="/cognitive-behavioral-psychology/">cognitive behavioral psychology</a> instead of
+    repeating it here.
+  </p>
+
+  <h2 id="core-difference">What Is the Difference in Cognitive vs Behavioral Psychology?</h2>
+  <p>
+    Behavioral psychology explains behavior through environment, conditioning, and consequences, and
+    it treats observable action as the proper data for science. Cognitive psychology explains
+    behavior through mental processes such as attention, memory, and interpretation, which it
+    infers from performance. One school starts outside the person. The other starts with the
+    processing in between.
+  </p>
+  <p>
+    A single example shows the split. A student avoids speaking in class. A behavioral account asks
+    what happened the last few times she spoke: laughter from classmates, a sharp correction, relief
+    when she stayed silent. Silence was reinforced, so silence grew. A cognitive account asks what
+    she expects and notices: she predicts ridicule, remembers one bad moment in detail, and reads
+    neutral faces as mocking. Both accounts can be true at once. They differ in what they measure
+    first and what they try to change first.
+  </p>
+  <p>
+    Here is the comparison in one table. Read it by rows, because each row is a place where exam
+    questions like to test whether you actually know which school is which.
+  </p>
+  <div class="table-wrap"><table class="data-table">
+    <thead><tr><th scope="col">Feature</th><th scope="col">Behavioral psychology</th><th scope="col">Cognitive psychology</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Main focus</th><td>Observable behavior and how environment shapes it</td><td>Mental processes: attention, memory, language, reasoning</td></tr>
+      <tr><th scope="row">Key founders and figures</th><td>John B. Watson, Ivan Pavlov, B. F. Skinner</td><td>George Miller, Ulric Neisser, and later memory and language researchers</td></tr>
+      <tr><th scope="row">View of mind</th><td>Early behaviorists set mind aside as data; Skinner treated thinking as private behavior to be explained</td><td>Mind as an information-processing system whose operations can be inferred and modeled</td></tr>
+      <tr><th scope="row">Typical methods</th><td>Conditioning experiments, direct observation, measuring response rates before and after consequences change</td><td>Controlled tasks measuring accuracy, reaction time, errors, and recall patterns</td></tr>
+      <tr><th scope="row">Key concepts</th><td>Classical conditioning, operant conditioning, reinforcement, punishment, extinction</td><td>Working memory, schemas, attention limits, encoding, retrieval, mental representation</td></tr>
+      <tr><th scope="row">Therapy offshoots</th><td>Behavior modification and applied behavior analysis, built on changing cues and consequences</td><td>Cognitive approaches that examine interpretation and belief; combined with behavioral work in later practice</td></tr>
+      <tr><th scope="row">Strengths</th><td>Precise measurement, clear cause and effect, methods that work without asking people to report inner states</td><td>Explains memory, language, planning, and expectation, which conditioning alone handles poorly</td></tr>
+      <tr><th scope="row">Limits</th><td>Struggles with language, insight, and learning that happens without direct reinforcement</td><td>Mental processes are inferred, not seen, so models can outrun the evidence if tasks are weak</td></tr>
+    </tbody>
+  </table></div>
+  <p>
+    Notice the therapy row, because it causes the most confusion. Therapy offshoots are descendants
+    of the schools, not the schools themselves. A school is a way of explaining and researching.
+    A therapy is a way of helping. Keeping those levels apart will save you from most of the
+    standard mix-ups in this topic.
+  </p>
+
+  <h2 id="behavioral-focus">What Does Behavioral Psychology Focus On?</h2>
+  <p>
+    Behavioral psychology focuses on observable behavior and the conditions that produce it: the cues
+    before an action, the action itself, and the consequences after it. Its central claim is that
+    learning through association and consequence explains a large share of what people and animals
+    do, without needing to guess at hidden mental states.
+  </p>
+  <p>
+    Two learning processes carry most of the weight. In classical conditioning, a neutral signal
+    gains power by predicting something that already matters, the way Pavlov's signal came to
+    predict food. In operant conditioning, behavior changes because of what follows it: outcomes
+    that reward an action make it more likely, and outcomes that punish it make it less likely.
+    Our comparison of
+    <a href="/classical-vs-operant-conditioning/">classical vs operant conditioning</a> works
+    through that boundary in detail, and our page on
+    <a href="/reinforcement/">reinforcement</a> covers the consequence side on its own.
+  </p>
+  <p>
+    The discipline of the school is measurement. A behaviorist wants a behavior defined clearly
+    enough that two observers count the same thing, a baseline rate, and a change in conditions
+    that moves the rate. That habit is why behavioral methods travel so well into classrooms,
+    workplaces, animal training, and habit change. Our overview of
+    <a href="/what-is-behavioral-psychology/">what behavioral psychology is</a> sets out the wider
+    field, and the
+    <a href="/behavioral-perspective-psychology/">behavioral perspective</a> page covers its place
+    among the other perspectives in psychology.
+  </p>
+  <p>
+    I find the behavioral question useful even outside strict behaviorism: what is this behavior
+    earning, and what cues set it off? Asked honestly, that question explains a surprising amount
+    of daily life, from phone checking to procrastination. It is not the whole explanation. It is
+    often the part you can measure and change first, which is exactly why the school has lasted.
+  </p>
+
+  <h2 id="cognitive-focus">What Does Cognitive Psychology Focus On?</h2>
+  <p>
+    Cognitive psychology focuses on mental processes: how people perceive, attend, remember, use
+    language, reason, solve problems, and decide. It treats the mind as a system that takes in
+    information, transforms it, stores it, and uses it later. Those operations cannot be seen
+    directly, so researchers infer them from carefully designed tasks.
+  </p>
+  <p>
+    The inference is more disciplined than it sounds. If people recall the first and last items in a
+    list better than the middle ones, that pattern says something about how memory is organized. If
+    a task slows down when two demands compete, that slowdown measures a limit on attention. Errors
+    are data too: the specific way people misremember a story reveals the schemas they used to
+    rebuild it. Cognitive psychology lives on patterns like these, not on asking people to
+    introspect and trusting the report.
+  </p>
+  <p>
+    Representation is the idea that separates the school most clearly from behaviorism. A cognitive
+    psychologist is comfortable saying a person carries a mental map, an expectation, or a belief
+    that guides action even when nothing in the present environment rewards that action. A chess
+    player sees a board pattern, a driver expects the road to curve, a student expects to fail.
+    The expectation does causal work. Behaviorism, in its strict form, had no comfortable place
+    for that claim, and the discomfort helped start a new school.
+  </p>
+
+  <h2 id="behaviorism-history">How Did Behaviorism Start?</h2>
+  <p>
+    Behaviorism started as a revolt against introspection. In 1913 John B. Watson argued that
+    psychology should be an objective experimental science of behavior, aimed at prediction and
+    control, with no essential role for studying consciousness. Ivan Pavlov's conditioning research
+    and B. F. Skinner's operant work then gave the program its experimental machinery.
+  </p>
+  <p>
+    Watson's paper, Psychology as the behaviorist views it (1913), is worth reading in the original
+    because its confidence still startles. He wanted psychology to discard reference to
+    consciousness and build on what could be observed and measured, in animals and humans alike.
+    Against the introspection of his day, where trained observers reported their own mental
+    contents and laboratories disagreed, the demand for public data was a serious scientific move,
+    not a stunt.
+  </p>
+  <p>
+    Pavlov supplied the first great learning mechanism. His dogs learned that a signal predicted
+    food, and the signal alone began to produce salivation. The lesson generalized far beyond
+    dogs: emotional responses, fears, and cravings can become attached to cues that predict them.
+    Anyone who has felt tense at a dentist's drill sound has lived inside Pavlov's finding.
+  </p>
+  <p>
+    Skinner then built the second mechanism and the school's mature form. The Behavior of Organisms
+    (1938) presented his experimental analysis of operant behavior, and Science and Human Behavior
+    (1953) extended the account to everyday human action. Skinner was not the cartoon figure of
+    textbooks. He did not claim people have no inner life. He claimed inner events are behavior
+    too, shaped by the same history, and that explaining action by pointing at an unexamined inner
+    cause stops the science too early. You can disagree with him, and many did, but disagree with
+    the real position.
+  </p>
+
+  <h2 id="cognitive-revolution">How Did the Cognitive Revolution Change Psychology?</h2>
+  <p>
+    The cognitive revolution brought mental processes back into scientific psychology, this time with
+    experiments instead of introspection. George Miller (1956) showed that immediate memory holds
+    about seven items, plus or minus two, and Ulric Neisser's Cognitive Psychology (1967) gathered
+    perception, attention, memory, and thinking under one name.
+  </p>
+  <p>
+    Miller's paper is a good example of the new style. He reviewed evidence that people can hold
+    only a small number of items in immediate memory, roughly seven, and that grouping items into
+    chunks stretches what the limit allows. A phone number is easier as grouped digits than as one
+    long string for exactly this reason. The claim was about an internal capacity, something
+    strict behaviorism would not discuss, yet it was pinned to measurable performance. That
+    combination, mental process plus hard measurement, is the cognitive school in miniature.
+  </p>
+  <p>
+    Neisser's 1967 book did for the cognitive school what Watson's manifesto did for behaviorism: it
+    named the territory and argued the pieces belonged together. Perception was not passive
+    recording, on his account. People actively construct what they see and remember, using stored
+    knowledge to fill gaps. Once that active, constructive picture is accepted, a pure stimulus
+    and response account looks too thin, because the same stimulus plainly produces different
+    behavior in people with different knowledge and expectations.
+  </p>
+  <p>
+    Language pressed the point further. Children produce sentences they have never heard and could
+    not have been reinforced for, which sat badly with a strict conditioning account of verbal
+    behavior. Planning, insight, and learning by watching others pressed it too. The cognitive
+    revolution was not one experiment. It was a pile of findings that needed mental representation
+    to make sense, arriving just as computing gave psychologists a working metaphor for information
+    processing.
+  </p>
+
+  <h2 id="methods">How Do Their Research Methods Differ?</h2>
+  <p>
+    Behavioral methods change the environment and watch behavior move: pair a signal, alter a
+    consequence, remove a reward, and measure the response rate. Cognitive methods set tasks that
+    expose processing: recall lists, judge stimuli under time pressure, solve problems aloud, and
+    read the limits from accuracy, speed, and error patterns.
+  </p>
+  <p>
+    The behavioral experiment is at its best when the behavior is countable and the conditions are
+    controllable. Presses per minute, homework completed, cigarettes smoked, minutes on task. Change
+    one condition, hold the rest steady, and the graph tells you whether the condition mattered.
+    Skinner's cumulative recorders made this visible in a single rising line whose slope was the
+    rate of behavior. Few methods in psychology match that clarity when the question fits it.
+  </p>
+  <p>
+    The cognitive experiment is at its best when the interesting event is invisible and must be
+    cornered. Reaction time is the classic tool: if one version of a task takes measurably longer
+    than another, the extra time marks an extra mental operation. Memory tasks work the same way,
+    separating what was stored from what can be retrieved with the right cue. The risk is building
+    elaborate models on thin tasks, which is why good cognitive work varies the task and checks
+    that the same process shows up across designs.
+  </p>
+  <p>
+    Both schools, at their best, share a virtue the caricatures miss: they distrust loose talk.
+    The behaviorist asks, what exactly did the person do, and how often? The cognitive psychologist
+    asks, what operation would produce exactly this pattern of speed and error? A student who can
+    ask both questions reads psychology better than a student loyal to either camp.
+  </p>
+
+  <h2 id="strengths-limits">What Are the Strengths and Limits of Each School?</h2>
+  <p>
+    Behavioral psychology is strongest where behavior is clear, countable, and tied to cues and
+    consequences: habits, classroom routines, animal training, and skill practice. Cognitive
+    psychology is strongest where memory, language, expectation, and interpretation drive the
+    outcome. Each school is weakest exactly where the other is strong, which is why the field
+    merged more than it chose.
+  </p>
+  <p>
+    Consider habit change, where the behavioral account earns its keep. A habit runs on a cue, a
+    routine, and a payoff, and changing any of the three changes the behavior. Our guide to
+    <a href="/habit-formation/">habit formation</a> follows that logic through the research. A
+    purely cognitive plan, deciding firmly and thinking differently, often fails against a strong
+    cue and an immediate reward, and behavioral psychology explains why with embarrassing accuracy.
+  </p>
+  <p>
+    Now consider the opposite case. Two people receive the same critical email. One shrugs and
+    replies. The other replays it all night. The stimulus is identical and the consequence history
+    may be similar, yet the behavior splits. Interpretation does the splitting: what each person
+    believes the message means about them. Cognitive psychology was built for that gap, and
+    behavioral accounts that refuse to discuss interpretation have to work hard to cover it.
+  </p>
+  <p>
+    The honest verdict is that the schools describe different levels of the same person. Learning
+    history shapes what the mind expects, and expectations shape which consequences a person
+    notices and seeks. Treating the comparison as a contest with one winner is the exam trap. The
+    better answer names what each school explains well, what it handles badly, and what evidence
+    forced each one to change.
+  </p>
+
+  <h2 id="where-they-meet">Where Do the Two Schools Meet Today?</h2>
+  <p>
+    The schools meet wherever learning plainly involves expectation and observation. Albert Bandura's
+    Social Learning Theory (1977) argued that people learn by watching models, that expectations
+    and self-belief decide whether learned behavior is performed, and that person, behavior, and
+    environment influence each other. That is a bridge with traffic in both directions.
+  </p>
+  <p>
+    Bandura's work is the cleanest bridge to study first, because it grew out of learning research
+    and then refused to stay inside strict behaviorism. Children who watched an aggressive model
+    imitated the aggression without being reinforced for it step by step. Learning had happened
+    through observation and memory, the cognitive side, while performance still depended on expected
+    consequences, the behavioral side. Our page on
+    <a href="/social-learning-theory/">social learning theory</a> follows that argument in full.
+  </p>
+  <p>
+    Applied work built a second bridge. Aaron Beck and Albert Ellis, working in the same broad era,
+    developed approaches that treated thoughts as a proper target of change alongside behavior.
+    That combined tradition is a topic of its own, with its own methods and evidence, so I will not
+    compress it into this comparison. If that is what you came for, read our guide to
+    <a href="/cognitive-behavioral-psychology/">cognitive behavioral psychology</a>, which covers
+    the combined loop and its techniques properly.
+  </p>
+  <p>
+    For study purposes, hold the boundary this way. If an explanation runs through cues,
+    conditioning, and consequences, it is behavioral. If it runs through attention, memory,
+    representation, and interpretation, it is cognitive. If it deliberately runs through both,
+    someone has built a bridge, and naming the bridge, Bandura in learning theory or the combined
+    applied tradition, is usually the mark of a strong answer.
+  </p>
+</ArticleLayout>
