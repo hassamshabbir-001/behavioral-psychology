@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { articles } from '../../data/articles';
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://behavioralpsychology.pro/author/warda-ali/#webpage",
+      "url": "https://behavioralpsychology.pro/author/warda-ali/",
+      "name": "Warda Ali | Psychologist and Reviewer",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://behavioralpsychology.pro/author/warda-ali/#person",
+        "name": "Warda Ali",
+        "url": "https://behavioralpsychology.pro/author/warda-ali/",
+        "jobTitle": "Psychologist and Reviewer",
+        "description": "Warda Ali is a psychologist and expert reviewer for Behavioral Psychology, checking psychological claims, assessment and psychometrics content, and research methods and statistics against cited evidence.",
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Sargodha" },
+        "hasCredential": [
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MPhil in Psychology" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "BS in Psychology" }
+        ],
+        "knowsAbout": ["Psychological assessment", "Psychometrics", "Research methods", "Statistics", "Workplace and organisational psychology"]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://behavioralpsychology.pro/" },
+        { "@type": "ListItem", "position": 2, "name": "Reviewer", "item": "https://behavioralpsychology.pro/author/warda-ali/" },
+        { "@type": "ListItem", "position": 3, "name": "Warda Ali", "item": "https://behavioralpsychology.pro/author/warda-ali/" }
+      ]
+    }
+  ]
+};
+---
+<BaseLayout title="Warda Ali | Psychologist and Reviewer" description="Warda Ali is a psychologist with an MPhil in Psychology from the University of Sargodha. She reviews behavioral psychology guides for Behavioral Psychology." jsonLd={schema}>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="/">Home</a> &gt; <span>Reviewer</span></p>
+      <p class="kicker">Psychologist and expert reviewer</p>
+      <h1>Warda Ali</h1>
+      <p>Psychologist, MPhil in Psychology. Warda Ali reviews educational content for Behavioral Psychology, checking psychological claims, assessment and psychometrics content, and research methods and statistics against the evidence behind them, within her documented areas of expertise.</p>
+    </div>
+  </section>
+  <section class="page-body">
+    <div class="wrap">
+      <div class="prose">
+        <div class="disclaimer-box" role="note">
+          <strong>Expert reviewer.</strong> MPhil Psychology, University of Sargodha. BS Psychology, University of Sargodha. Review scope: psychological assessment, psychometrics, research methods and statistics. Educational content only.
+        </div>
+        <h2>Professional profile</h2>
+        <p>Warda Ali is a psychologist with an MPhil in Psychology from the University of Sargodha. Her specialisation is workplace and organisational psychology: how social mindfulness, workplace autonomy and daily emotion regulation shape productivity and psychological wellbeing in remote and flexible workers. Her research training covers quantitative and qualitative methods, advanced statistics and SPSS, psychological assessment and psychometrics.</p>
+        <p>Her clinical exposure comes from a supervised hospital placement in Sargodha, where she conducted DSM-based psychological assessments and psychometric testing and provided supportive counselling under supervision. That placement was supervised training experience, and this profile presents it as exactly that.</p>
+        <h2>Review scope and verification</h2>
+        <p>Her review covers the accuracy of psychological claims, assessment and psychometrics content, and research methods in educational guides, checked against the sources each guide cites. It stays within her documented areas: psychological assessment and psychometrics, and research methods and statistics.</p>
+        <p>Reviewing educational content is not clinical supervision. The reviewer does not provide diagnoses, therapy or case-specific advice through this publication. Pakistan has no statutory licensing or registration body for psychologists, and no professional registration is claimed on this profile.</p>
+        <p><a href="/editorial-standards/">Review the editorial standards</a> or <a href="/author/hassam-shabbir/">meet the author</a>.</p>
+        <h2>Areas of focus</h2>
+        <ul>
+          <li><strong>Workplace and organisational psychology:</strong> social mindfulness, workplace autonomy, emotion regulation, productivity and psychological wellbeing.</li>
+          <li><strong>Psychological assessment and psychometrics:</strong> DSM-based assessment and psychometric testing, and what test scores can and cannot support.</li>
+          <li><strong>Research methods and statistics:</strong> quantitative and qualitative research design, advanced statistics and SPSS analysis.</li>
+          <li><strong>Wellbeing in working life:</strong> emotion regulation, grit and academic procrastination.</li>
+        </ul>
+        <h2>Role on this publication</h2>
+        <p>Warda Ali reviews educational guides on this publication as a psychologist independent of the writing process. Her role is to test whether the psychological claims, assessment content and research methods in a guide are accurate, sourced and stated within their limits.</p>
+        <ul>
+          <li>Check psychological claims against the sources and evidence the page cites.</li>
+          <li>Check assessment and psychometrics content for accuracy and visible limits.</li>
+          <li>Check research methods and statistics descriptions against standard practice.</li>
+          <li>Flag conclusions that state more than the underlying study supports.</li>
+        </ul>
+        <h2>Education and training</h2>
+        <ul>
+          <li><strong>MPhil in Psychology, University of Sargodha (2023 to 2025).</strong> Research on social mindfulness, workplace autonomy, productivity and psychological wellbeing in remote full-time and flexible workers.</li>
+          <li><strong>BS in Psychology, University of Sargodha (2019 to 2023).</strong> Research on grit personality, parenting styles and academic procrastination among emerging adults.</li>
+          <li><strong>Selected MPhil coursework:</strong> Psychological Assessment; Advanced Clinical Psychology; Clinical Psychodiagnosis; Developmental Psychopathology; Clinical Psychotherapies; Advanced Statistics and SPSS; Qualitative and Quantitative Research Methods; Contemporary Issues in Psychology.</li>
+        </ul>
+        <h2>Research</h2>
+        <p>Her MPhil thesis compared remote full-time employees with flexible workers, using quantitative methods and statistical analysis in SPSS. Her BS thesis examined how grit personality shapes the relationship between parenting styles and academic procrastination among emerging adults.</p>
+        <h2>Clinical exposure</h2>
+        <p>From July to September 2022, Warda Ali completed a three-month volunteer placement as a clinical psychology volunteer at Ibrahim Hospital, Sargodha, under the supervision of Miss Nabiha Masroor. The placement covered DSM-based psychological assessments, psychometric testing, supportive counselling for hospital patients and assistance with psychotherapeutic interventions, all under supervision. This was supervised training exposure during her studies, not independent clinical practice.</p>
+        <h2>Reviewed articles</h2>
+        <p>Guides reviewed by Warda Ali on Behavioral Psychology:</p>
+        <ul>
+          {articles.slice(0, 12).map((a) => <li><a href={a.href}>{a.title}</a></li>)}
+        </ul>
+        <p><a href="/blog/">Browse all articles</a></p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

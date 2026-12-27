@@ -62,6 +62,7 @@ const jsonLd = {
       "image": new URL(heroImage, site).href,
       "datePublished": date,
       "dateModified": updated ?? date,
+      "reviewedBy": { "@type": "Person", "@id": site + "/author/warda-ali/#person", "name": "Warda Ali", "url": site + "/author/warda-ali/", "jobTitle": "Psychologist and Reviewer" },
       "author": { "@type": "Person", "@id": site + "/author/hassam-shabbir/#person", "name": "Hassam Shabbir", "url": site + "/author/hassam-shabbir/", "jobTitle": "Psychologist, Writer and Author", "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Sargodha" }, "hasCredential": { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "B.S. in Psychology" } },
       "publisher": { "@type": "Organization", "name": "Behavioral Psychology", "url": site + "/" },
       "mainEntityOfPage": { "@id": pageUrl + "#webpage" }
@@ -204,6 +205,7 @@ const jsonLd = {
         </a>
         <dl class="article-dates">
           <div><dt>Published</dt><dd>{prettyDate}</dd></div>
+          <div><dt>Reviewed by</dt><dd><a href="/author/warda-ali/">Warda Ali</a></dd></div>
           <div><dt>Evidence reviewed</dt><dd>{prettyUpdated}</dd></div>
         </dl>
         <a class="article-process" href="/editorial-standards/">How we research <span aria-hidden="true">→</span></a>
@@ -266,6 +268,15 @@ const jsonLd = {
               <a href="/author/hassam-shabbir/">Review author background <span aria-hidden="true">→</span></a>
             </div>
           </aside>
+          <aside class="article-author-card" aria-label="Expert review">
+            <div>
+              <p>EXPERT REVIEW</p>
+              <h2>Reviewed by Warda Ali</h2>
+              <p>Warda Ali, psychologist with an MPhil in Psychology from the University of Sargodha, reviewed the psychological claims, assessment and psychometrics content, and research methods on this page against the cited sources, within her documented areas of expertise. Educational content only.</p>
+              <a href="/author/warda-ali/">Reviewer profile <span aria-hidden="true">→</span></a>
+            </div>
+          </aside>
+          
           {related.length > 0 && (
             <aside class="article-next" aria-label="Continue learning">
               <p>CONTINUE LEARNING</p>
