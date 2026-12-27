@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "behavioral-health-psychology",
+    title: "Behavioral Health Psychology: Careers and Training",
+    description: "Behavioral health psychology explained: what the field covers, health vs behavioral health, where specialists work, training routes, pay, and career fit.",
+    date: "2026-12-27",
+    image: "/images/hero-behavioral-health-psychology.webp",
+    imageAlt: "A glowing purple heart and brain connected by a network of nodes above an open blank book on a wooden desk, beside a stethoscope and a potted plant",
+    href: "/behavioral-health-psychology/",
+    kicker: "Careers",
+  },
+  {
     slug: "cognitive-vs-behavioral-psychology",
     title: "Cognitive vs Behavioral Psychology: Key Differences",
     description: "Cognitive vs behavioral psychology explained side by side: founders, view of mind, methods, key concepts, therapy roots, strengths, limits, and exam traps.",

@@ -1,0 +1,343 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "what-it-is", label: "What the field covers" },
+  { id: "terms", label: "Behavioral health vs health psychology" },
+  { id: "history", label: "How the field started" },
+  { id: "what-specialists-do", label: "What specialists do" },
+  { id: "where-they-work", label: "Where they work" },
+  { id: "training", label: "Training routes" },
+  { id: "pay-outlook", label: "Pay and outlook" },
+  { id: "fit", label: "Who the career fits" },
+];
+
+const takeaways = [
+  "Behavioral health psychology studies how behavior, thoughts, emotions, and social conditions affect physical health, illness, and recovery, and it applies that knowledge inside health care.",
+  "The terms overlap in everyday use. Behavioral health is the broad umbrella for mental health and substance use care. Health psychology is the APA Division 38 specialty, and clinical health psychology is its recognized practice specialty.",
+  "George Engel proposed the biopsychosocial model in Science in 1977. Joseph Matarazzo defined health psychology and behavioral health for the new field in 1980.",
+  "Specialists work in hospitals, integrated primary care, pain and rehabilitation services, universities, public health, and industry roles in behavior change.",
+  "Independent practice as a psychologist requires a doctorate, supervised training, and a state license. A master's degree can lead to behavioral health roles that do not carry the psychologist title.",
+  "The Bureau of Labor Statistics put the median wage for psychologists at $94,310 in May 2024, with 6 percent growth projected from 2024 to 2034. It does not publish a separate health psychologist figure.",
+];
+
+const faqs = [
+  {
+    q: "What is behavioral health psychology?",
+    a: "Behavioral health psychology is the study and application of how behavior, thoughts, emotions, and social conditions affect physical health and illness. In practice it sits close to health psychology and behavioral medicine: helping people prevent illness, manage chronic conditions, stick with treatment, and recover well."
+  },
+  {
+    q: "Is behavioral health the same as health psychology?",
+    a: "Not quite. Behavioral health is a broad umbrella term covering mental health and substance use services. Health psychology is a defined specialty of psychology, organized in APA Division 38, the Society for Health Psychology. Clinical health psychology is the recognized practice specialty within that field."
+  },
+  {
+    q: "What degree do you need to work in behavioral health psychology?",
+    a: "To practice independently as a psychologist you need a doctoral degree, supervised clinical training including internship, the licensing exam, and a state license. Master's degrees can lead to behavioral health counselor, health coach, research, and program roles, with scope set by the credential and state rules."
+  },
+  {
+    q: "Where do behavioral health psychologists work?",
+    a: "Common settings include hospitals and academic medical centers, integrated primary care clinics, pain, oncology, transplant, and rehabilitation services, universities, public health agencies, and private practice. Industry roles in digital health and wellness programs have grown as employers hire behavior change expertise."
+  },
+  {
+    q: "How much do health psychologists earn?",
+    a: "There is no separate official figure. The Bureau of Labor Statistics reported a median annual wage of $94,310 for psychologists overall in May 2024, and $95,830 for clinical and counseling psychologists. Setting, region, experience, and board certification move individual pay well above or below those medians."
+  },
+  {
+    q: "Is behavioral health psychology a good career?",
+    a: "It suits people who want psychology inside medicine: team-based work, chronic illness, prevention, and measurable behavior change. The honest costs are long doctoral training for independent practice, emotionally demanding clinical work, and competition for funded hospital and academic posts. Master's routes enter the field faster with narrower scope."
+  },
+];
+
+const sources = [
+  { label: "American Psychological Association. Clinical Health Psychology: recognized specialty definition, updated May 2022. Health as the confluence of psychological, social, cultural, and biological factors", href: "https://www.apa.org/ed/graduate/specialize/health.html" },
+  { label: "Engel, G. L. (1977). The need for a new medical model: A challenge for biomedicine. Science, 196(4286), 129-136", href: "https://doi.org/10.1126/science.847460" },
+  { label: "Matarazzo, J. D. (1980). Behavioral health and behavioral medicine: Frontiers for a new health psychology. American Psychologist, 35(9), 807-817", href: "https://doi.org/10.1037/0003-066X.35.9.807" },
+  { label: "American Psychological Association Dictionary of Psychology. Clinical health psychology, updated April 19, 2018: biopsychosocial theory applied to physical health and medical conditions", href: "https://dictionary.apa.org/clinical-health-psychology" },
+];
+
+const related = [
+  { title: "How to Become a Behavioral Psychologist: Steps & Timeline", href: "/how-to-become-a-behavioral-psychologist/", description: "Licensed psychologist vs BCBA routes, degree steps, supervised training, exams, and timeline." },
+  { title: "Behavioral Psychology Careers: Roles, Pay and Outlook", href: "/careers/", description: "Career paths across research, education, business, and health, with dated BLS pay and outlook figures." },
+  { title: "Habit Formation in Behavioral Psychology: How It Works", href: "/habit-formation/", description: "Cue, routine, reward, automaticity research, and how to build or break a habit." },
+];
+---
+
+<ArticleLayout
+  title="Behavioral Health Psychology: Careers and Training"
+  description="Behavioral health psychology explained: what the field covers, health vs behavioral health, where specialists work, training routes, pay, and career fit."
+  date="2026-12-27"
+  heroImage="/images/hero-behavioral-health-psychology.webp"
+  heroAlt="A glowing purple heart and brain connected by a network of nodes above an open blank book on a wooden desk, beside a stethoscope and a potted plant"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="Behavioral health psychology is where psychology walks into the hospital and the primary care clinic. I explain what the field actually covers, how its name differs from health psychology, where specialists work, and what training each route really takes."
+  figcaption="Illustration: a glowing purple heart and brain connected above an open book, beside a stethoscope. Behavioral health psychology links behavior and mind with physical health."
+  disclaimer="This article is educational content about a field of psychology and its careers. It is not medical or mental health advice for any individual reader, and it does not replace care from a qualified professional."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Behavioral Health Psychology" }]}
+  related={related}
+>
+  <p>
+    Behavioral health psychology studies how behavior, thoughts, emotions, and social conditions
+    affect physical health, illness, and recovery, and it puts that knowledge to work inside health
+    care. If you searched the term while comparing careers or degree programs, you have probably
+    noticed the naming problem: behavioral health, health psychology, clinical health psychology,
+    and behavioral medicine all appear in the same brochures. This page untangles the terms, then
+    covers the work, the settings, the training routes, and the pay, so you can judge the career
+    with clear eyes. It sits inside the wider field explained in our guide to
+    <a href="/what-is-behavioral-psychology/">what behavioral psychology is</a>.
+  </p>
+
+  <h2 id="what-it-is">What Is Behavioral Health Psychology?</h2>
+  <p>
+    Behavioral health psychology examines how behavior, thinking, emotion, and social conditions
+    shape physical health and illness, then applies those findings in care. Its core questions are
+    practical: why people start or stop health habits, how stress and coping affect recovery, and
+    what helps patients follow demanding treatment plans over months and years.
+  </p>
+  <p>
+    Think of the problems where medicine alone runs out of road. A prescription only works if it
+    is taken. A rehabilitation plan only works if the exercises happen on the hard days. Sleep,
+    activity, eating, smoking, alcohol use, pain behavior, and appointment keeping all sit between
+    a diagnosis and an outcome. That in-between territory is where this field earns its keep, using
+    the learning principles this site covers elsewhere, from
+    <a href="/reinforcement/">reinforcement</a> to
+    <a href="/habit-formation/">habit formation</a>.
+  </p>
+  <p>
+    The American Psychological Association describes the practice specialty, clinical health
+    psychology, as work that promotes health and well-being and helps prevent, treat, and manage
+    illness and disability, seeing health as the meeting point of psychological, social, cultural,
+    and biological factors. That sentence is worth keeping. It tells you the field is not general
+    counseling moved into a hospital. It is psychology aimed at the behavior and experience side
+    of physical health.
+  </p>
+  <p>
+    I will be plain about the boundary, because career pages often blur it. Reading about this
+    field does not qualify anyone to advise a patient, and this page does not offer health advice
+    to individual readers. What it offers is a map: what the specialty is, who does it, and what
+    training stands behind the title. If you need care, the right door is a qualified professional
+    who knows your situation.
+  </p>
+
+  <h2 id="terms">How Do Behavioral Health and Health Psychology Differ?</h2>
+  <p>
+    Behavioral health is the broad umbrella for mental health and substance use care, used by
+    hospitals, insurers, and public agencies. Health psychology is a defined specialty of
+    psychology, organized through APA Division 38. Clinical health psychology is its recognized
+    practice specialty, and behavioral medicine is the wider interdisciplinary field around both.
+  </p>
+  <div class="table-wrap"><table class="data-table">
+    <thead><tr><th scope="col">Term</th><th scope="col">What it means</th><th scope="col">Who uses it</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Behavioral health</th><td>Umbrella for mental health and substance use services and wellbeing</td><td>Health systems, insurers, government, employers</td></tr>
+      <tr><th scope="row">Health psychology</th><td>Specialty studying psychological and behavioral processes in health and illness</td><td>APA Division 38, universities, researchers</td></tr>
+      <tr><th scope="row">Clinical health psychology</th><td>Recognized practice specialty applying that science with patients</td><td>Licensed psychologists, hospitals, ABPP board certification</td></tr>
+      <tr><th scope="row">Behavioral medicine</th><td>Interdisciplinary field joining behavioral and biomedical science</td><td>Medicine, psychology, public health, nursing, and others</td></tr>
+    </tbody>
+  </table></div>
+  <p>
+    The practical consequence shows up in job ads. A posting for a behavioral health specialist
+    might accept a master's degree in counseling or social work. A posting for a clinical health
+    psychologist expects a doctorate and a psychology license. Same building, same clinic corridor,
+    different scope and pay band. Before you fall for a program title, check which credential the
+    jobs you want actually require. Our
+    <a href="/careers/">behavioral psychology careers hub</a> maps those routes side by side.
+  </p>
+  <p>
+    Degree marketing adds its own fog. A master's program with behavioral health in the name can
+    be a sound route into counseling, care coordination, or program work. It does not make the
+    graduate a psychologist, because that title is protected by state licensing law in the United
+    States. Our guide to <a href="/degrees/">behavioral psychology degrees</a> compares levels by
+    end point, which is the only honest way to compare them.
+  </p>
+
+  <h2 id="history">How Did Behavioral Health Psychology Start?</h2>
+  <p>
+    The field took shape in the late 1970s. George Engel proposed the biopsychosocial model in
+    Science in 1977, challenging a purely biomedical view of illness. The APA created Division 38
+    for health psychology in 1978, and Joseph Matarazzo defined behavioral health and health
+    psychology for the new specialty in 1980.
+  </p>
+  <p>
+    Engel's argument still frames the work. A disease process sits inside a person, who sits inside
+    a family, a job, a culture, and a health system. Two patients with the same scan can recover
+    very differently depending on beliefs, support, money, and habits. A model that only sees the
+    scan will keep being surprised by outcomes. A biopsychosocial model expects those differences
+    and plans for them.
+  </p>
+  <p>
+    Matarazzo, the first president of the new division, gave health psychology its classic
+    definition in 1980: psychology's contribution to promoting and maintaining health, preventing
+    and treating illness, identifying the correlates of health and dysfunction, and improving the
+    health care system. Notice the last clause. From the start, this specialty claimed a role in
+    how care is organized, not only in how one patient feels.
+  </p>
+  <p>
+    The decades since filled in the machinery. Integrated primary care placed behavioral health
+    clinicians inside medical clinics for brief, focused visits. Pain, oncology, transplant, and
+    rehabilitation services built psychology into their teams. Board certification in clinical
+    health psychology, through the American Board of Professional Psychology, gave the specialty a
+    formal marker of advanced competence. The field you would enter now is established, team-based,
+    and still growing into primary care.
+  </p>
+
+  <h2 id="what-specialists-do">What Do Behavioral Health Psychology Specialists Do?</h2>
+  <p>
+    Specialists assess and support the behavior and experience side of medical care: coping with
+    chronic illness and pain, preparing for procedures, building treatment routines, changing
+    health habits, and helping families adjust. In integrated clinics they also consult with
+    physicians, screen for problems early, and run brief interventions inside medical visits.
+  </p>
+  <p>
+    A week in a hospital service might include a pre-transplant evaluation, a pain self-management
+    group, a consultation on a patient who has stopped eating after surgery, and a team meeting
+    about discharge planning. A week in primary care looks faster: short visits on sleep,
+    activity, mood, and medication routines, with warm hand-offs from physicians down the hall.
+    Both settings reward the same skills: clear assessment, plain language, and plans a real
+    person can follow.
+  </p>
+  <p>
+    Assessment in this field borrows the discipline of
+    <a href="/behavioral-assessment/">behavioral assessment</a>: define the behavior, measure a
+    baseline, find the cues and consequences holding it in place, then change the conditions.
+    Whether the target is missed medication doses or avoided rehabilitation exercises, the logic
+    is the same one this site traces from
+    <a href="/classical-vs-operant-conditioning/">classical and operant conditioning</a> onward.
+    Behavior changes when its conditions change, and specialists engineer those conditions.
+  </p>
+  <p>
+    Research and teaching fill the rest of many job descriptions. Health psychologists design
+    prevention programs, test behavior change interventions, study stress and immunity, and train
+    medical students in communication. If your interest leans toward questions more than caseloads,
+    that research track is real, and it usually runs through doctoral programs with strong methods
+    training. Our overview of
+    <a href="/applied-behavioral-psychology/">applied behavioral psychology</a> shows how the
+    applied branches divide the territory.
+  </p>
+
+  <h2 id="where-they-work">Where Do Specialists in This Field Work?</h2>
+  <p>
+    The main settings are hospitals and academic medical centers, integrated primary care clinics,
+    specialty services such as pain, oncology, and rehabilitation, universities, public health
+    agencies, and private practice. Digital health and employer wellness programs now hire behavior
+    change expertise too, often at master's level as well as doctoral.
+  </p>
+  <p>
+    Setting shapes the work more than the degree title does. Academic medical centers offer team
+    care, complex cases, teaching, and research time, with salaries and pace to match. Primary
+    care offers variety and prevention, with brief visits and a premium on speed. Private practice
+    offers autonomy and business risk in equal measure. Public health offers population reach:
+    one good program can shift habits across a whole community.
+  </p>
+  <p>
+    Geography matters, and career pages that hide this do readers no favor. Hospital and academic
+    posts cluster in metro areas with medical schools. Rural and smaller systems often have the
+    greater need and fewer funded posts, though integrated care and telehealth keep narrowing that
+    gap. Before choosing a program, look at where its graduates actually work, not only at the
+    specialty name on the brochure.
+  </p>
+  <p>
+    One more setting deserves a mention because students miss it: industry. Health technology
+    companies, insurers, and large employers hire people who understand behavior change to design
+    programs people actually use. Those roles value data skills and product sense alongside
+    psychology. They are not clinical practice, and they should not be sold as such, but for the
+    right graduate they are a genuine path.
+  </p>
+
+  <h2 id="training">What Training Does Behavioral Health Psychology Require?</h2>
+  <p>
+    Independent practice as a psychologist requires a doctoral degree in clinical, counseling, or
+    a related health service area, supervised training including a predoctoral internship, the
+    licensing examination, and a state license. Health specialization is built through coursework,
+    practica in medical settings, internship rotations, and often a postdoctoral fellowship.
+  </p>
+  <p>
+    The honest timeline is long. A bachelor's degree, then a doctorate that commonly takes five to
+    seven years including internship, then supervised postdoctoral hours where the state requires
+    them. Students who want the hospital specialty should choose programs with health psychology
+    faculty, medical center practica, and internship matches in health settings. Our guide to
+    <a href="/how-to-become-a-behavioral-psychologist/">how to become a behavioral psychologist</a>
+    lays out the steps and the parallel BCBA route, which serves a different population and should
+    not be confused with this specialty.
+  </p>
+  <p>
+    The master's route is shorter and narrower, and for many people it is the right trade.
+    Counseling, social work, public health, and health education degrees lead into behavioral
+    health teams as counselors, care managers, health coaches, and program specialists. Scope,
+    supervision, and title follow the credential. What a master's route cannot honestly promise
+    is independent practice as a psychologist. Programs that imply otherwise are telling you
+    something about themselves.
+  </p>
+  <p>
+    Whichever route you take, two habits separate strong candidates. First, get supervised
+    experience in medical settings early, because team-based care has its own language and pace.
+    Second, build measurement skills: baseline, follow-up, and honest outcome tracking. Behavioral
+    health runs on showing that change happened. Our
+    <a href="/degrees/phd-in-behavioral-psychology/">PhD in behavioral psychology guide</a> covers
+    doctoral program checks, and the
+    <a href="/cognitive-behavioral-psychology/">cognitive behavioral psychology</a> page explains
+    the approach family many health interventions draw on.
+  </p>
+
+  <h2 id="pay-outlook">What Are the Pay and Job Outlook?</h2>
+  <p>
+    No official series counts health psychologists alone. The Bureau of Labor Statistics reported
+    a median annual wage of $94,310 for psychologists overall in May 2024, with employment
+    projected to grow 6 percent from 2024 to 2034 and about 12,900 openings a year. Setting and
+    region move individual pay widely.
+  </p>
+  <p>
+    Read those figures the way an employer would. The median blends school, clinical, counseling,
+    industrial-organizational, and other psychologists. Clinical and counseling psychologists, the
+    group closest to this specialty, had a May 2024 median of $95,830 in BLS data. Hospital and
+    government settings tend to pay above private-practice medians early in a career, while
+    established specialty practice can out-earn salaried posts later. None of that is a promise
+    to any individual graduate.
+  </p>
+  <p>
+    The outlook story is steadier than the pay story. Integrated care keeps expanding the places
+    psychologists work, chronic disease keeps demand for behavior change support high, and an
+    aging population increases rehabilitation, pain, and caregiver work. Growth of 6 percent over
+    a decade is faster than the average occupation, in BLS terms, and openings also come from
+    retirements. Competition stays real for funded academic and hospital posts in popular cities.
+  </p>
+  <p>
+    Master's-level behavioral health roles pay less than doctoral psychologist roles and vary more
+    by credential and state. That gap is the financial shadow of the training gap: shorter route,
+    narrower scope, lower ceiling, earlier earnings. Run your own numbers with program cost,
+    years to license, and local job ads before deciding. Our
+    <a href="/careers/">careers hub</a> keeps the dated BLS figures in one place for that check.
+  </p>
+
+  <h2 id="fit">Who Does This Career Fit, and Who Should Skip It?</h2>
+  <p>
+    This career fits people who want psychology inside medicine: team work, chronic illness,
+    prevention, and behavior change they can measure. It fits poorly if you want only private,
+    long-term therapy, dislike medical settings and hierarchies, or need a short route to full
+    independent practice. Training length is the main honest cost.
+  </p>
+  <p>
+    Test the fit before the tuition. Volunteer or work in a hospital, clinic, or public health
+    program. Shadow an integrated care team if you can. Notice your reaction to illness, pain,
+    and loss at close range, because this specialty does not keep suffering at a distance. Notice
+    too whether you enjoy brief, practical work with clear targets. Some students discover they
+    love the science and dislike the clinic, which points toward research or public health.
+  </p>
+  <p>
+    Ask programs the questions that reveal outcomes: internship match rates in health settings,
+    licensure pass rates, where graduates work, and total cost to the credential you will actually
+    hold. A program that answers plainly is showing you its culture. A program that answers with
+    fog is also showing you its culture. Believe both.
+  </p>
+  <p>
+    Here is the short version. Behavioral health psychology is a real, established specialty where
+    psychology meets physical health, with roots in Engel's 1977 model and Matarazzo's 1980
+    definition. The doctoral route is long and leads to independent practice. The master's route
+    is faster and team-based. Choose by the work you want on an ordinary Tuesday, and the field
+    will make sense.
+  </p>
+</ArticleLayout>
