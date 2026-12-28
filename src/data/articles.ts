@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "founder-of-behavioral-psychology",
+    title: "Founder of Behavioral Psychology: John B. Watson",
+    description: "The founder of behavioral psychology was John B. Watson. Why he gets credit over Pavlov and Skinner, plus the 1913 manifesto, Little Albert, and his legacy.",
+    date: "2026-12-28",
+    image: "/images/hero-founder-of-behavioral-psychology.webp",
+    imageAlt: "A glowing purple network of connected nodes rising from an open blank book on a wooden desk, beside a brass hand bell, a wooden lever box, and plain purple hardcover books",
+    href: "/founder-of-behavioral-psychology/",
+    kicker: "Foundations",
+  },
+  {
     slug: "behavioral-health-psychology",
     title: "Behavioral Health Psychology: Careers and Training",
     description: "Behavioral health psychology explained: what the field covers, health vs behavioral health, where specialists work, training routes, pay, and career fit.",

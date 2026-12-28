@@ -1,0 +1,384 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "who", label: "Who the founder was" },
+  { id: "why-watson", label: "Why Watson, not Pavlov" },
+  { id: "early-life", label: "Watson before behaviorism" },
+  { id: "manifesto", label: "The 1913 manifesto" },
+  { id: "little-albert", label: "Little Albert, 1920" },
+  { id: "dozen-infants", label: "A dozen healthy infants" },
+  { id: "after-hopkins", label: "Advertising and later life" },
+  { id: "right-wrong", label: "What he got right and wrong" },
+  { id: "three-pillars", label: "One founder or three pillars" },
+];
+
+const takeaways = [
+  "The founder of behavioral psychology was John B. Watson (1878 to 1958), who launched behaviorism as a school with his 1913 paper, Psychology as the Behaviorist Views It.",
+  "Ivan Pavlov supplied conditioning research in dogs and Edward Thorndike supplied the law of effect. Neither founded a school of psychology. Watson turned their findings into a program for the whole field.",
+  "B. F. Skinner came later. His radical behaviorism and operant conditioning, set out in The Behavior of Organisms (1938), rebuilt Watson's school on consequences and reinforcement.",
+  "Watson and Rosalie Rayner's Little Albert study (1920) claimed fear could be conditioned in an infant. It fails modern ethics standards plainly: deliberate distress, no meaningful consent, and no removal of the fear.",
+  "The famous dozen healthy infants line comes from Behaviorism (1925). Watson admitted in the same passage that he was going beyond his facts, a sentence textbooks often cut.",
+  "Watson resigned from Johns Hopkins in 1920 after his divorce became public, built a second career in advertising, and died in New York on September 25, 1958.",
+];
+
+const faqs = [
+  {
+    q: "Who is the founder of behavioral psychology?",
+    a: "John B. Watson (1878 to 1958) is the founder of behavioral psychology. His 1913 paper, Psychology as the Behaviorist Views It, launched behaviorism as a school that studied observable behavior and rejected introspection as a scientific method."
+  },
+  {
+    q: "Why is Watson the founder and not Pavlov?",
+    a: "Pavlov was a physiologist who described conditioned reflexes in dogs. He did not found a school of psychology or claim one. Watson took conditioning research, added Thorndike's law of effect, and argued in 1913 that all of psychology should become the objective study of behavior."
+  },
+  {
+    q: "What did Watson argue in 1913?",
+    a: "In Psychology as the Behaviorist Views It (1913), Watson argued that psychology is a purely objective, experimental branch of natural science whose goal is the prediction and control of behavior. Introspection, he said, forms no essential part of its methods."
+  },
+  {
+    q: "What was the Little Albert experiment?",
+    a: "In 1920, Watson and Rosalie Rayner paired a white rat with a loud noise struck behind an infant known as Albert, until the rat alone made him cry. They published it as Conditioned Emotional Reactions. The fear was never removed, and the study would not pass modern ethics review."
+  },
+  {
+    q: "Did Watson really say he could train any infant into anything?",
+    a: "Yes, in Behaviorism (1925) he wrote that given a dozen healthy infants and his own specified world, he could train any one at random into a specialist he selected. He added at once: I am going beyond my facts and I admit it. That admission is often cut."
+  },
+  {
+    q: "Is Watson the only founder of behaviorism?",
+    a: "Watson founded the school in 1913, so the founder title is his. Textbooks often name three pillars: Pavlov for classical conditioning, Watson for founding behaviorism, and Skinner for radical behaviorism and operant conditioning. Thorndike's law of effect is the fourth root students should know."
+  },
+];
+
+const sources = [
+  { label: "Watson, J. B. (1913). Psychology as the behaviorist views it. Psychological Review, 20(2), 158-177", href: "https://doi.org/10.1037/h0074428" },
+  { label: "Watson, J. B., and Rayner, R. (1920). Conditioned emotional reactions. Journal of Experimental Psychology, 3(1), 1-14", href: "https://doi.org/10.1037/h0069608" },
+  { label: "Encyclopaedia Britannica. John B. Watson: born January 9, 1878, Travelers Rest, near Greenville, South Carolina, died September 25, 1958, New York; Chicago PhD 1903, Johns Hopkins professor 1908, resigned 1920, advertising from 1921, Behaviorism (1925)", href: "https://www.britannica.com/biography/John-B-Watson" },
+  { label: "Green, C. D. (1997, revised 2009). Introduction to Watson (1913), Classics in the History of Psychology, York University: Watson as founder of the school of behaviorism and the 1913 paper as its first manifesto", href: "https://psychclassics.yorku.ca/Watson/intro.htm" },
+];
+
+const related = [
+  { title: "What Is Behavioral Psychology? Definition and Basics", href: "/what-is-behavioral-psychology/", description: "The hub guide: definition, core principles, history, and applications of the field Watson founded." },
+  { title: "The Behavioral Perspective in Psychology Explained", href: "/behavioral-perspective-psychology/", description: "Core assumptions of the perspective, with Pavlov, Watson, Skinner, and Bandura, plus strengths and criticisms." },
+  { title: "Cognitive vs Behavioral Psychology: Key Differences", href: "/cognitive-vs-behavioral-psychology/", description: "The two schools head to head: founders, view of mind, methods, and where each approach reaches its limits." },
+];
+---
+
+<ArticleLayout
+  title="Founder of Behavioral Psychology: John B. Watson"
+  description="The founder of behavioral psychology was John B. Watson. Why he gets credit over Pavlov and Skinner, plus the 1913 manifesto, Little Albert, and his legacy."
+  date="2026-12-28"
+  heroImage="/images/hero-founder-of-behavioral-psychology.webp"
+  heroAlt="A glowing purple network of connected nodes rising from an open blank book on a wooden desk, beside a brass hand bell, a wooden lever box, and plain purple hardcover books"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="The founder of behavioral psychology was John B. Watson, and the credit rests on one 1913 paper more than on any single experiment. I explain why Watson gets the title ahead of Pavlov, Thorndike, and Skinner, what he actually argued, and where his record still draws criticism."
+  figcaption="Illustration: a glowing purple network above an open blank book, beside a brass bell and a lever box. Watson founded behaviorism in 1913; conditioning research gave the school its tools."
+  disclaimer="This article is educational content about the history of psychology. It describes a historical experiment on an infant that would not meet modern research ethics standards, and it is not advice for any individual reader."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Founder of Behavioral Psychology" }]}
+  related={related}
+>
+  <p>
+    The founder of behavioral psychology was John B. Watson (1878 to 1958), the American
+    psychologist who launched behaviorism as a school in 1913. Students often expect the answer to
+    be Ivan Pavlov, because his dogs come first in every textbook chapter. Pavlov matters, and so
+    do Edward Thorndike and B. F. Skinner, but the founder title belongs to the man who named the
+    movement, wrote its manifesto, and argued that the whole field should change. This page gives
+    the direct answer, the evidence behind it, and the parts of Watson's record that deserve plain
+    criticism. For the field itself, start with our hub guide to
+    <a href="/what-is-behavioral-psychology/">what behavioral psychology is</a>.
+  </p>
+
+  <h2 id="who">Who Is the Founder of Behavioral Psychology?</h2>
+  <p>
+    The founder of behavioral psychology was John Broadus Watson, an American psychologist who
+    founded behaviorism as a school of psychology in 1913. His paper, Psychology as the Behaviorist
+    Views It, argued that psychology should study observable behavior with objective, experimental
+    methods and drop introspection. That paper is why historians call him the founder.
+  </p>
+  <p>
+    Notice what the title rests on. Watson did not discover conditioning, and he did not run the
+    most careful experiments in the tradition he started. What he did was bolder and, for a young
+    science, more consequential: he redefined the subject matter. Before Watson, mainstream
+    psychology defined itself as the science of mind or consciousness, studied by trained observers
+    reporting their inner experience. Watson said that definition had failed, and he offered a
+    replacement with a name, a method, and a goal. Schools get founded by acts like that.
+  </p>
+  <p>
+    Encyclopaedia Britannica describes Watson as the psychologist who codified and publicized
+    behaviorism, restricting psychology to the objective, experimental study of relations between
+    environmental events and behavior. Christopher Green's introduction to the 1913 paper in
+    Classics in the History of Psychology uses the same word I use here: founder of the school of
+    behaviorism, which dominated much of North American psychology between about 1920 and 1960.
+    When a search result or an exam asks for one name, Watson is the correct name.
+  </p>
+  <p>
+    One caution: founding a school is a historical fact, not a verdict that the founder was right.
+    Watson overstated conditioning, his famous human experiment fails modern ethics, and later
+    psychologists rebuilt his school. Teach him whole: manifesto, evidence, excess, correction.
+  </p>
+
+  <h2 id="why-watson">Why Does Watson Get the Credit Instead of Pavlov?</h2>
+  <p>
+    Watson gets the founder credit because he founded a school, while Pavlov produced research.
+    Ivan Pavlov, a Russian physiologist, described conditioned reflexes in dogs while studying
+    digestion. Edward Thorndike described the law of effect in cats. Watson took those findings in
+    1913 and argued that all psychology should become the objective science of behavior.
+  </p>
+  <p>
+    Pavlov's contribution is real and specific. Studying salivation in dogs, he showed that a signal
+    which reliably preceded food could come to trigger salivation on its own. That is the core of
+    <a href="/classical-conditioning/">classical conditioning</a>: learning by association between
+    stimuli. Pavlov won the Nobel Prize in 1904 for work on digestion, and he thought of himself as
+    a physiologist studying reflexes. He did not set out to found a school of psychology, and he
+    did not claim that title. Crediting him as founder confuses a key discovery with a movement.
+  </p>
+  <p>
+    Thorndike's root is just as important. In puzzle box studies with cats, published in 1898, he
+    found that responses followed by satisfying outcomes became more likely, the finding he later
+    named the law of effect. That principle sits underneath
+    <a href="/reinforcement/">reinforcement</a> and everything Skinner built. Thorndike, though,
+    worked inside education and animal learning. He did not declare a new school or demand that
+    psychology abandon consciousness. Watson made that declaration, in print, with his name on it.
+  </p>
+  <p>
+    Skinner is the third name students reach for, and he is the easiest to place: he came a
+    generation later. B. F. Skinner set out operant conditioning in The Behavior of Organisms
+    (1938) and radical behaviorism in Science and Human Behavior (1953). He rebuilt behaviorism
+    around consequences, where Watson had leaned on stimulus and response. Our comparison of
+    <a href="/classical-vs-operant-conditioning/">classical vs operant conditioning</a> separates
+    those two learning processes cleanly. Founder, supplier of tools, and later rebuilder are
+    three different jobs. Watson held the first.
+  </p>
+
+  <h2 id="early-life">Who Was John B. Watson Before Behaviorism?</h2>
+  <p>
+    John Broadus Watson was born on January 9, 1878, at Travelers Rest, near Greenville, South
+    Carolina, into a poor farming family. He graduated from Furman, earned a PhD in psychology at
+    the University of Chicago in 1903, and became a professor at Johns Hopkins University in 1908,
+    where he built an animal psychology laboratory.
+  </p>
+  <p>
+    The biography explains the manifesto. Watson grew up poor, in a strict Baptist household, and
+    described himself as a lazy, weak student at Furman. At Chicago he studied under the
+    functionalist James Rowland Angell, with philosophy under John Dewey, and his 1903 dissertation
+    examined the neurological and psychological development of the white rat. Animal research was
+    his home ground. A psychologist raised on rat mazes was never going to accept that the science
+    of mind required a human observer describing private sensations.
+  </p>
+  <p>
+    At Johns Hopkins from 1908, Watson ran the psychology department and edited the Psychological
+    Review, the field's leading journal. That platform matters for the founder question. When he
+    delivered Psychology as the Behaviorist Views It at Columbia University in 1913 and published
+    it the same year, he spoke as a department head and journal editor, not as an outsider. In 1915
+    he became president of the American Psychological Association. Behaviorism spread through
+    institutions Watson already helped run, which is one reason the movement took hold so fast.
+  </p>
+  <p>
+    His books carried the argument to wider audiences. Psychology from the Standpoint of a
+    Behaviorist (1919) is often treated as the fuller statement of his system, and Behaviorism
+    (1925) presented the school to general readers. If you want to read the tradition in its own
+    words, our guide to the
+    <a href="/best-behavioral-psychology-books/">best behavioral psychology books</a> places
+    Watson alongside Pavlov, Thorndike, and Skinner with honest notes on difficulty. Read the 1913
+    paper first. It is short, blunt, and still startling.
+  </p>
+
+  <h2 id="manifesto">What Did Watson Argue in His 1913 Manifesto?</h2>
+  <p>
+    In Psychology as the Behaviorist Views It (1913), Watson argued that psychology is a purely
+    objective, experimental branch of natural science whose theoretical goal is the prediction and
+    control of behavior. Introspection, he wrote, forms no essential part of its methods, and
+    human and animal behavior belong in one scheme of investigation.
+  </p>
+  <p>
+    Each clause did work. Objective meant data that other scientists could check: what an organism
+    does, under what conditions, measured in the open. Prediction and control replaced understanding
+    consciousness as the goal, which made psychology answerable to results the way physiology was.
+    Dropping introspection removed the trained observer's private report, the method Watson blamed
+    for a century of disagreement. And refusing a dividing line between human and animal behavior
+    licensed the rat and dog laboratory as a direct route to human learning.
+  </p>
+  <p>
+    The target was real. Introspection had produced rival laboratories reporting different elements
+    of consciousness from the same stimuli, with no shared way to settle the dispute. Watson's
+    charge that psychology had failed to become a natural science landed because many younger
+    psychologists already felt it. Our overview of the
+    <a href="/behavioral-perspective-psychology/">behavioral perspective in psychology</a> lays out
+    the assumptions that survived from this argument, and the ones later psychologists revised.
+  </p>
+  <p>
+    What Watson lacked in 1913 was a finished theory of learning. The manifesto is a program, not a
+    data report, and conditioning became the mechanism he pointed to. That gap between program and
+    proof is the pattern of his career: a strong claim at full volume, evidence still catching up.
+  </p>
+
+  <h2 id="little-albert">What Happened in the Little Albert Experiment?</h2>
+  <p>
+    In 1920, Watson and his graduate assistant Rosalie Rayner paired a white rat with a loud noise
+    struck on a steel bar behind an infant known as Albert, until the rat alone made him cry. They
+    published the study as Conditioned Emotional Reactions and claimed fear itself could be
+    conditioned. The conditioned fear was never removed.
+  </p>
+  <p>
+    The design followed <a href="/classical-conditioning/">classical conditioning</a> logic. Albert
+    at first showed no fear of the rat. After repeated pairings of rat and clang, the rat alone
+    produced crying and crawling away, and Watson and Rayner reported that the reaction spread to
+    similar furry objects, including a rabbit, a dog, and a sealskin coat. For Watson, this was the
+    demonstration his program needed: a complex human emotion, built by association in a laboratory,
+    with no appeal to hidden mental states. Adult phobias, he argued, could be conditioned
+    responses acquired the same way.
+  </p>
+  <p>
+    The ethics criticism is not a modern fashion, and I will state it plainly. Researchers
+    deliberately frightened an infant, repeatedly. There was no meaningful informed consent by any
+    current standard, no independent review, and no deconditioning before the child left the
+    hospital, even though Watson and Rayner knew he would leave. A fear was installed in a baby and
+    left in place. No ethics board today would approve this study, and teaching it without that
+    sentence teaches the wrong lesson.
+  </p>
+  <p>
+    The science was thin as well. One child, no control condition, distress judged by experimenters
+    who knew the condition and held a stake in the result, and generalization reports that varied
+    between sessions. Later historians showed textbooks had polished the story for decades, adding
+    certainty the original paper does not contain. Little Albert proves that Watson could stage a
+    vivid demonstration. As evidence for a general law of human emotion, it carries far less weight
+    than its fame suggests. Both facts belong in the founder story.
+  </p>
+
+  <h2 id="dozen-infants">What Did Watson Mean by a Dozen Healthy Infants?</h2>
+  <p>
+    In Behaviorism (1925), Watson wrote that given a dozen healthy infants and his own specified
+    world to raise them in, he could train any one at random into any specialist he selected,
+    doctor, lawyer, artist, or thief. He added at once that he was going beyond his facts and
+    admitted it.
+  </p>
+  <p>
+    The full passage is worth quoting because the short version misleads in both directions. Watson
+    wrote: give me a dozen healthy infants, well-formed, and my own specified world to bring them
+    up in, and I will guarantee to take any one at random and train him to become any type of
+    specialist I might select, regardless of his talents, penchants, tendencies, abilities,
+    vocations, and race of his ancestors. Then comes the sentence textbooks cut: I am going beyond
+    my facts and I admit it. He knew the claim outran his evidence and said so in the same breath.
+  </p>
+  <p>
+    The conditions matter too. Watson demanded control of the whole environment, his own specified
+    world, which no parent, school, or state actually has. Read carefully, the passage is a
+    statement about the power of environment under total control, offered as a challenge in the
+    nature and nurture debate of the 1920s. Read carelessly, it becomes a promise that upbringing
+    alone decides a life. Watson's own admission tells you which reading he could defend.
+  </p>
+  <p>
+    Modern evidence sides against the strong version. Temperament appears in very young infants,
+    organisms arrive with predispositions, and twin research shows genetic influence across most
+    traits. Environment remains powerful, and
+    <a href="/habit-formation/">habit formation</a> research shows how repeated cues and rewards
+    build behavior over time. The blank slate claim did not survive. His demand for measurable
+    procedure did.
+  </p>
+
+  <h2 id="after-hopkins">What Did Watson Do After Leaving Johns Hopkins?</h2>
+  <p>
+    Watson resigned from Johns Hopkins in 1920 after publicity around his divorce, which exposed his
+    relationship with Rosalie Rayner, and he entered advertising in 1921 at the J. Walter Thompson
+    agency in New York. He rose to vice president, later moved to another agency, retired in the
+    mid 1940s, and died in 1958.
+  </p>
+  <p>
+    The fall was fast. Letters from Watson to Rayner surfaced in his divorce proceedings, Baltimore
+    newspapers covered the scandal, and Johns Hopkins asked for his resignation in October 1920. He
+    married Rayner after the divorce and never held a full-time academic post again. A man who had
+    been APA president in 1915 was out of the university at forty-two. Textbooks sometimes soften
+    this into a career change. It was an expulsion from academic life, followed by a reinvention.
+  </p>
+  <p>
+    Advertising suited the program. At J. Walter Thompson, Watson applied conditioning ideas and
+    consumer research to selling, working on campaigns where a product paired with an appealing
+    image or feeling could borrow that feeling, the same association logic as the laboratory. He
+    became a vice president within a few years, moved to the William Esty agency in the mid 1930s,
+    and kept writing for the public, including Psychological Care of Infant and Child (1928). The
+    founder of behaviorism spent the second half of his working life conditioning consumers, and he
+    was good at it.
+  </p>
+  <div class="table-wrap"><table class="data-table">
+    <thead><tr><th scope="col">Year</th><th scope="col">Event in Watson's life and work</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">1878</th><td>Born January 9 at Travelers Rest, near Greenville, South Carolina</td></tr>
+      <tr><th scope="row">1903</th><td>PhD in psychology, University of Chicago, dissertation on the white rat</td></tr>
+      <tr><th scope="row">1908</th><td>Professor of psychology at Johns Hopkins University, animal laboratory established</td></tr>
+      <tr><th scope="row">1913</th><td>Psychology as the Behaviorist Views It, the behaviorist manifesto</td></tr>
+      <tr><th scope="row">1915</th><td>President of the American Psychological Association</td></tr>
+      <tr><th scope="row">1919</th><td>Psychology from the Standpoint of a Behaviorist published</td></tr>
+      <tr><th scope="row">1920</th><td>Little Albert study with Rosalie Rayner; resigns from Johns Hopkins</td></tr>
+      <tr><th scope="row">1921</th><td>Enters advertising at J. Walter Thompson, New York</td></tr>
+      <tr><th scope="row">1925</th><td>Behaviorism published, including the dozen healthy infants passage</td></tr>
+      <tr><th scope="row">1957</th><td>Honored by the American Psychological Association</td></tr>
+      <tr><th scope="row">1958</th><td>Dies September 25 in New York, aged 80</td></tr>
+    </tbody>
+  </table></div>
+  <p>
+    Late recognition came in 1957, when the American Psychological Association honored Watson for
+    the revolution he had announced as a young professor. He died on September 25, 1958, in New York.
+  </p>
+
+  <h2 id="right-wrong">What Did Watson Get Right, and What Did He Get Wrong?</h2>
+  <p>
+    Watson was right that psychology needed objective, checkable methods and that environment and
+    learning shape far more behavior than his contemporaries allowed. He was wrong to treat
+    conditioning as a near total explanation, to dismiss inner life as unscientific, and to claim
+    more certainty than his evidence, especially Little Albert, could support.
+  </p>
+  <p>
+    The lasting wins are methodological. Define the behavior. Measure it in the open. State the
+    conditions, change one thing, and report what happened so others can repeat it. That discipline,
+    now ordinary across psychology, was a fighting position in 1913. The learning principles his
+    school refined also endured: <a href="/operant-conditioning/">operant conditioning</a> and
+    reinforcement still anchor teaching, therapy for phobias, animal training, and behavior change
+    programs. A founder can be wrong about theory and right about standards. Watson was both.
+  </p>
+  <p>
+    The errors were oversimplification at scale. Emotion reduced to conditioned response, thought
+    pushed aside, heredity waved away, and a single infant asked to carry a general law of human
+    feeling. The cognitive critique answered directly: people form expectations, maps, and rules,
+    and behavior changes when those change, which pure stimulus and response accounts struggle to
+    explain. Our head to head on
+    <a href="/cognitive-vs-behavioral-psychology/">cognitive vs behavioral psychology</a> shows
+    where each school still wins and where each reaches its limit.
+  </p>
+  <p>
+    I teach Watson as a founder with a warning label. He asked psychology to become a science of
+    what organisms do, and the field is better for the demand. He also modeled the failure mode of
+    strong programs: certainty first, evidence later, ethics as an obstacle.
+  </p>
+
+  <h2 id="three-pillars">Is Watson the Only Founder, or One of Three Pillars?</h2>
+  <p>
+    Watson is the founder, and Pavlov and Skinner are the other two pillars. Pavlov supplied
+    classical conditioning, Watson founded behaviorism as a school in 1913, and Skinner rebuilt it
+    as radical behaviorism around operant conditioning and reinforcement. Thorndike's law of effect
+    stands behind Skinner. One founder, three pillars, four names to know.
+  </p>
+  <p>
+    Exam questions usually test exactly this sorting. Who founded behaviorism? Watson, 1913. Who
+    described classical conditioning? Pavlov, through conditioned reflexes in dogs. Who formulated
+    the law of effect? Thorndike, from puzzle box studies with cats. Who developed operant
+    conditioning and radical behaviorism? Skinner, from The Behavior of Organisms (1938) onward.
+    Keep the jobs separate and the names stop blurring. Mix them and every founder question becomes
+    a coin flip.
+  </p>
+  <p>
+    The three pillars framing also explains today's field. Classical conditioning covers learned
+    associations, Watson's program covers the demand for measurable behavior, and Skinner's account
+    covers consequences. Modern practice blends all three with cognitive ideas Watson would have
+    rejected. Founders start arguments; successors revise them.
+  </p>
+  <p>
+    So the short answer stands. The founder of behavioral psychology was John B. Watson, by virtue
+    of a 1913 manifesto that renamed the science and reset its method. Pavlov and Thorndike gave
+    him tools, Skinner rebuilt his school, and later critics corrected his excesses. Credit Watson
+    with the founding, credit the others with what they actually did, and the history stays honest.
+  </p>
+</ArticleLayout>
