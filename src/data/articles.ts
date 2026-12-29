@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "behavioral-psychology-for-business",
+    title: "Behavioral Psychology for Business: Uses and Ethics",
+    description: "Behavioral psychology for business: marketing, pricing, defaults, product design, team motivation, careers, and the ethics line between nudge and manipulation.",
+    date: "2026-12-29",
+    image: "/images/hero-behavioral-psychology-for-business.webp",
+    imageAlt: "A glowing purple network of branching choice paths with shopping, heart, and check icons rising above a laptop, open blank notebook, shopping bag, and blank price tags on an office desk",
+    href: "/behavioral-psychology-for-business/",
+    kicker: "Careers",
+  },
+  {
     slug: "founder-of-behavioral-psychology",
     title: "Founder of Behavioral Psychology: John B. Watson",
     description: "The founder of behavioral psychology was John B. Watson. Why he gets credit over Pavlov and Skinner, plus the 1913 manifesto, Little Albert, and his legacy.",
