@@ -1,0 +1,391 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "what-is", label: "What latent learning means" },
+  { id: "tolman-experiment", label: "Tolman's maze experiment" },
+  { id: "cognitive-map", label: "Cognitive maps" },
+  { id: "behaviorism", label: "Challenge to strict behaviorism" },
+  { id: "latent-inhibition", label: "Latent learning vs latent inhibition" },
+  { id: "examples", label: "Everyday examples" },
+  { id: "education-work", label: "Education and workplace use" },
+  { id: "limits", label: "Limits and criticisms" },
+  { id: "conditioning", label: "Fit with conditioning" },
+];
+
+const takeaways = [
+  "Latent learning is learning that happens without an obvious reward and stays hidden until there is a reason to use it. Performance can look flat while knowledge is still building.",
+  "Hugh Blodgett (1929) introduced the term after unrewarded rats improved sharply once food appeared. Edward Tolman and Charles Honzik (1930) then showed the same pattern in a 14-unit T-maze.",
+  "In Tolman and Honzik (1930), rats first fed on day 11 soon matched rats fed from day 1. That speed is the evidence: the route was too well known to have been learned from scratch overnight.",
+  "Tolman explained the result with a cognitive map, an internal representation of how places relate to each other. He set out that idea in Cognitive Maps in Rats and Men (1948).",
+  "Latent learning is not latent inhibition. Lubow and Moore (1959) used latent inhibition for slower conditioning to a stimulus that was pre-exposed with no consequence.",
+  "For teachers and managers, the practical lesson is to separate learning from performance. A quiet learner may know more than a test, a meeting, or a first attempt reveals.",
+];
+
+const faqs = [
+  {
+    q: "What is latent learning in simple terms?",
+    a: "It is learning that takes place without an obvious reward and does not show in behavior until there is a reason to use it. A passenger who has ridden a route many times may only reveal that knowledge when asked to drive it."
+  },
+  {
+    q: "Who discovered latent learning?",
+    a: "Hugh Blodgett introduced the term in a 1929 maze study with rats. Edward Tolman and Charles Honzik gave the idea its classic test in 1930, and Tolman later connected it to cognitive maps in his 1948 paper."
+  },
+  {
+    q: "What happened in Tolman's latent learning experiment?",
+    a: "Hungry rats ran a 14-unit T-maze. One group found food daily, one never found food, and one found food only from day 11. The late-fed group then cut its errors sharply and soon matched the always-fed group."
+  },
+  {
+    q: "Is latent learning the same as latent inhibition?",
+    a: "No. Latent learning is hidden knowledge gained without obvious reward, revealed when it becomes useful. Latent inhibition, named by Lubow and Moore in 1959, is slower conditioning to a stimulus that was repeatedly presented earlier with no consequence."
+  },
+  {
+    q: "Can latent learning happen without reinforcement?",
+    a: "That is the central claim of the classic studies. The rats received no food in the maze during exploration, yet performed as if they knew the layout once food appeared. Critics asked whether other, subtler rewards explained the result."
+  },
+  {
+    q: "What is an everyday example of latent learning?",
+    a: "Riding as a passenger along the same streets for months, then driving the route correctly the first time you need to. The knowledge was gathered during trips when nothing depended on remembering it, and it showed only when the task changed."
+  },
+];
+
+const sources = [
+  { label: "Blodgett, H. C. (1929). The effect of the introduction of reward upon the maze performance of rats. University of California Publications in Psychology, 4, 113-134", href: "https://psycnet.apa.org/record/1930-01027-001" },
+  { label: "Tolman, E. C., and Honzik, C. H. (1930). Introduction and removal of reward, and maze performance in rats. University of California Publications in Psychology, 4, 257-275", href: "https://psychclassics.yorku.ca/Tolman/Maps/maps.htm" },
+  { label: "Tolman, E. C. (1948). Cognitive maps in rats and men. Psychological Review, 55(4), 189-208", href: "https://doi.org/10.1037/h0061626" },
+  { label: "Lubow, R. E., and Moore, A. U. (1959). Latent inhibition: The effect of nonreinforced pre-exposure to the conditional stimulus. Journal of Comparative and Physiological Psychology, 52(4), 415-419", href: "https://doi.org/10.1037/h0046700" },
+  { label: "O'Keefe, J., and Dostrovsky, J. (1971). The hippocampus as a spatial map: Preliminary evidence from unit activity in the freely-moving rat. Brain Research, 34(1), 171-175", href: "https://doi.org/10.1016/0006-8993(71)90358-1" },
+  { label: "O'Keefe, J., and Nadel, L. (1978). The Hippocampus as a Cognitive Map. Oxford University Press", href: "https://www.brainfacts.org/brain-anatomy-and-function/anatomy/2014/the-hippocampus-as-a-cognitive-map-the-book" },
+  { label: "Capaldi, E. J., and Neath, I. (1995). Remembering and forgetting as context discrimination. Learning and Memory, 2(3-4), 107-132", href: "http://learnmem.cshlp.org/content/2/3-4/107.abstract" },
+];
+
+const related = [
+  { title: "Classical vs Operant Conditioning: Key Differences", href: "/classical-vs-operant-conditioning/", description: "Pavlov vs Skinner, stimulus pairing vs consequences, and where latent learning sits beside both." },
+  { title: "Operant Conditioning: How Reinforcement and Punishment Shape Behavior", href: "/operant-conditioning/", description: "The four quadrants, reinforcement schedules, shaping, and extinction, with real-life examples." },
+  { title: "Cognitive vs Behavioral Psychology: Key Differences", href: "/cognitive-vs-behavioral-psychology/", description: "The two schools head to head, including why Tolman's maps pushed behaviorism toward cognition." },
+];
+---
+
+<ArticleLayout
+  title="Latent Learning in Psychology: Tolman and Cognitive Maps"
+  description="Latent learning is learning without obvious reward that shows later. Tolman's maze rats, cognitive maps, examples, and how it differs from latent inhibition."
+  date="2026-12-30"
+  heroImage="/images/hero-latent-learning.webp"
+  heroAlt="A glowing purple maze with one bright path lighting up through it, rising above an open blank book on a wooden desk beside a mug, glasses, and stacked purple books"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="Latent learning is the knowledge you carry before you know you have it. I explain Tolman's maze rats, the cognitive map idea they produced, and why a flat performance curve can hide real learning."
+  figcaption="AI-generated illustration: a glowing purple maze with a lit path above an open blank book. The route was learned during exploration and revealed when it mattered."
+  disclaimer="This article is educational content about the history and science of learning. It is not clinical, educational, or workplace advice for any specific person or setting."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Latent Learning" }]}
+  related={related}
+>
+  <p>
+    Latent learning is learning that occurs without an obvious reward and stays hidden until there
+    is a reason to use it. I use the term carefully, because it carries a claim that still matters
+    in classrooms and workplaces: what a learner does today is not a complete record of what that
+    learner knows. The classic evidence came from rats in mazes at the University of California,
+    Berkeley, in work by Hugh Blodgett (1929) and by Edward Tolman and Charles Honzik (1930). Start
+    with the wider field in our guide to
+    <a href="/what-is-behavioral-psychology/">what behavioral psychology is</a>, then use this page
+    for the experiment, the map idea behind it, and the limits of both.
+  </p>
+
+  <h2 id="what-is">What Is Latent Learning?</h2>
+  <p>
+    Latent learning is learning acquired during exposure to a situation, without an obvious reward
+    for learning it, that does not appear in behavior until a later need, incentive, or task makes
+    the knowledge useful. The learning is real before it is visible, so performance alone can
+    understate what was learned.
+  </p>
+  <p>
+    Two parts of that definition do the work. The first is the absence of an obvious reward during
+    acquisition. Nobody pays the passenger to memorize the route, and no food waited for Tolman's
+    rats during their first ten days in the maze. The second part is delayed expression. The
+    knowledge shows up later, when circumstances change, and it shows up faster than fresh
+    learning could explain. Remove either part and you have a different phenomenon: rewarded
+    practice, or ordinary forgetting and relearning.
+  </p>
+  <p>
+    Latent also does not mean unconscious. A student can be fully aware of a campus layout, a
+    software menu, or a colleague's routine while having no reason to act on that knowledge. The
+    point is about evidence, not awareness. If the only test you run is current performance, you
+    will record no learning. Change the incentive or the task, and the record changes with it.
+    That gap between learning and performance is the idea Tolman pressed for the rest of his
+    career.
+  </p>
+  <p>
+    Keep the term separate from talent and vague claims about hidden potential. In psychology,
+    latent learning names a testable pattern: prior unrewarded exposure, then a sharp gain when
+    reward or need arrives.
+  </p>
+
+  <h2 id="tolman-experiment">What Did Tolman's Maze Experiment Show?</h2>
+  <p>
+    Tolman and Honzik (1930) ran hungry rats through a 14-unit T-maze, counting wrong turns into
+    blind alleys. Rats fed only from day 11 soon matched rats fed from day 1, although they had
+    looked like the never-fed group before. They had learned the layout during unrewarded
+    exploration.
+  </p>
+  <p>
+    The design came from Blodgett, who worked in the same Berkeley department. In his 1929 study,
+    rats ran a maze without food for several days and then found food at the end. Their errors
+    dropped sharply afterward, and Blodgett used the term latent learning for what the food seemed
+    to uncover. Tolman and Honzik repeated the logic in 1930 with a longer maze: fourteen choice
+    points, each with a correct path and a dead end, run about once a day by hungry rats.
+  </p>
+  <p>
+    The three groups in the standard account differed only in what waited in the goal box. That
+    single difference is what makes the result readable. If reward stamps in learning trial by
+    trial, the late-fed group should start day 11 as beginners and improve at a beginner's pace.
+    They did not. Their errors fell almost at once to the level of the always-fed group, and in
+    some summaries slightly past it.
+  </p>
+  <table>
+    <thead>
+      <tr><th>Group (Tolman and Honzik, 1930)</th><th>Food in goal box</th><th>Error pattern</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Always rewarded</td><td>Every day</td><td>Errors fell steadily across days</td></tr>
+      <tr><td>Never rewarded</td><td>None in the maze</td><td>Errors fell only a little and stayed high</td></tr>
+      <tr><td>Rewarded late</td><td>None for 10 days, food from day 11</td><td>Tracked the never-fed group, then dropped sharply to match the always-fed group</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Read the table as an argument about speed. Ten days of wandering produced no visible gain, then
+    one or two rewarded runs produced a near-complete route. Fresh learning does not move that
+    fast in a fourteen-choice maze. The economical explanation is that exploration had already
+    built knowledge of the layout, and food supplied a reason to perform it. Capaldi and Neath
+    (1995) later described the same point plainly: the learning was latent rather than manifest
+    until reward arrived.
+  </p>
+
+  <h2 id="cognitive-map">What Is a Cognitive Map in Latent Learning?</h2>
+  <p>
+    A cognitive map is an internal representation of how places, routes, and landmarks relate to
+    each other, built from exploration and usable for new goals. Tolman (1948) argued that rats
+    formed such maps of mazes, which is why latent learning could support shortcuts and flexible
+    routes.
+  </p>
+  <p>
+    Tolman set out the idea in Cognitive Maps in Rats and Men, published in Psychological Review in
+    1948. His contrast was between a chain of stimulus-response links, each turn triggered by the
+    last, and a map-like representation of the whole layout. A chain predicts trouble when the
+    usual path is blocked. A map predicts something smarter: the animal can take a detour, a
+    shortcut, or a new route toward the same goal, because it knows where things are.
+  </p>
+  <p>
+    That distinction is why latent learning mattered beyond one graph. If exploration builds a
+    map, then learning is partly about representing the environment, and reward mainly selects
+    which parts of the map get used. Tolman also warned that maps vary in quality. In his 1948
+    terms, narrow strip-maps record a single trained path, while broader comprehensive maps record
+    relations among places. Stress, poor cues, and endless repetition of one route favor the
+    narrow kind, in rats and, he argued, in people.
+  </p>
+  <p>
+    Later neuroscience gave the metaphor a physical address. John O'Keefe and Jonathan Dostrovsky
+    (1971) reported hippocampal place cells in freely moving rats, cells that fired when the animal
+    was in a particular location. O'Keefe and Lynn Nadel then argued in The Hippocampus as a
+    Cognitive Map (1978) that the hippocampus holds a spatial representation of the environment.
+    That work does not prove every part of Tolman's theory, and I would not claim it does. It does
+    show that map-like representation moved from a behaviorist-era argument into a testable claim
+    about the brain. Our overview of
+    <a href="/cognitive-vs-behavioral-psychology/">cognitive vs behavioral psychology</a> places
+    Tolman on that bridge between the two schools.
+  </p>
+
+  <h2 id="behaviorism">Why Did Latent Learning Challenge Strict Behaviorism?</h2>
+  <p>
+    Strict behaviorism tied learning to observable behavior change and, in reinforcement accounts,
+    to reward. Latent learning broke both links: rats improved before any food reward, and their
+    knowledge appeared only when performance finally changed. Tolman argued that reinforcement
+    governs performance more than it creates learning itself.
+  </p>
+  <p>
+    To see the challenge, recall the position Tolman was arguing against. John B. Watson founded
+    behaviorism as a science of observable behavior; our profile of the
+    <a href="/founder-of-behavioral-psychology/">founder of behavioral psychology</a> covers his
+    1913 manifesto. In the stricter accounts that followed, learning meant strengthened
+    stimulus-response connections, and reinforcement was the mechanism that strengthened the right
+    ones. An animal that showed no improvement had, on that view, learned nothing worth naming.
+  </p>
+  <p>
+    Tolman's rats refused to cooperate. The late-fed group behaved like the never-fed group for
+    ten days, then performed like veterans. Either the animals had learned without reinforcement,
+    or some hidden reinforcer had been at work all along. Critics took the second route, and the
+    argument ran for decades: perhaps reaching the goal box, being handled, or returning to the
+    home cage rewarded exploration enough to stamp in the route. Those objections were serious,
+    and they forced better controls in later work.
+  </p>
+  <p>
+    The lasting settlement is narrower than either camp first claimed. Reinforcement clearly
+    shapes what an animal or a person does, how often, and for how long; our guide to
+    <a href="/reinforcement/">reinforcement in psychology</a> covers that evidence. What latent
+    learning denies is the stronger claim that no learning occurs without it. Exploration,
+    observation, and exposure also build knowledge. A science that only counts rewarded
+    performance will miss that knowledge until the day it suddenly appears, and then misread the
+    sudden appearance as sudden learning.
+  </p>
+
+  <h2 id="latent-inhibition">How Is Latent Learning Different From Latent Inhibition?</h2>
+  <p>
+    Latent learning is hidden knowledge gained without obvious reward, revealed when it becomes
+    useful. Latent inhibition is almost the reverse pattern: a stimulus pre-exposed with no
+    consequence becomes slower to condition later. Lubow and Moore (1959) named latent inhibition;
+    the shared word latent is where the similarity ends.
+  </p>
+  <p>
+    The confusion is understandable, because both terms involve prior exposure with no obvious
+    payoff. The outcomes point in opposite directions. After latent learning, later performance is
+    better than expected: the rat runs the maze, the passenger drives the route. After latent
+    inhibition, later conditioning is worse than expected: a tone or light that meant nothing for
+    many trials is slow to become a signal when it finally predicts something.
+  </p>
+  <p>
+    Lubow and Moore reported latent inhibition in 1959 in the Journal of Comparative and
+    Physiological Psychology, using nonreinforced pre-exposure to a conditional stimulus. Their
+    finding belongs to the conditioning literature, where attention to a stimulus fades when it
+    predicts nothing. Our article on
+    <a href="/classical-conditioning/">classical conditioning</a> explains the pairing logic that
+    latent inhibition slows down.
+  </p>
+  <p>
+    A simple memory check keeps the terms apart. Latent learning answers the question, what did
+    exploration quietly teach? Latent inhibition answers a different question: why is this familiar
+    stimulus hard to turn into a signal now? Exam questions trade on the similar names, so state
+    the direction of the effect before you state the term. Better later performance points to
+    latent learning. Slower later conditioning points to latent inhibition.
+  </p>
+
+  <h2 id="examples">What Are Everyday Examples of Latent Learning?</h2>
+  <p>
+    Everyday latent learning appears when unrewarded exposure later becomes useful: riding as a
+    passenger and then driving the route, absorbing a workplace layout before starting a job there,
+    or picking up software menus while watching someone else work. The knowledge was gathered
+    before anything depended on it.
+  </p>
+  <p>
+    The passenger example is the human version of the maze. For months, someone else drives, and
+    you watch streets, turns, and landmarks with no task attached. Then the driver is ill, the car
+    is yours, and the route comes back whole. Nothing was studied. The exposure was repeated,
+    varied, and tied to a real layout, which is exactly the kind of experience that builds a
+    cognitive map rather than a memorized list of turns.
+  </p>
+  <p>
+    Workplaces run on the same pattern. A new hire who shadows a team for two weeks absorbs where
+    files live, who approves what, and which meeting actually decides things, long before anyone
+    tests that knowledge. When the first real task arrives, the shadowing shows. Managers who
+    judge the shadowing period by visible output alone will call it unproductive, right up to the
+    week it pays off. More cases of this kind, from classrooms to advertising, sit in our
+    <a href="/behavioral-psychology-examples/">behavioral psychology examples</a> guide.
+  </p>
+  <p>
+    Children show it constantly. A child who has watched an older sibling tie shoes, heard a song
+    in the car, or sat through family conversations about a route or a recipe may produce the
+    skill or the words on the first occasion that calls for them. Watching is also the engine of
+    <a href="/social-learning-theory/">social learning theory</a>, and the two ideas overlap in
+    daily life. The difference is emphasis: social learning stresses the model, while latent
+    learning stresses the delay between gaining knowledge and showing it.
+  </p>
+
+  <h2 id="education-work">How Can Teachers and Managers Use Latent Learning?</h2>
+  <p>
+    Teachers and managers can use latent learning by giving learners rich exposure before demanding
+    performance, then testing knowledge in more than one way. Exploration, shadowing, worked
+    examples, and low-stakes practice build maps of a subject or a workplace that graded output
+    alone would never reveal.
+  </p>
+  <p>
+    In a classroom, that means sequencing matters. Let students handle the materials, walk the
+    problem space, and see finished examples before the first scored attempt. A student who looks
+    lost during exploration may be building the layout of the topic, and the first real task is
+    where that layout shows. The error to avoid is grading the exploration phase as if it were
+    the performance phase. Tolman's never-fed rats would have failed that grading scheme while
+    learning the maze.
+  </p>
+  <p>
+    Assessment needs the same care. One test format measures one kind of performance. A learner
+    who cannot yet write the answer may still recognize the right route, sort examples correctly,
+    or explain the idea aloud. Vary the task before concluding that nothing was learned. That is
+    not softness; it is measurement hygiene, and it follows directly from separating learning from
+    performance.
+  </p>
+  <p>
+    At work, onboarding is the clearest case. Shadowing, site walks, and access to real documents
+    build the map; early assignments then reveal and refine it. Pair that exposure with feedback
+    once performance starts, because consequences still shape behavior once the learner acts. Our
+    article on <a href="/habit-formation/">habit formation</a> covers the cue and reward side of
+    turning early knowledge into a reliable routine. My own rule is simple: expose first, demand
+    second, judge last. Reversing that order manufactures failure and then blames the learner for
+    it.
+  </p>
+
+  <h2 id="limits">What Are the Limits and Criticisms of Latent Learning?</h2>
+  <p>
+    The main limits are that unrewarded exposure rarely means zero reward, animal maze results do
+    not transfer automatically to human classrooms, and latent knowledge can be partial or wrong.
+    Critics also asked whether hidden reinforcers, rather than map building, explained Tolman's
+    rats. Those cautions still apply today.
+  </p>
+  <p>
+    Start with the reward problem. Tolman's rats found no food in the goal box, but they were
+    handled, returned to home cages, and fed later. A strict critic can argue that some consequence
+    reinforced exploration, so the study shows learning without food in the maze rather than
+    learning without any reinforcement at all. That objection does not erase the result, because
+    the late-fed group's speed still needs explaining. It does cap the claim, and honest writing
+    should say so.
+  </p>
+  <p>
+    Transfer is the second limit. A rat learning a maze layout is strong evidence about spatial
+    representation. It is weaker evidence about algebra, essay writing, or sales calls, where
+    knowledge is verbal, social, and tangled with motivation. The learning-performance distinction
+    travels well. The specific mechanism, a cognitive map of a physical layout, travels only where
+    the material has a layout-like structure. Treat classroom uses as applications of the
+    distinction, not as direct copies of the maze.
+  </p>
+  <p>
+    Third, latent knowledge is not automatically accurate knowledge. The passenger may know the
+    route home and still miss the one-way street. The new hire may absorb a team's habits,
+    including its bad ones. Exposure builds a map; it does not certify the map. Feedback after
+    first performance is what corrects it, which is why latent learning complements practice and
+    correction instead of replacing them. Anyone selling it as effortless mastery has left the
+    evidence behind.
+  </p>
+
+  <h2 id="conditioning">How Does Latent Learning Fit With Conditioning?</h2>
+  <p>
+    Latent learning sits beside conditioning rather than replacing it. Classical conditioning pairs
+    stimuli, operant conditioning shapes behavior through consequences, and latent learning shows
+    that exposure alone can build usable knowledge. A complete account of learning needs all
+    three, applied to the right question at the right time.
+  </p>
+  <p>
+    The three ideas answer different questions. <a href="/classical-conditioning/">Classical
+    conditioning</a> asks what a stimulus has come to predict. <a href="/operant-conditioning/">
+    Operant conditioning</a> asks what consequences make a behavior more or less likely. Latent
+    learning asks what the learner already knows before either process is given a chance to show
+    it. Our side-by-side guide to
+    <a href="/classical-vs-operant-conditioning/">classical vs operant conditioning</a> covers the
+    first two; this page is the missing third chair at that table.
+  </p>
+  <p>
+    In real settings the processes run together. A student explores a topic (latent learning),
+    feels calmer in the classroom as it becomes familiar (a conditioning effect), and works harder
+    after prompt, specific feedback (operant reinforcement). Pulling them apart is an analytical
+    move, useful for diagnosis. If performance is flat, ask which process you are actually
+    measuring before you conclude that learning is absent. Often the knowledge is present and the
+    incentive, the cue, or the task is missing.
+  </p>
+  <p>
+    That is the durable lesson I take from Tolman's rats. Behavior is evidence about learning, but
+    it is incomplete evidence, filtered through motivation and opportunity. The
+    <a href="/behavioral-perspective-psychology/">behavioral perspective in psychology</a> gave the
+    field its insistence on observable evidence, and that insistence was healthy. Latent learning
+    adds the correction: when the evidence changes overnight, consider that the knowledge was
+    there all along, waiting for a reason to show itself.
+  </p>
+</ArticleLayout>

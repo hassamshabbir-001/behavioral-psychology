@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "latent-learning",
+    title: "Latent Learning in Psychology: Tolman and Cognitive Maps",
+    description: "Latent learning is learning without obvious reward that shows later. Tolman's maze rats, cognitive maps, examples, and how it differs from latent inhibition.",
+    date: "2026-12-30",
+    image: "/images/hero-latent-learning.webp",
+    imageAlt: "A glowing purple maze with one bright path lighting up through it, rising above an open blank book on a wooden desk beside a mug, glasses, and stacked purple books",
+    href: "/latent-learning/",
+    kicker: "Foundations",
+  },
+  {
     slug: "behavioral-psychology-for-business",
     title: "Behavioral Psychology for Business: Uses and Ethics",
     description: "Behavioral psychology for business: marketing, pricing, defaults, product design, team motivation, careers, and the ethics line between nudge and manipulation.",
