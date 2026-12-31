@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "token-economy",
+    title: "Token Economy in Psychology: How Token Systems Work",
+    description: "A token economy rewards target behavior with tokens exchanged for backup rewards. Ayllon and Azrin, classroom and ward uses, ethics, and how to fade tokens.",
+    date: "2026-12-31",
+    image: "/images/hero-token-economy.webp",
+    imageAlt: "Token economy illustration with glowing gold and purple token coins rising in an arc from a clear jar above an open blank book toward a gold star, on a wooden desk with stacked purple books and a mug",
+    href: "/token-economy/",
+    kicker: "Foundations",
+  },
+  {
     slug: "latent-learning",
     title: "Latent Learning in Psychology: Tolman and Cognitive Maps",
     description: "Latent learning is learning without obvious reward that shows later. Tolman's maze rats, cognitive maps, examples, and how it differs from latent inhibition.",
