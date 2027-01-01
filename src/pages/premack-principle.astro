@@ -1,0 +1,400 @@
+---
+import ArticleLayout from '../layouts/ArticleLayout.astro';
+
+const toc = [
+  { id: "what-is", label: "What the Premack principle means" },
+  { id: "how-it-works", label: "How the first-then rule works" },
+  { id: "history", label: "David Premack and the 1959 paper" },
+  { id: "examples", label: "Everyday examples" },
+  { id: "vs-reinforcement", label: "Premack principle vs reinforcement" },
+  { id: "vs-token-economy", label: "Premack principle vs token economy" },
+  { id: "response-deprivation", label: "Response deprivation" },
+  { id: "using-it-well", label: "Using it well at home and school" },
+  { id: "limits-ethics", label: "Limits and ethics" },
+];
+
+const takeaways = [
+  "The Premack principle says a more probable, preferred activity can reinforce a less probable one when access to the preferred activity is made contingent on doing the less preferred activity first. First homework, then games is the classic form.",
+  "David Premack set out the idea in 1959 and developed it in 1965. His key move was to treat reinforcers as activities a person does, not only as objects a person receives, which made reinforcement relative rather than fixed.",
+  "The principle is also called grandma's rule, after the household version: eat your vegetables, then you may have dessert. The nickname is useful, but the research claim is about measured probability, not about dessert being a prize.",
+  "Timberlake and Allison (1974) later argued that restriction does the real work. Under response deprivation, an activity held below its usual level can reinforce another activity, even when it is not the more frequent one overall.",
+  "A Premack arrangement needs no tokens, points, or prizes. It links two activities directly, which makes it simpler than a token economy and easier to use in ordinary routines at home, in class, and at work.",
+  "Basic needs must never be the contingent activity. Food, sleep, safety, affection, and medical care are not bargaining chips, and a first-then rule that withholds necessities has crossed an ethics line, not applied a principle.",
+];
+
+const faqs = [
+  {
+    q: "What is the Premack principle in simple terms?",
+    a: "It is a first-then rule from behavioral psychology. A preferred activity, such as playing a game, is made available after a less preferred activity, such as homework. Because the preferred activity follows it, the less preferred activity becomes more likely over time."
+  },
+  {
+    q: "Why is it called grandma's rule?",
+    a: "The nickname comes from the familiar household instruction to eat vegetables before dessert. The dessert is the preferred activity and the vegetables are the less preferred one. David Premack gave the underlying probability rule its formal statement in 1959, long before the nickname spread."
+  },
+  {
+    q: "Who proposed the Premack principle?",
+    a: "American psychologist David Premack proposed it in a 1959 paper on positive reinforcement and developed the theory further in 1965. He argued that any more probable response can reinforce a less probable response, so reinforcers are activities, not only objects like food or money."
+  },
+  {
+    q: "What is an example of the Premack principle?",
+    a: "A student finishes ten minutes of reading before using a tablet, a runner completes a warm-up before a favorite route, or an employee answers routine email before checking a preferred project. In each case the preferred activity follows and reinforces the less preferred one."
+  },
+  {
+    q: "How is the Premack principle different from response deprivation?",
+    a: "Premack's original rule predicts reinforcement from relative probability: the more frequent activity reinforces the less frequent one. Timberlake and Allison (1974) argued that restriction below a usual level is what matters, so even a less frequent activity can reinforce when access to it is limited."
+  },
+  {
+    q: "Can the Premack principle backfire?",
+    a: "Yes. If the first activity is too long, unclear, or beyond the person's skill, the rule becomes a barrier rather than a bridge. It can also teach that the first activity is only worth doing for the second one, which is why pairing it with choice and natural results matters."
+  },
+];
+
+const sources = [
+  { label: "Premack, D. (1959). Toward empirical behavior laws: I. Positive reinforcement. Psychological Review, 66(4), 219-233", href: "https://doi.org/10.1037/h0040891" },
+  { label: "Premack, D. (1965). Reinforcement theory. In D. Levine (Ed.), Nebraska Symposium on Motivation (pp. 123-180). University of Nebraska Press", href: "https://psycnet.apa.org/record/1966-00876-001" },
+  { label: "Timberlake, W., and Allison, J. (1974). Response deprivation: An empirical approach to instrumental performance. Psychological Review, 81(2), 146-164", href: "https://doi.org/10.1037/h0036407" },
+  { label: "Konarski, E. A., Johnson, M. R., Crowell, C. R., and Whitman, T. L. (1980). Response deprivation and reinforcement in applied settings: A preliminary analysis. Journal of Applied Behavior Analysis, 13(4), 595-609", href: "https://doi.org/10.1901/jaba.1980.13-595" },
+  { label: "Klatt, K. P., and Morris, E. K. (2001). The Premack principle, response deprivation, and establishing operations. The Behavior Analyst, 24(2), 173-180", href: "https://doi.org/10.1007/BF03392027" },
+  { label: "Skinner, B. F. (1953). Science and Human Behavior. Macmillan", href: "https://psycnet.apa.org/record/1954-01121-000" },
+];
+
+const related = [
+  { title: "Reinforcement in Psychology: How Rewards Shape Behavior", href: "/reinforcement/", description: "Positive and negative reinforcement, schedules, and conditioned reinforcers, the wider topic this principle narrows." },
+  { title: "Habit Formation in Behavioral Psychology: How It Works", href: "/habit-formation/", description: "Cue, routine, and reward, and how a first-then rule can help a new routine take hold." },
+  { title: "Token Economy in Psychology: How Token Systems Work", href: "/token-economy/", description: "Earn-and-exchange systems compared with the direct activity link Premack described." },
+];
+---
+
+<ArticleLayout
+  title="Premack Principle: Grandma's Rule and How It Works"
+  description="The Premack principle says a preferred activity can reinforce a less preferred one: first homework, then games. Premack 1959, examples, and limits explained."
+  date="2027-01-01"
+  heroImage="/images/hero-premack-principle.webp"
+  heroAlt="Premack principle illustration with a glowing purple notebook and pencil on a lower floating step rising by an arc of light to a game controller and music notes on a higher step, above an open blank book on a wooden desk with stacked purple books and a mug"
+  heroWidth={1920}
+  heroHeight={1280}
+  deck="First the less preferred task, then the preferred activity. I explain what David Premack actually claimed in 1959, why grandma's rule is only half the story, and where the later response deprivation research changed the picture."
+  figcaption="AI-generated illustration: a notebook on a lower glowing step, then a game controller and music on a higher step. The preferred activity follows the less preferred one."
+  disclaimer="This article is educational content about a behavioral principle and its history. It is not clinical, educational, or parenting advice for any specific person, and it does not replace guidance from a qualified professional."
+  toc={toc}
+  takeaways={takeaways}
+  faqs={faqs}
+  sources={sources}
+  crumbs={[{ label: "Premack Principle" }]}
+  related={related}
+>
+  <p>
+    The Premack principle is the rule behind a sentence most of us heard as children: first your
+    homework, then your game. I use it in teaching because it makes one point clearly. A reinforcer
+    does not have to be a prize handed over by someone else; it can be an activity the person
+    already wants to do. David Premack formalized that idea in 1959. Start with our guide to
+    <a href="/what-is-behavioral-psychology/">what behavioral psychology is</a>, then use this page
+    for the rule, the evidence, and the limits.
+  </p>
+
+  <h2 id="what-is">What Is the Premack Principle?</h2>
+  <p>
+    The Premack principle states that a more probable, preferred activity can reinforce a less
+    probable activity when access to the preferred activity depends on doing the less preferred
+    one first. It is often called grandma's rule: first eat your vegetables, then you may have
+    dessert afterward.
+  </p>
+  <p>
+    Two words in that definition carry the weight. Probable means likely to happen when a person
+    is free to choose. If a child given a free hour spends most of it drawing and almost none of
+    it tidying, drawing is the more probable activity for that child, in that setting, at that
+    time. Contingent means the preferred activity is available because the other one happened, not
+    merely after it by accident. Without the contingency, you have a schedule. With it, you have a
+    reinforcement arrangement.
+  </p>
+  <p>
+    That is why the principle belongs inside
+    <a href="/operant-conditioning/">operant conditioning</a> rather than beside it. Operant
+    conditioning is about consequences that change the future likelihood of behavior. Premack's
+    contribution was to say what can count as a consequence. In the older picture, a reinforcer was
+    a stimulus: food, praise, money. In Premack's picture, a reinforcer is an opportunity to do
+    something. The chance to run, read, play, or listen can reinforce just as a pellet can, if the
+    activity is probable enough relative to the behavior it follows.
+  </p>
+  <p>
+    Notice what the principle does not say. It does not say the preferred activity must be fun for
+    everyone, or healthy, or approved by adults. Probability is personal and situational. A quiet
+    hour alone may be the most probable activity for one teenager and a punishment for another.
+    I stress this with students because it is the most common exam error: they list rewards from
+    their own preferences instead of asking what this person, observed freely, actually chooses.
+  </p>
+
+  <h2 id="how-it-works">How Does the Premack Principle Work?</h2>
+  <p>
+    The Premack principle works by linking two activities in a first-then order. The less probable
+    activity comes first and earns access to the more probable one, so the less probable activity
+    is reinforced by what follows it. Clear order, short first steps, and honored access keep the
+    link believable.
+  </p>
+  <p>
+    The mechanics are plain, which is part of the appeal. First, identify a preferred activity by
+    observation, not by guessing. Second, define the less preferred activity in observable terms:
+    ten math problems, one page of reading, shoes by the door. Third, state the order before
+    starting, in first-then language the person can repeat back. Fourth, deliver the preferred
+    activity promptly and in full when the first activity is done. A promised game that shrinks
+    every day teaches that the rule is negotiable, and the behavior it was meant to build weakens
+    with it.
+  </p>
+  <table>
+    <thead>
+      <tr><th>Part of the arrangement</th><th>What it means</th><th>Common failure</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Less probable activity</td><td>The target behavior, defined so completion is clear</td><td>"Be good" or "try harder," which nobody can finish</td></tr>
+      <tr><td>More probable activity</td><td>The preferred activity the person freely chooses</td><td>An adult's idea of a treat that the person does not want</td></tr>
+      <tr><td>The contingency</td><td>Access follows completion, stated in advance</td><td>Preferred activity given anyway, so order means nothing</td></tr>
+      <tr><td>Delivery</td><td>Prompt, full, and predictable access</td><td>Delays, cuts, or extra conditions added at the end</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Size matters more than strictness. A first step that takes two minutes and succeeds teaches the
+    link; a first step that takes an hour and ends in tears teaches avoidance. This is where the
+    principle meets <a href="/shaping-in-psychology/">shaping in psychology</a>: start with a step
+    the person can already do, reinforce it with the preferred activity, then grow the step over
+    days. The same logic supports <a href="/habit-formation/">habit formation</a>, where a small
+    routine attached to a reliable cue and a satisfying result is more likely to repeat tomorrow.
+  </p>
+  <p>
+    Recording helps, even informally. Note whether the first activity happened, how long it took,
+    and whether the preferred activity followed. That simple record, in the spirit of the
+    <a href="/abc-model-of-behavior/">ABC model of behavior</a>, separates a rule that is working
+    from a rule that only sounds firm. If completion is not rising after a fair trial, the problem
+    is usually the size of the step or the value of the preferred activity, not the person's
+    character.
+  </p>
+
+  <h2 id="history">Who Proposed the Premack Principle?</h2>
+  <p>
+    David Premack, an American psychologist, proposed the principle in 1959 in a paper on positive
+    reinforcement, then developed it as reinforcement theory in 1965. He argued that reinforcers
+    are activities, and that a more probable response can reinforce a less probable response in
+    any pairing.
+  </p>
+  <p>
+    Premack (1959), published in Psychological Review, set out to give behavior laws an empirical
+    footing. The problem he attacked was circularity. If a reinforcer is defined only as whatever
+    increases behavior, then saying behavior increased because it was reinforced explains nothing.
+    Premack offered a prediction you could make in advance: measure how often two activities occur
+    freely, and the more frequent one should reinforce the less frequent one when access is made
+    contingent. That move, from label after the fact to prediction before it, is why the paper
+    still matters.
+  </p>
+  <p>
+    In Premack (1965), he widened the claim into a theory of reinforcement. Eating, running,
+    looking, and playing could all serve as reinforcers, because each is an activity with its own
+    probability under given conditions. Deprivation, in this view, raises the probability of the
+    related activity: a hungry animal is more likely to eat, so eating can reinforce bar pressing.
+    The theory tied motivation and reinforcement together in one relative scale, and it sat in
+    productive tension with B. F. Skinner's account in Science and Human Behavior (1953), where
+    reinforcement was described through its effect on response rate.
+  </p>
+  <p>
+    I read Premack as a bridge figure. He kept the behaviorist discipline of measurement while
+    loosening the idea that reinforcers must be things. Teachers, parents, and clinicians already
+    used preferred activities as consequences; Premack gave them a rule for choosing which activity
+    would work, and a way to test whether it had.
+  </p>
+
+  <h2 id="examples">What Are Examples of the Premack Principle?</h2>
+  <p>
+    Examples include homework before games, vegetables before dessert, a warm-up before a favorite
+    run, and routine email before a preferred project. In each case a less probable activity comes
+    first and earns access to a more probable one, and the order is stated before the sequence
+    begins.
+  </p>
+  <p>
+    At home, the classic case is schoolwork before screen time. Done well, it sounds like this:
+    first one page of reading, then twenty minutes of the game you chose. The reading is defined,
+    the game is genuinely preferred, and the access is real. Done badly, the reading grows every
+    evening, the game is cut for unrelated reasons, and the child learns that finishing changes
+    nothing. The principle has not failed there; the arrangement has.
+  </p>
+  <p>
+    In classrooms, teachers use the same structure with activity choice. Finish the practice set,
+    then choose a book corner, drawing, or a classroom job. The preferred activity is often social
+    or creative rather than edible, which is exactly Premack's point: the reinforcer is what the
+    student would freely do. Our article on
+    <a href="/applied-behavioral-psychology/">applied behavioral psychology</a> shows how such
+    arrangements are defined and measured in professional practice, where targets and consequences
+    are written down rather than improvised.
+  </p>
+  <p>
+    Adults use it on themselves, often without the name. Answer the routine messages, then work on
+    the interesting design problem. Walk the errand route, then listen to the podcast. Writers do
+    a version of it when they draft the hard paragraph before checking messages. Self-applied
+    first-then rules work for the same reason: the preferred activity is already valued, so no
+    prize needs inventing. They fail for the same reason too. If the preferred activity is
+    available all day anyway, nothing is contingent, and the rule is only a wish in sequence form.
+  </p>
+
+  <h2 id="vs-reinforcement">How Is It Different From Reinforcement in General?</h2>
+  <p>
+    Reinforcement is the general process by which a consequence increases future behavior. The
+    Premack principle is a specific claim inside that process: a more probable activity can serve
+    as the reinforcing consequence for a less probable one. Every Premack arrangement uses
+    reinforcement, but reinforcement needs no activity pairing.
+  </p>
+  <p>
+    Our guide to <a href="/reinforcement/">reinforcement in psychology</a> covers the wider ground:
+    positive and negative reinforcement, conditioned reinforcers, and schedules. Praise after a
+    correct answer, a paycheck after a month of work, and relief when an alarm stops are all
+    reinforcement without any first-then activity link. Premack's claim is narrower. It tells you
+    how to pick a consequence from the person's own repertoire of activities, and it predicts the
+    direction that will work: more probable reinforces less probable, not the reverse.
+  </p>
+  <p>
+    The distinction also separates the principle from
+    <a href="/punishment-in-psychology/">punishment in psychology</a> terms. Withholding a preferred
+    activity until a task is done can feel like punishment to the person waiting, but in technical
+    terms the arrangement is positive reinforcement of the first activity: something valued is
+    added after it. It becomes a different procedure if an already-earned activity is taken away
+    for misbehavior. Naming the procedure correctly matters, because each one predicts different
+    side effects and carries different ethics.
+  </p>
+  <p>
+    It also differs from the pairing logic in
+    <a href="/classical-vs-operant-conditioning/">classical vs operant conditioning</a>. Nothing is
+    being associated with a stimulus here. The person performs a voluntary behavior, and a
+    consequence follows. If the behavior rises over repetitions, reinforcement occurred. If it does
+    not, calling the preferred activity a reinforcer is only a hope, whatever the intention was.
+    That effect test, behavior first and labels second, is the discipline Premack inherited and
+    kept.
+  </p>
+
+  <h2 id="vs-token-economy">How Is It Different From a Token Economy?</h2>
+  <p>
+    A token economy pays defined behaviors in tokens that are later exchanged for backup rewards
+    from a menu. A Premack arrangement links two activities directly, with no currency between
+    them. Tokens suit many behaviors and delayed rewards; first-then suits one clear sequence
+    repeated in a routine.
+  </p>
+  <p>
+    Our article on the <a href="/token-economy/">token economy</a> explains the earn-and-exchange
+    system Ayllon and Azrin built in the 1960s. Its strength is range: many target behaviors, many
+    backup rewards, prices that balance effort against payoff, and a bridge across long delays.
+    Its cost is administration. Someone must record earnings, honor prices, and run exchanges
+    fairly, every day, or the currency loses trust.
+  </p>
+  <p>
+    A Premack arrangement trades range for simplicity. There is one target activity and one
+    preferred activity, and the exchange is immediate. That makes it well suited to routines: shoes
+    and coat, then playground; practice set, then choice time; report draft, then the preferred
+    project. It is poorly suited to a whole classroom economy or a ward routine, where many
+    behaviors need marking across a day. Choosing between the two is a design question, not a
+    loyalty test, and both sit inside the wider family covered in our article on
+    <a href="/behavior-modification/">behavior modification</a>.
+  </p>
+  <p>
+    The two can also combine. A token menu might include preferred activities that Premack's rule
+    helped identify, because observation showed what each person freely chooses. In that case
+    Premack supplies the selection logic and the token system supplies the accounting. I mention
+    the combination because students often treat named principles as rivals. In applied work they
+    are parts on a bench, and the question is which part the routine in front of you needs.
+  </p>
+
+  <h2 id="response-deprivation">What Is Response Deprivation?</h2>
+  <p>
+    Response deprivation is the later revision proposed by Timberlake and Allison in 1974. It says
+    an activity restricted below its usual level can reinforce another activity, whether or not it
+    is the more probable one overall. Restriction, not relative frequency alone, creates the
+    reinforcing effect.
+  </p>
+  <p>
+    The challenge came from cases Premack's rule could not explain. Sometimes a less frequent
+    activity reinforced a more frequent one, which the probability rule said should not happen.
+    Timberlake and Allison (1974) argued that the schedule was the missing piece. When a
+    contingency holds an activity below the level it would reach freely, the chance to do more of
+    it becomes valuable, and behavior that earns that chance increases. On this account, the
+    Premack arrangement works because the first-then rule restricts the preferred activity until
+    the target is done.
+  </p>
+  <p>
+    Konarski, Johnson, Crowell, and Whitman (1980) carried the idea into applied settings and
+    asked what it meant for practice. Their preliminary analysis suggested that practitioners
+    should look at baseline access, not only at preference rankings. An activity a child can do all
+    day is hard to use as a consequence, however loved it is, because nothing is restricted. An
+    activity available only in a short window can reinforce strongly, even if it ranks lower in
+    free choice. Klatt and Morris (2001) later reviewed how the two accounts fit together and
+    treated response deprivation as the broader explanation, with Premack's rule as the common
+    special case.
+  </p>
+  <p>
+    For everyday use, the revision adds one practical question: is access actually limited until
+    the first activity is done? If games are available before, during, and after homework, first
+    homework then games is a slogan. If the game genuinely waits, the contingency restricts it, and
+    both theories predict the same result. Where they differ is the unusual case, and knowing the
+    difference keeps you from discarding a working arrangement just because the preferred activity
+    was not the most frequent one on paper.
+  </p>
+
+  <h2 id="using-it-well">How Can You Use the Premack Principle Well?</h2>
+  <p>
+    Use it by observing what the person freely chooses, defining a small first step, stating the
+    first-then order in advance, and delivering the preferred activity promptly and in full.
+    Review the record after a fair trial, grow the first step slowly, and fade toward natural
+    results as the routine strengthens.
+  </p>
+  <p>
+    Observation comes first. Watch free time for a few days and note what the person returns to:
+    drawing, building, music, a particular game, time with a friend. That list, not a generic
+    reward chart, is your menu. Then pick a first step small enough to succeed today. Ten problems
+    may be right for one student and far too many for another who is still building the skill.
+    Success that repeats beats ambition that collapses, because the link being taught is between
+    finishing and access.
+  </p>
+  <p>
+    State the rule once, kindly, before starting, and then let the sequence speak. Repeated
+    warnings turn a clear contingency into a negotiation, and negotiation teaches delay. When the
+    first activity is done, deliver the preferred activity without adding new conditions. If the
+    arrangement needs changing, change it tomorrow, in advance, where the person can see the new
+    terms before choosing. Predictability is not rigidity here; it is what makes the consequence
+    believable enough to reinforce.
+  </p>
+  <p>
+    Plan the fade from the start. As the routine strengthens, the natural results of the first
+    activity, a finished assignment, a calmer morning, skill that visibly grows, should carry more
+    of the weight, and the preferred activity can become a choice rather than a gate. Without
+    fading, behavior can fall when the rule stops, the same maintenance problem seen when any
+    reinforcer is withdrawn, related to
+    <a href="/extinction-in-psychology/">extinction in psychology</a> terms. A good first-then rule
+    is a bridge into a routine, not a permanent toll booth on it.
+  </p>
+
+  <h2 id="limits-ethics">What Are the Limits and Ethics of the Principle?</h2>
+  <p>
+    The limits are practical and ethical. The rule fails when the first step is too hard, the
+    preferred activity is not truly preferred, or access is not really contingent. Ethically, basic
+    needs, affection, safety, and dignity must never be the contingent activity, and the person
+    should understand and accept the arrangement.
+  </p>
+  <p>
+    The practical limits follow from the theory. If the target activity is beyond current skill,
+    no consequence repairs that; teaching must come first. If the preferred activity was guessed
+    rather than observed, it may not reinforce at all. If the preferred activity is freely
+    available anyway, response deprivation predicts a weak effect, and experience usually agrees.
+    Each failure points to a fixable design choice, which is more useful than blaming motivation.
+    Check the step, check the preference, check the contingency, in that order.
+  </p>
+  <p>
+    There is also a subtler cost. A steady diet of first-then can teach that the first activity is
+    only a toll paid for the second, which can crowd out interest that might have grown on its
+    own. Reading before games, every day, can quietly label reading as the obstacle. That risk does
+    not ban the tool; it argues for variety, choice inside the first activity, and fading as soon
+    as the routine can stand. Where the first activity is genuinely unpleasant but necessary, the
+    honest frame is necessity, not pretend enjoyment.
+  </p>
+  <p>
+    The ethics line is firm. Food, sleep, shelter, medical care, safety, affection, and contact
+    with family are never contingent activities. Dessert after vegetables is a household custom
+    about an extra; dinner after chores would be a different and unacceptable arrangement. The
+    person should also understand the rule and, where age and setting allow, agree to it and help
+    choose the preferred activity. I hold that line in my own teaching for the same reason I hold
+    it here: a principle that explains behavior does not license any use of it, and the clearest
+    sign of applied skill is knowing which arrangements to refuse.
+  </p>
+</ArticleLayout>

@@ -11,6 +11,16 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: "premack-principle",
+    title: "Premack Principle: Grandma's Rule and How It Works",
+    description: "The Premack principle says a preferred activity can reinforce a less preferred one: first homework, then games. Premack 1959, examples, and limits explained.",
+    date: "2027-01-01",
+    image: "/images/hero-premack-principle.webp",
+    imageAlt: "Premack principle illustration with a glowing purple notebook and pencil on a lower floating step rising by an arc of light to a game controller and music notes on a higher step, above an open blank book on a wooden desk with stacked purple books and a mug",
+    href: "/premack-principle/",
+    kicker: "Foundations",
+  },
+  {
     slug: "token-economy",
     title: "Token Economy in Psychology: How Token Systems Work",
     description: "A token economy rewards target behavior with tokens exchanged for backup rewards. Ayllon and Azrin, classroom and ward uses, ethics, and how to fade tokens.",
